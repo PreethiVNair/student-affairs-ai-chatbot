@@ -1,0 +1,16 @@
+# Global configuration
+seed: 42
+
+# Intent dataset preparation
+prepare:
+  n_variants_per_seed: 2
+
+# FAQ retrieval configuration
+retrieval:
+  ngram_range: [1, 2]
+  use_answers: true
+  stop_words: null
+
+  # Selected using development queries
+  faq_min: 0.275
+  faq_high: 0.45

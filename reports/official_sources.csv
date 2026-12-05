@@ -1,0 +1,11 @@
+resource_id,resource_name,official_url,verification_date,valid_url_format
+financial_aid,Student Financial Services,https://www.conestogac.on.ca/student-financial-services/contact,2026-12-05,True
+fees_payments,Payments and Invoicing,https://www.conestogac.on.ca/admissions/paying-your-fees/payments-invoicing,2026-12-05,True
+timetable_courses,Returning Students,https://www.conestogac.on.ca/current-students/returning-students,2026-12-05,True
+withdrawal_refund,Refunds and Withdrawals,https://www.conestogac.on.ca/admissions/paying-your-fees/refunds-withdrawals,2026-12-05,True
+account_portal_privacy,College Contact Directory,https://www.conestogac.on.ca/contact,2026-12-05,True
+it_support,IT Service Desk,https://it.conestogac.on.ca/support/username,2026-12-05,True
+student_success,Student Success Services,https://studentsuccess.conestogac.on.ca/,2026-12-05,True
+counselling,Counselling Services,https://studentsuccess.conestogac.on.ca/health-and-wellness,2026-12-05,True
+emergency,Emergency Services,https://www.conestogac.on.ca/contact,2026-12-05,True
+campus_security,Campus Safety and Security,https://www.conestogac.on.ca/contact,2026-12-05,True

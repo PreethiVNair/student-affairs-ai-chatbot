@@ -1,0 +1,23 @@
+{
+    "evaluation_type": "development",
+    "configuration": "C - Questions and Answers",
+    "total_queries": 597,
+    "unique_seed_groups": 199,
+    "initial_faq_min": 0.25,
+    "selected_faq_min": 0.275,
+    "initial_faq_high": 0.5,
+    "selected_faq_high": 0.45,
+    "target_rejection": 0.85,
+    "rejection_target_met": true,
+    "selected_metrics": {
+        "Exact Top-1": 0.5363984674329502,
+        "Exact Top-3": 0.789272030651341,
+        "Equivalent Top-1": 0.5708812260536399,
+        "Equivalent Top-3": 0.7969348659003831,
+        "Supported Acceptance": 0.3045977011494253,
+        "Out-of-Scope Rejection": 0.92,
+        "Correct Accepted Rate": 0.25862068965517243
+    },
+    "status": "preliminary",
+    "heldout_used": false
+}

@@ -1,0 +1,59 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Restricted and generated datasets
+/data/raw/
+/data/interim/
+/data/curated/
+/data/processed/
+/data/heldout/
+/data/distress/
+
+# Saved models
+/model/
+/models/
+*.pt
+*.pth
+
+# Restricted independent test messages
+/src/generate_distress_test.py
+
+# Individual query reports
+/reports/development_retrieval_results.csv
+/reports/development_incorrect_matches.csv
+/reports/development_false_rejections.csv
+/reports/development_false_acceptance.csv
+/reports/retrieval_results.csv
+/reports/retrieval_errors.csv
+
+# DVC local configuration and cache
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

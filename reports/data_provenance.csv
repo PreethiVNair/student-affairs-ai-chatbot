@@ -1,0 +1,7 @@
+Dataset,Records,Origin,Purpose
+faq_extracted.csv,7,Instructor-provided PDFs,Raw text extraction
+faq_candidates.csv,29,Programmatic FAQ extraction,FAQ curation
+faq_reviewed.csv,29,Corrected PDF extraction,Retrieval knowledge base
+intent_seeds.csv,199,AI-assisted generation,Original intent queries
+intent_dataset.csv,597,AI-assisted seeds and augmentation,Intent model training
+distress_test.csv,45,AI-assisted synthetic draft,Independent distress evaluation
