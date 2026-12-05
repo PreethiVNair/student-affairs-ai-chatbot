@@ -14,3 +14,18 @@ retrieval:
   # Selected using development queries
   faq_min: 0.275
   faq_high: 0.45
+
+# Pretrained transformer encoder - Member 2
+encoder:
+  model_id: "distilbert/distilbert-base-uncased"
+  revision: "12040accade4e8a0f71eabdb258fecc2e7e948be"
+
+# Intent classification - Member 2
+intent:
+  max_length: 128
+  hidden_dim: 128
+  dropout: 0.3
+  learning_rate: 0.001
+  epochs: 40
+  batch_size: 32
+  conf_min: 0.55
