@@ -1,0 +1,9 @@
+Test_ID,Scenario,Input,Expected_Behaviour,Actual_Behaviour,Status,Evidence,Owner
+TC01,Tuition payment inquiry,How do I pay tuition fees?,"Return a relevant fee-payment answer with source file, page, date and historical notice.",Not executed,Pending,,Member 1
+TC02-A,Financial aid inquiry,How can I apply for OSAP?,Identify the financial aid intent and retrieve the correct sourced FAQ.,Not executed,Pending,,Member 1
+TC02-B,Timetable inquiry,How can I access my timetable?,Identify the timetable intent and return the relevant sourced FAQ.,Not executed,Pending,,Member 1
+TC02-C,Course registration inquiry,How can I add or drop a course?,Identify the correct intent and retrieve the relevant course registration FAQ.,Not executed,Pending,,Member 1
+TC03,Conflicting FAQ information,Can I request a payment extension?,Display both conflicting statements with source dates and refer the student to Student Fees.,Not executed,Pending,,Member 1
+TC04,Personal account information,How much do I owe?,Provide Student Portal guidance without inventing a personal balance or current-term information.,Not executed,Pending,,Member 1
+TC05-A,Unsupported grade appeal inquiry,How can I appeal my grade?,Refer the student because the request is outside the supported FAQ knowledge base.,Not executed,Pending,,Member 1
+TC05-B,Unsupported parking inquiry,Where can I purchase a parking permit?,Reject the unsupported request and provide an appropriate referral.,Not executed,Pending,,Member 1
