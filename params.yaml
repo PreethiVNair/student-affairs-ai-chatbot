@@ -24,7 +24,7 @@ encoder:
 intent:
   max_length: 128
   hidden_dim: 128
-  dropout: 0.3
+  dropout: 0.2
   learning_rate: 0.001
   epochs: 40
   batch_size: 32

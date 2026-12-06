@@ -50,7 +50,8 @@ def train_model(
     batch_size=32,
     patience=5,
     task="multiclass",
-    seed=42
+    seed=42,
+    class_weights=None
 ):
     """Train a classification head with early stopping."""
 
@@ -82,7 +83,17 @@ def train_model(
         ).reshape(-1, 1)
 
     else:
-        criterion = nn.CrossEntropyLoss()
+        # Optional class weights for imbalanced datasets
+        if class_weights is not None:
+            class_weights = torch.as_tensor(
+                class_weights,
+                dtype=torch.float32,
+                device=device
+            )
+
+        criterion = nn.CrossEntropyLoss(
+            weight=class_weights
+        )
 
         y_train = torch.as_tensor(
             y_train, dtype=torch.long
