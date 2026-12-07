@@ -1,0 +1,82 @@
+{
+    "baseline": "TF-IDF + Logistic Regression",
+    "dataset_size": 240,
+    "cross_validation": "StratifiedGroupKFold",
+    "number_of_folds": 5,
+    "threshold": 0.5,
+    "tfidf_settings": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "max_features": 10000,
+        "sublinear_tf": true
+    },
+    "overall_oof_metrics": {
+        "accuracy": 0.9375,
+        "precision": 0.8876,
+        "recall": 0.9405,
+        "f1_score": 0.9133,
+        "true_negatives": 146,
+        "false_positives": 10,
+        "false_negatives": 5,
+        "true_positives": 79
+    },
+    "fold_results": [
+        {
+            "fold": 1,
+            "accuracy": 0.9375,
+            "precision": 0.8421,
+            "recall": 1.0,
+            "f1_score": 0.9143,
+            "true_negatives": 29,
+            "false_positives": 3,
+            "false_negatives": 0,
+            "true_positives": 16
+        },
+        {
+            "fold": 2,
+            "accuracy": 0.8958,
+            "precision": 0.8333,
+            "recall": 0.8824,
+            "f1_score": 0.8571,
+            "true_negatives": 28,
+            "false_positives": 3,
+            "false_negatives": 2,
+            "true_positives": 15
+        },
+        {
+            "fold": 3,
+            "accuracy": 0.8958,
+            "precision": 0.8,
+            "recall": 0.9412,
+            "f1_score": 0.8649,
+            "true_negatives": 27,
+            "false_positives": 4,
+            "false_negatives": 1,
+            "true_positives": 16
+        },
+        {
+            "fold": 4,
+            "accuracy": 0.9792,
+            "precision": 1.0,
+            "recall": 0.9412,
+            "f1_score": 0.9697,
+            "true_negatives": 31,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "true_positives": 16
+        },
+        {
+            "fold": 5,
+            "accuracy": 0.9792,
+            "precision": 1.0,
+            "recall": 0.9412,
+            "f1_score": 0.9697,
+            "true_negatives": 31,
+            "false_positives": 0,
+            "false_negatives": 1,
+            "true_positives": 16
+        }
+    ]
+}

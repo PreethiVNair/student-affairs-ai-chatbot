@@ -1,0 +1,23 @@
+stages:
+  train_distress:
+    cmd: python -m src.train_distress
+    deps:
+      - data/distress/distress_dataset.csv
+      - src/train_distress.py
+      - src/distress_classifier.py
+      - src/embeddings.py
+      - src/train_utils.py
+      - model/encoder
+      - params.yaml
+    params:
+      - seed
+      - intent.hidden_dim
+      - intent.dropout
+      - intent.learning_rate
+      - intent.epochs
+      - intent.batch_size
+    outs:
+      - reports/distress_oof_predictions.csv
+    metrics:
+      - reports/distress_cv_metrics.json:
+          cache: false

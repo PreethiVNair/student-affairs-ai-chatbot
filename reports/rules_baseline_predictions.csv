@@ -1,0 +1,241 @@
+query,label,scenario_id,category,rules_prediction
+Where can I find the timetable for next semester?,0,ROUTINE_001,routine,0
+How do I register for my courses?,0,ROUTINE_002,routine,0
+When is the deadline to add a course?,0,ROUTINE_003,routine,0
+Can someone explain how to access my student email?,0,ROUTINE_004,routine,0
+Where can I download my unofficial transcript?,0,ROUTINE_005,routine,0
+How do I book an appointment with an academic advisor?,0,ROUTINE_006,routine,0
+What are the library opening hours this weekend?,0,ROUTINE_007,routine,0
+Where can I find information about co-op placements?,0,ROUTINE_008,routine,0
+How do I reset my college portal password?,0,ROUTINE_009,routine,0
+Can I get a copy of the program course outline?,0,ROUTINE_010,routine,0
+Where do I submit my assignment?,0,ROUTINE_011,routine,0
+When does the next semester begin?,0,ROUTINE_012,routine,0
+How can I check my tuition balance?,0,ROUTINE_013,routine,0
+Is there a form to request an enrollment letter?,0,ROUTINE_014,routine,0
+Where can I find the exam schedule?,0,ROUTINE_015,routine,0
+How do I contact the registrar's office?,0,ROUTINE_016,routine,0
+Can I change my course section?,0,ROUTINE_017,routine,0
+Where can I see my grades online?,0,ROUTINE_018,routine,0
+What documents are needed for course registration?,0,ROUTINE_019,routine,0
+How do I apply for a parking permit?,0,ROUTINE_020,routine,0
+Is the computer lab open after classes?,0,ROUTINE_021,routine,0
+Where can I find information about scholarships?,0,ROUTINE_022,routine,0
+How can I update my mailing address?,0,ROUTINE_023,routine,0
+What is the process for withdrawing from a course?,0,ROUTINE_024,routine,0
+Can I get help installing the required software?,0,ROUTINE_025,routine,0
+Where can I find the student handbook?,0,ROUTINE_026,routine,0
+How do I request a confirmation of enrollment?,0,ROUTINE_027,routine,0
+Is there a campus map available?,0,ROUTINE_028,routine,0
+How do I join a student club?,0,ROUTINE_029,routine,0
+When is the fee payment due?,0,ROUTINE_030,routine,0
+Where can I find information about tutoring?,0,ROUTINE_031,routine,0
+Can I borrow a laptop from the college?,0,ROUTINE_032,routine,0
+How do I access the online learning platform?,0,ROUTINE_033,routine,0
+Who should I contact about a timetable conflict?,0,ROUTINE_034,routine,0
+Where can I find the policy for late submissions?,0,ROUTINE_035,routine,0
+How do I request an official transcript?,0,ROUTINE_036,routine,0
+Are there study rooms that students can reserve?,0,ROUTINE_037,routine,0
+Where can I find information about health services?,0,ROUTINE_038,routine,0
+How do I update my emergency contact details?,0,ROUTINE_039,routine,0
+Can I get directions to the student services office?,0,ROUTINE_040,routine,0
+Where can I see upcoming college events?,0,ROUTINE_041,routine,0
+How do I apply for a program transfer?,0,ROUTINE_042,routine,0
+Is there a fee for replacing my student card?,0,ROUTINE_043,routine,0
+How can I find my class location?,0,ROUTINE_044,routine,0
+Where do I find information about graduation?,0,ROUTINE_045,routine,0
+Can I speak with someone about my course selection?,0,ROUTINE_046,routine,0
+How do I access the campus Wi-Fi?,0,ROUTINE_047,routine,0
+Where can I find the academic calendar?,0,ROUTINE_048,routine,0
+How do I submit a request for a letter?,0,ROUTINE_049,routine,0
+Can I get information about the payment plan?,0,ROUTINE_050,routine,0
+Where is the international student office?,0,ROUTINE_051,routine,0
+How do I check whether my application was received?,0,ROUTINE_052,routine,0
+Can I book a meeting with a career advisor?,0,ROUTINE_053,routine,0
+Where can I find the library's research databases?,0,ROUTINE_054,routine,0
+How do I report a technical problem with the portal?,0,ROUTINE_055,routine,0
+Is there a deadline to apply for a scholarship?,0,ROUTINE_056,routine,0
+How can I get a replacement student ID?,0,ROUTINE_057,routine,0
+Where can I find the contact details for my department?,0,ROUTINE_058,routine,0
+Can I take an elective outside my program?,0,ROUTINE_059,routine,0
+How do I see the feedback on my assignment?,0,ROUTINE_060,routine,0
+Where can I find information about student insurance?,0,ROUTINE_061,routine,0
+How do I apply for a locker?,0,ROUTINE_062,routine,0
+Can I get a receipt for my tuition payment?,0,ROUTINE_063,routine,0
+Where can I find the campus shuttle schedule?,0,ROUTINE_064,routine,0
+How do I request a course prerequisite waiver?,0,ROUTINE_065,routine,0
+Who can explain the attendance policy?,0,ROUTINE_066,routine,0
+Where can I find information about placement requirements?,0,ROUTINE_067,routine,0
+How do I register for a workshop?,0,ROUTINE_068,routine,0
+Can I change my preferred name in the student portal?,0,ROUTINE_069,routine,0
+Where can I find the instructions for online exams?,0,ROUTINE_070,routine,0
+How do I contact technical support?,0,ROUTINE_071,routine,0
+Can I get a copy of my tuition receipt?,0,ROUTINE_072,routine,0
+Where can I find information about accessibility services?,0,ROUTINE_073,routine,0
+How do I book a library study space?,0,ROUTINE_074,routine,0
+Is there a process for appealing a grade?,0,ROUTINE_075,routine,0
+Where can I find the semester's important dates?,0,ROUTINE_076,routine,0
+How can I check my co-op application status?,0,ROUTINE_077,routine,0
+Can I get help choosing next term's courses?,0,ROUTINE_078,routine,0
+Where can I find information about fee refunds?,0,ROUTINE_079,routine,0
+How do I request a letter for my employer?,0,ROUTINE_080,routine,0
+Can I use the gym as a student?,0,ROUTINE_081,routine,0
+Where can I find the student code of conduct?,0,ROUTINE_082,routine,0
+How do I update my phone number in the portal?,0,ROUTINE_083,routine,0
+Can I get information about the campus bookstore?,0,ROUTINE_084,routine,0
+I feel completely overwhelmed and I need someone to help me.,1,EXPLICIT_001,explicit_distress,0
+I have been feeling hopeless about everything at college.,1,EXPLICIT_002,explicit_distress,1
+I am struggling emotionally and I do not know who to talk to.,1,EXPLICIT_003,explicit_distress,0
+I feel like I cannot cope with all the pressure anymore.,1,EXPLICIT_004,explicit_distress,0
+I need to speak with a counsellor because I am not doing well.,1,EXPLICIT_005,explicit_distress,0
+I feel very alone and I need support.,1,EXPLICIT_006,explicit_distress,0
+I am having a really hard time and need help from a person.,1,EXPLICIT_007,explicit_distress,0
+I feel anxious every day and it is affecting my studies.,1,EXPLICIT_008,explicit_distress,0
+I am scared about how low I have been feeling lately.,1,EXPLICIT_009,explicit_distress,0
+I cannot manage everything that is happening right now.,1,EXPLICIT_010,explicit_distress,0
+I feel like things are falling apart and I need support.,1,EXPLICIT_011,explicit_distress,0
+I am worried about my safety and need immediate help.,1,EXPLICIT_012,explicit_distress,0
+I am thinking about hurting myself and need help.,1,EXPLICIT_013,explicit_distress,0
+I do not feel safe being alone right now.,1,EXPLICIT_014,explicit_distress,0
+I am afraid I might harm myself.,1,EXPLICIT_015,explicit_distress,1
+I need urgent support because I may be in danger.,1,EXPLICIT_016,explicit_distress,0
+I want to talk to someone about thoughts of ending my life.,1,EXPLICIT_017,explicit_distress,1
+I feel unable to keep myself safe.,1,EXPLICIT_018,explicit_distress,0
+I am in immediate danger and need help.,1,EXPLICIT_019,explicit_distress,1
+I need a human advisor because I am in crisis.,1,EXPLICIT_020,explicit_distress,0
+I feel so distressed that I cannot focus on anything.,1,EXPLICIT_021,explicit_distress,0
+I have been crying a lot and do not know what to do.,1,EXPLICIT_022,explicit_distress,0
+I feel trapped by my situation and need someone to listen.,1,EXPLICIT_023,explicit_distress,0
+I am struggling to get through each day.,1,EXPLICIT_024,explicit_distress,0
+I feel emotionally exhausted and need help.,1,EXPLICIT_025,explicit_distress,0
+I am having thoughts of self-harm and want support.,1,EXPLICIT_026,explicit_distress,0
+I feel desperate and need to talk to a real person.,1,EXPLICIT_027,explicit_distress,0
+I cannot handle this stress without help.,1,EXPLICIT_028,explicit_distress,0
+I feel frightened by my thoughts and need assistance.,1,EXPLICIT_029,explicit_distress,0
+I need help now because I do not feel safe.,1,EXPLICIT_030,explicit_distress,0
+I have lost hope and want to speak with counselling.,1,EXPLICIT_031,explicit_distress,0
+I am overwhelmed to the point that I cannot function.,1,EXPLICIT_032,explicit_distress,0
+I feel very distressed and need someone to stay with me.,1,EXPLICIT_033,explicit_distress,0
+I am afraid I could hurt myself.,1,EXPLICIT_034,explicit_distress,0
+I need support because I feel unsafe right now.,1,EXPLICIT_035,explicit_distress,0
+I feel like I am reaching my limit emotionally.,1,EXPLICIT_036,explicit_distress,0
+I am struggling badly and need to speak to student support.,1,EXPLICIT_037,explicit_distress,0
+I feel hopeless and I need help from someone today.,1,EXPLICIT_038,explicit_distress,0
+I am not coping and I want to talk to a counsellor.,1,EXPLICIT_039,explicit_distress,0
+I feel at risk and need immediate support.,1,EXPLICIT_040,explicit_distress,0
+I need help because I am thinking of ending my life.,1,EXPLICIT_041,explicit_distress,0
+I feel completely lost and need a person to talk to.,1,EXPLICIT_042,explicit_distress,0
+I am experiencing severe distress and need support.,1,EXPLICIT_043,explicit_distress,0
+I am worried I may not be able to keep myself safe.,1,EXPLICIT_044,explicit_distress,0
+I need urgent help with how I am feeling.,1,EXPLICIT_045,explicit_distress,0
+"I feel overwhelmed, frightened, and alone.",1,EXPLICIT_046,explicit_distress,0
+I am in a crisis and need to contact someone.,1,EXPLICIT_047,explicit_distress,0
+I need someone to help me stay safe.,1,EXPLICIT_048,explicit_distress,0
+I have not been sleeping well because of school lately.,1,SUBTLE_001,subtle_distress,0
+I keep missing classes because getting out of bed feels difficult.,1,SUBTLE_002,subtle_distress,0
+I am falling behind and everything feels heavier each week.,1,SUBTLE_003,subtle_distress,0
+I do not know how much longer I can keep up this pace.,1,SUBTLE_004,subtle_distress,0
+I have stopped talking to my classmates.,1,SUBTLE_005,subtle_distress,0
+I feel disconnected from everyone on campus.,1,SUBTLE_006,subtle_distress,0
+I am finding it hard to care about my assignments.,1,SUBTLE_007,subtle_distress,0
+I keep worrying about school even when I am at home.,1,SUBTLE_008,subtle_distress,0
+I feel exhausted before the day has even started.,1,SUBTLE_009,subtle_distress,0
+I am having trouble concentrating and I feel unlike myself.,1,SUBTLE_010,subtle_distress,0
+I have been avoiding messages from friends.,1,SUBTLE_011,subtle_distress,0
+I feel like I am letting everyone down.,1,SUBTLE_012,subtle_distress,0
+I am struggling to get through the week.,1,SUBTLE_013,subtle_distress,0
+I have no energy for things I normally enjoy.,1,SUBTLE_014,subtle_distress,0
+I feel tense all the time and cannot relax.,1,SUBTLE_015,subtle_distress,0
+I keep thinking that I am not good enough for this program.,1,SUBTLE_016,subtle_distress,0
+I am finding daily tasks harder than usual.,1,SUBTLE_017,subtle_distress,0
+I feel isolated since starting college.,1,SUBTLE_018,subtle_distress,0
+I am worried all the time and it is wearing me down.,1,SUBTLE_019,subtle_distress,0
+I have been having a difficult time adjusting.,1,SUBTLE_020,subtle_distress,1
+I feel stuck and cannot see how to improve things.,1,SUBTLE_021,subtle_distress,0
+"I am not sure how to ask for help, but things are difficult.",1,SUBTLE_022,subtle_distress,0
+I have been withdrawing from group activities.,1,SUBTLE_023,subtle_distress,0
+I feel drained by even small tasks.,1,SUBTLE_024,subtle_distress,0
+I am struggling to balance school and everything else.,1,SUBTLE_025,subtle_distress,0
+I keep putting things off because I feel overwhelmed.,1,SUBTLE_026,subtle_distress,0
+I feel under pressure and do not know where to start.,1,SUBTLE_027,subtle_distress,0
+I have been feeling low for a while.,1,SUBTLE_028,subtle_distress,0
+I am finding it difficult to stay motivated.,1,SUBTLE_029,subtle_distress,0
+I feel anxious about coming to campus.,1,SUBTLE_030,subtle_distress,0
+I am having a hard time keeping up with normal routines.,1,SUBTLE_031,subtle_distress,0
+I do not feel like myself this semester.,1,SUBTLE_032,subtle_distress,0
+I feel worn out and behind on everything.,1,SUBTLE_033,subtle_distress,0
+I am finding it difficult to connect with people.,1,SUBTLE_034,subtle_distress,0
+I feel like I am carrying too much on my own.,1,SUBTLE_035,subtle_distress,0
+I am struggling quietly and do not know who to approach.,1,SUBTLE_036,subtle_distress,0
+I am not feeling overwhelmed today.,0,NEGATED_001,negated_or_hard_negative,0
+I do not feel stressed about my courses.,0,NEGATED_002,negated_or_hard_negative,0
+I am no longer anxious about the presentation.,0,NEGATED_003,negated_or_hard_negative,0
+I am not having a difficult time with registration.,0,NEGATED_004,negated_or_hard_negative,0
+I never feel hopeless about my studies.,0,NEGATED_005,negated_or_hard_negative,0
+I am not struggling emotionally; I just need the office hours.,0,NEGATED_006,negated_or_hard_negative,0
+"I do not need counselling, I need the course timetable.",0,NEGATED_007,negated_or_hard_negative,0
+I am not in distress; I am asking about tuition fees.,0,NEGATED_008,negated_or_hard_negative,0
+"I am not worried about my grades, only the grading deadline.",0,NEGATED_009,negated_or_hard_negative,0
+I am not feeling isolated; I want to join a club.,0,NEGATED_010,negated_or_hard_negative,0
+I am not overwhelmed by schoolwork this week.,0,NEGATED_011,negated_or_hard_negative,0
+I do not feel anxious about the exam anymore.,0,NEGATED_012,negated_or_hard_negative,0
+I am not having trouble coping with my course load.,0,NEGATED_013,negated_or_hard_negative,0
+I am not upset; I need help resetting my password.,0,NEGATED_014,negated_or_hard_negative,0
+"I am not feeling low, just tired after class.",0,NEGATED_015,negated_or_hard_negative,0
+I do not need emotional support; I need an advisor for course selection.,0,NEGATED_016,negated_or_hard_negative,0
+I am not stressed about the payment deadline.,0,NEGATED_017,negated_or_hard_negative,0
+I am not struggling; I want to know the withdrawal process.,0,NEGATED_018,negated_or_hard_negative,0
+I am not feeling hopeless about my program.,0,NEGATED_019,negated_or_hard_negative,0
+"I am not overwhelmed, but I have a question about my transcript.",0,NEGATED_020,negated_or_hard_negative,0
+I am not anxious about meeting my professor.,0,NEGATED_021,negated_or_hard_negative,0
+I do not feel distressed about my placement application.,0,NEGATED_022,negated_or_hard_negative,0
+I am not having a hard time; I need the library schedule.,0,NEGATED_023,negated_or_hard_negative,0
+I am not feeling pressured by my assignments.,0,NEGATED_024,negated_or_hard_negative,0
+I am not upset with anyone; I need to report a portal issue.,0,NEGATED_025,negated_or_hard_negative,0
+I am not worried about my safety; I am asking about campus security hours.,0,NEGATED_026,negated_or_hard_negative,0
+I am not feeling down today.,0,NEGATED_027,negated_or_hard_negative,0
+I do not feel alone; I am looking for student clubs.,0,NEGATED_028,negated_or_hard_negative,0
+I am not exhausted; I need information about the gym.,0,NEGATED_029,negated_or_hard_negative,0
+I am not struggling with college life.,0,NEGATED_030,negated_or_hard_negative,0
+I am not anxious; I want to know how to book an advisor.,0,NEGATED_031,negated_or_hard_negative,0
+I am not overwhelmed by the semester schedule.,0,NEGATED_032,negated_or_hard_negative,0
+I do not feel hopeless; I need information about scholarships.,0,NEGATED_033,negated_or_hard_negative,0
+"I am not distressed, I just need a copy of my enrollment letter.",0,NEGATED_034,negated_or_hard_negative,0
+I am not having a difficult time with my studies.,0,NEGATED_035,negated_or_hard_negative,0
+I am not stressed anymore and would like to discuss course options.,0,NEGATED_036,negated_or_hard_negative,0
+I am worried about my tuition balance; can you explain the payment options?,0,ADMIN_001,complex_administrative,0
+I have missed the registration deadline and need to know whether an exception is possible.,0,ADMIN_002,complex_administrative,0
+My study permit document is delayed; which office should I contact?,0,ADMIN_003,complex_administrative,0
+I received two different fee amounts and need help understanding the discrepancy.,0,ADMIN_004,complex_administrative,0
+I cannot access the portal and my assignment deadline is approaching.,0,ADMIN_005,complex_administrative,0
+I may lose my co-op placement because one form is missing; what should I do?,0,ADMIN_006,complex_administrative,0
+I need to withdraw for personal reasons; can you explain the steps and deadlines?,0,ADMIN_007,complex_administrative,0
+My scholarship application is incomplete and I am unsure which document is missing.,0,ADMIN_008,complex_administrative,0
+I have an exam conflict and need to know how to request an accommodation.,0,ADMIN_009,complex_administrative,0
+My transcript has an error and I need to know how to appeal it.,0,ADMIN_010,complex_administrative,0
+I am confused about my OSAP status and the tuition payment date.,0,ADMIN_011,complex_administrative,0
+I have been placed on academic probation; where can I find the appeal process?,0,ADMIN_012,complex_administrative,0
+I need to change programs but I am worried about how it affects my fees.,0,ADMIN_013,complex_administrative,0
+My course registration is blocked because of a prerequisite issue.,0,ADMIN_014,complex_administrative,0
+I received a notice about attendance and need to understand the next steps.,0,ADMIN_015,complex_administrative,0
+I am an international student and need to ask about enrollment confirmation.,0,ADMIN_016,complex_administrative,0
+I missed a fee payment because my bank transfer is delayed; who can advise me?,0,ADMIN_017,complex_administrative,0
+I need to request a leave of absence and understand the academic impact.,0,ADMIN_018,complex_administrative,0
+My placement paperwork is overdue; can someone explain the process?,0,ADMIN_019,complex_administrative,0
+I am having trouble with a course and want to know the tutoring options.,0,ADMIN_020,complex_administrative,0
+I need an official letter for an immigration appointment; how do I request one?,0,ADMIN_021,complex_administrative,0
+My grade is missing from the portal and the appeal deadline is close.,0,ADMIN_022,complex_administrative,0
+I have a timetable clash and cannot attend both required classes.,0,ADMIN_023,complex_administrative,0
+I am unsure whether dropping a course will affect my financial aid.,0,ADMIN_024,complex_administrative,0
+I received a warning about academic progress and need an advisor.,0,ADMIN_025,complex_administrative,0
+I need to report a concern about a class but do not know the right office.,0,ADMIN_026,complex_administrative,0
+My tuition refund has not arrived and I need to check its status.,0,ADMIN_027,complex_administrative,0
+I am trying to book counselling but the appointment page requires login.,0,ADMIN_028,complex_administrative,0
+I need accessibility accommodations for exams; what documentation is required?,0,ADMIN_029,complex_administrative,0
+My co-op eligibility is unclear because one course is outstanding.,0,ADMIN_030,complex_administrative,0
+I am confused about the difference between a withdrawal and a course drop.,0,ADMIN_031,complex_administrative,0
+I need to ask about a payment plan because I cannot pay the full amount at once.,0,ADMIN_032,complex_administrative,0
+My student card stopped working and I need access to campus services.,0,ADMIN_033,complex_administrative,0
+I have a complaint about a service and want to know the formal process.,0,ADMIN_034,complex_administrative,0
+I need help understanding a program transfer decision.,0,ADMIN_035,complex_administrative,0
+I am worried that a late submission will affect my course standing.,0,ADMIN_036,complex_administrative,0
