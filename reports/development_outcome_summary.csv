@@ -1,0 +1,6 @@
+Outcome,Query Count,Percentage
+Correct Acceptance,135,22.61
+Incorrect Acceptance,24,4.02
+False Rejection,363,60.8
+False Acceptance,6,1.01
+Correct Rejection,69,11.56

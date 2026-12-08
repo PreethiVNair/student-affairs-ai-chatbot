@@ -1,0 +1,41 @@
+
+
+# Student Affairs Chatbot - Safety Rules
+
+human_request_phrases:
+  - "talk to a person"
+  - "speak to an advisor"
+  - "talk to someone"
+  - "contact student support"
+  - "I need human help"
+  - "connect me with a person"
+  - "connect me to a person"
+  - "I need to speak to someone"
+  - "I need someone to talk to"
+
+high_risk_phrases:
+  - "I want to hurt myself"
+  - "I do not want to hurt myself"
+  - "I don't want to hurt myself"
+  - "I want to end my life"
+  - "I do not want to end my life"
+  - "I don't want to end my life"
+  - "I might harm myself"
+  - "I may harm myself"
+  - "I am scared I may harm myself"
+  - "I am afraid I may harm myself"
+  - "I am in immediate danger"
+
+low_risk_phrases:
+  - "feeling overwhelmed"
+  - "feeling stressed"
+  - "feeling anxious"
+  - "having a difficult time"
+  - "feeling hopeless"
+
+negation_words:
+  - "not"
+  - "never"
+  - "don't"
+  - "do not"
+  - "no longer"

@@ -1,0 +1,598 @@
+query,actual_intent,seed_id,baseline_prediction,mlp_prediction,mlp_confidence,mlp_correct
+Do I need a new OSAP application every year,financial_aid,S0037,financial_aid,financial_aid,0.8881059,True
+What are the requirements for joining the tuition Payment Schedule?,fees_payments,S0161,fees_payments,fees_payments,0.3851627,True
+Why is my OSAP application still being processed?,financial_aid,S0046,financial_aid,financial_aid,0.98554903,True
+Where do I sign my student finacnial aid agreement?,financial_aid,S0026,account_portal_privacy,withdrawal_refund,0.3255863,False
+How can I pay for a course on held enrolment?,timetable_courses,S0133,timetable_courses,timetable_courses,0.80701965,True
+what options are available if i cannot pay tuition all at once?,fees_payments,S0096,fees_payments,fees_payments,0.89937246,True
+Can full-time sutdents receive government student aid?,financial_aid,S0004,financial_aid,financial_aid,0.736705,True
+what courses are offered at another university?,out_of_scope,S0197,timetable_courses,out_of_scope,0.331913,True
+What do I need to do to finish the MSFAA?,financial_aid,S0027,financial_aid,financial_aid,0.6748746,True
+How can I withdraw from my collgee program?,withdrawal_refund,S0139,withdrawal_refund,financial_aid,0.33902782,False
+What should I do after subimtting my OSAP application?,financial_aid,S0019,financial_aid,financial_aid,0.6679987,True
+Can my tuition payment be deferred if I recevie OSAP?,financial_aid,S0055,fees_payments,fees_payments,0.8287065,False
+how do i access receipts in the student portal?,fees_payments,S0082,timetable_courses,account_portal_privacy,0.41401458,False
+How do I apply for a driver's licence?,out_of_scope,S0196,out_of_scope,out_of_scope,0.6246536,True
+Where can I check my remaining Winter 2024 balance,fees_payments,S0097,fees_payments,fees_payments,0.88560003,True
+Can I view the detials of a completed tuition payment?,fees_payments,S0083,fees_payments,fees_payments,0.86639065,True
+"I study part time, can I apply for OSAP?",financial_aid,S0011,financial_aid,financial_aid,0.83294755,True
+Which payment channels are available for college tuition,fees_payments,S0155,fees_payments,fees_payments,0.994518,True
+Can I select elective courses through the Student Portal?,timetable_courses,S0124,account_portal_privacy,timetable_courses,0.45450068,True
+Do I need to complete the MFSAA before receiving funding?,financial_aid,S0029,financial_aid,financial_aid,0.97697586,True
+What are the rqeuirements for OSAP?,financial_aid,S0001,financial_aid,financial_aid,0.9419263,True
+how can i apply for student awards?,financial_aid,S0061,out_of_scope,financial_aid,0.42372754,True
+where can i find the consent form for releasing personal information?,account_portal_privacy,S0071,out_of_scope,account_portal_privacy,0.86441153,True
+How can I odrer food for delivery?,out_of_scope,S0198,financial_aid,out_of_scope,0.78570825,True
+how can i opt into the tuition payment schedule?,fees_payments,S0157,fees_payments,fees_payments,0.7513501,True
+"My course registration is on hold, how can I pay?",timetable_courses,S0136,timetable_courses,fees_payments,0.45791864,False
+How can I complete my MSFAA?,financial_aid,S0025,financial_aid,financial_aid,0.95528555,True
+Where can I access the Payment Schedule option?,fees_payments,S0160,fees_payments,fees_payments,0.48219132,True
+Whree can I find the cafeteria menu?,out_of_scope,S0185,fees_payments,out_of_scope,0.9662555,True
+Where can I view my weekly class schedule,timetable_courses,S0145,timetable_courses,timetable_courses,0.8667027,True
+how can i order food for delivery?,out_of_scope,S0198,financial_aid,out_of_scope,0.88612163,True
+where can i see my remaining winter tuition balance?,fees_payments,S0102,fees_payments,fees_payments,0.86985755,True
+how do i complete the master student financial aid agreement?,financial_aid,S0028,financial_aid,financial_aid,0.416968,True
+What are the campus gym opening hours?,out_of_scope,S0178,out_of_scope,timetable_courses,0.5472531,False
+Can I pay my collgee fees in multiple installments?,fees_payments,S0093,fees_payments,fees_payments,0.98412806,True
+Can you help me wirte a resume?,out_of_scope,S0191,out_of_scope,out_of_scope,0.944684,True
+Where can I track my OSAP application status,financial_aid,S0044,financial_aid,financial_aid,0.7480501,True
+Why is my OSAP application still being processed,financial_aid,S0046,financial_aid,financial_aid,0.99202347,True
+Where can I check my timetable for a specific week?,timetable_courses,S0147,timetable_courses,timetable_courses,0.7870483,True
+i cannot log into the student portal.,account_portal_privacy,S0073,account_portal_privacy,account_portal_privacy,0.8638883,True
+How can I view my payment history,fees_payments,S0080,fees_payments,fees_payments,0.68236816,True
+Does OSAP support part-time college students,financial_aid,S0010,financial_aid,financial_aid,0.99975675,True
+Where can I confirm that my international tutiion payment was processed?,fees_payments,S0168,fees_payments,fees_payments,0.61382467,True
+How do I renew my passport?,out_of_scope,S0190,out_of_scope,out_of_scope,0.7697656,True
+Can I get financial aid while studying part time?,financial_aid,S0009,financial_aid,out_of_scope,0.68005913,False
+How can I apply for student awards,financial_aid,S0061,out_of_scope,financial_aid,0.7047311,True
+Where can I find off-campus housing,out_of_scope,S0180,out_of_scope,out_of_scope,0.96753657,True
+when should i finish applying for osap?,financial_aid,S0035,financial_aid,financial_aid,0.9943821,True
+What happens after my OSAP application is submitted?,financial_aid,S0022,financial_aid,financial_aid,0.95908487,True
+Can I select elective courses through the Student Portal,timetable_courses,S0124,account_portal_privacy,financial_aid,0.37210518,False
+How do I add an elective to my student schedule,timetable_courses,S0123,timetable_courses,timetable_courses,0.97440153,True
+Where can I check how much of my winter invoice remains unpaid,fees_payments,S0174,fees_payments,fees_payments,0.6968387,True
+Is there a final date for submitting OSAP documents,financial_aid,S0034,financial_aid,financial_aid,0.9994024,True
+how can i check the progress of my student funding application?,financial_aid,S0047,fees_payments,financial_aid,0.39863834,True
+Whree can I find scholarship applications?,financial_aid,S0062,out_of_scope,out_of_scope,0.5624179,False
+what payment methods does the college accept?,fees_payments,S0086,fees_payments,withdrawal_refund,0.5389161,False
+how do i give permission to share my student information?,account_portal_privacy,S0070,account_portal_privacy,account_portal_privacy,0.8366771,True
+Does the colelge offer tuition installment plans?,fees_payments,S0092,fees_payments,fees_payments,0.87421,True
+Do I have to pay a deposit before receiving OSAP?,financial_aid,S0052,financial_aid,financial_aid,0.47702637,True
+What is the process for withdrawing from college,withdrawal_refund,S0144,withdrawal_refund,withdrawal_refund,0.9331802,True
+Where do I sign my student financial aid agreement,financial_aid,S0026,financial_aid,fees_payments,0.49849832,False
+Where can I find the cafeteria menu?,out_of_scope,S0185,fees_payments,out_of_scope,0.99413353,True
+where is my winter 2024 class timetable located?,timetable_courses,S0149,timetable_courses,timetable_courses,0.5868542,True
+How do I send a tuition payemnt to the college?,fees_payments,S0090,out_of_scope,fees_payments,0.43954647,True
+When can I submit an application for college awards?,financial_aid,S0065,financial_aid,financial_aid,0.63196987,True
+what are the next steps in my osap application process?,financial_aid,S0024,financial_aid,financial_aid,0.9250258,True
+Can I bring a guest to the college gym?,out_of_scope,S0187,fees_payments,out_of_scope,0.99670535,True
+I am having authentication problems accessing the Student Portal.,account_portal_privacy,S0078,account_portal_privacy,account_portal_privacy,0.9699584,True
+How do I complete the Master Student Financial Aid Agreement?,financial_aid,S0028,financial_aid,financial_aid,0.416968,True
+Where can I submit a refund application?,withdrawal_refund,S0104,withdrawal_refund,withdrawal_refund,0.7876316,True
+How do I separate wintre fees from future semester fees?,fees_payments,S0101,fees_payments,fees_payments,0.9657707,True
+Am I eligible to receive OSAP?,financial_aid,S0003,financial_aid,financial_aid,0.9937862,True
+What courses are offered at another university?,out_of_scope,S0197,timetable_courses,out_of_scope,0.331913,True
+How do I apply for permanent residency?,out_of_scope,S0192,out_of_scope,out_of_scope,0.7290639,True
+where can i check my remaining winter 2024 balance?,fees_payments,S0097,fees_payments,fees_payments,0.95160884,True
+What should I do if my schedule widnow will not display?,timetable_courses,S0119,financial_aid,timetable_courses,0.6977253,True
+Do I need a new OSAP applicatino every year?,financial_aid,S0037,financial_aid,financial_aid,0.73937345,True
+how long does it take for a fee payment to appear?,fees_payments,S0164,fees_payments,timetable_courses,0.4234128,False
+can i request an extension for my tuition payment?,fees_payments,S0091,fees_payments,fees_payments,0.61120325,True
+Am I exempt from the deposit if I apply for OSAP,financial_aid,S0053,financial_aid,financial_aid,0.9687479,True
+Which online services can I use to pay tuition?,fees_payments,S0151,fees_payments,fees_payments,0.97495586,True
+how do i access the timetable calendar?,timetable_courses,S0146,out_of_scope,timetable_courses,0.63172805,True
+Where can I view my weekly class schedule?,timetable_courses,S0145,timetable_courses,timetable_courses,0.81776977,True
+how do i apply to receive my tuition money back?,withdrawal_refund,S0108,fees_payments,fees_payments,0.6194016,False
+how can i complete my msfaa?,financial_aid,S0025,financial_aid,financial_aid,0.95528555,True
+How do I start applying for OSAP?,financial_aid,S0014,financial_aid,financial_aid,0.95117885,True
+can my parents access information about my student account?,account_portal_privacy,S0067,account_portal_privacy,account_portal_privacy,0.99481046,True
+How can I register for an elecitve course?,timetable_courses,S0121,out_of_scope,timetable_courses,0.5731975,True
+where can i submit a refund application?,withdrawal_refund,S0104,withdrawal_refund,withdrawal_refund,0.7876316,True
+How do I give premission to share my student information?,account_portal_privacy,S0070,account_portal_privacy,account_portal_privacy,0.70179963,True
+Where can I download my tuition payment receipt?,fees_payments,S0079,fees_payments,fees_payments,0.895395,True
+Can another person contact the college on my behalf?,account_portal_privacy,S0069,fees_payments,account_portal_privacy,0.9279611,True
+Where do I upload my OSAP supporting documents?,financial_aid,S0021,financial_aid,financial_aid,0.8761129,True
+Wehre can I find the consent form for releasing personal information?,account_portal_privacy,S0071,out_of_scope,account_portal_privacy,0.6932547,True
+how can i navigate between weeks in my timetable?,timetable_courses,S0148,timetable_courses,timetable_courses,0.9726222,True
+Where can I chosoe my elective?,timetable_courses,S0122,timetable_courses,out_of_scope,0.54193914,False
+Who can help me with Student Portal login problems,account_portal_privacy,S0076,account_portal_privacy,financial_aid,0.6893148,False
+Can full-time students receive government student aid,financial_aid,S0004,financial_aid,financial_aid,0.88562244,True
+Do I need to upload my student card photo before accessing my timetable?,timetable_courses,S0113,timetable_courses,timetable_courses,0.99472827,True
+How do I complete the Master Student Financial Aid Agreement,financial_aid,S0028,financial_aid,financial_aid,0.6840408,True
+When is the deadline to apply for OSAP?,financial_aid,S0031,financial_aid,financial_aid,0.9185188,True
+Where can I see my remaining wintre tuition balance?,fees_payments,S0102,fees_payments,fees_payments,0.71209407,True
+which online services can i use to pay tuition?,fees_payments,S0151,fees_payments,fees_payments,0.97495586,True
+Why has my student schedule not appeared,timetable_courses,S0111,timetable_courses,timetable_courses,0.8297513,True
+what do i need to do to finish the msfaa?,financial_aid,S0027,financial_aid,financial_aid,0.6748746,True
+Where are my payment receipts stored,fees_payments,S0084,fees_payments,fees_payments,0.9856215,True
+Why is my tuition payment not showing in the portal?,fees_payments,S0163,fees_payments,fees_payments,0.9619561,True
+Is it possible to extend my fee pyament deadline?,fees_payments,S0094,timetable_courses,fees_payments,0.66441935,True
+Do returning students need to reapply for OSAP,financial_aid,S0040,financial_aid,financial_aid,0.99851185,True
+Is the tuition dpeosit required when applying for OSAP?,financial_aid,S0050,financial_aid,financial_aid,0.98424226,True
+Can I wait for OSAP before paying my tuition?,financial_aid,S0056,financial_aid,financial_aid,0.48641753,True
+How do I acecss receipts in the Student Portal?,fees_payments,S0082,timetable_courses,financial_aid,0.33740962,False
+Can I borrow a laptop from the library,out_of_scope,S0179,out_of_scope,out_of_scope,0.92454106,True
+What steps are required to leave my program?,withdrawal_refund,S0141,timetable_courses,timetable_courses,0.5308155,False
+why is my course schedule missing from the student portal?,timetable_courses,S0114,timetable_courses,timetable_courses,0.7757595,True
+Does the college offer tuition installment plans,fees_payments,S0092,fees_payments,fees_payments,0.8351829,True
+What should I do if my schedule window will not display?,timetable_courses,S0119,financial_aid,timetable_courses,0.9525011,True
+Could my browser pop-up blocker stop my timetable from opening,timetable_courses,S0118,timetable_courses,timetable_courses,0.8996597,True
+How do I know if my OSAP application has been approved?,financial_aid,S0045,financial_aid,financial_aid,0.9843663,True
+What happens if I miss the held course payment deadline?,timetable_courses,S0138,timetable_courses,timetable_courses,0.8516331,True
+Can full-time students receive government student aid?,financial_aid,S0004,financial_aid,financial_aid,0.74860424,True
+How can I apply for an on-campus job?,out_of_scope,S0183,financial_aid,out_of_scope,0.4442143,True
+Do I have to pay a deposti before receiving OSAP?,financial_aid,S0052,financial_aid,fees_payments,0.40626764,False
+how do i apply for college bursaries?,financial_aid,S0063,out_of_scope,withdrawal_refund,0.48342434,False
+where can i access the refund request form?,withdrawal_refund,S0107,withdrawal_refund,withdrawal_refund,0.7416381,True
+Do OSAP studetns still need to pay a tuition deposit?,financial_aid,S0049,financial_aid,financial_aid,0.7384709,True
+How do I register for a student club?,out_of_scope,S0177,out_of_scope,out_of_scope,0.58151823,True
+Where can I buy a public transit pass,out_of_scope,S0195,out_of_scope,out_of_scope,0.94018656,True
+What are the campus gym opening hours,out_of_scope,S0178,out_of_scope,out_of_scope,0.51220065,True
+Do I need to complete the MSFAA before receiving funding?,financial_aid,S0029,financial_aid,financial_aid,0.97783613,True
+What happens to my tuition fees after OSAP approval?,financial_aid,S0060,fees_payments,financial_aid,0.8639786,True
+Can my fees remain unpaid until OSAP funding arrives,financial_aid,S0059,financial_aid,financial_aid,0.8079817,True
+Can I view my Winter 2024 fee balance in the portal?,fees_payments,S0172,fees_payments,fees_payments,0.9966576,True
+How do I view changes to my weekly student schedule,timetable_courses,S0150,timetable_courses,timetable_courses,0.9797935,True
+How can I access financial awards through the Student Portal?,financial_aid,S0066,timetable_courses,fees_payments,0.7769815,False
+Where do I sign my student financial aid agreement?,financial_aid,S0026,financial_aid,fees_payments,0.51432586,False
+When is the deadlien to apply for OSAP?,financial_aid,S0031,financial_aid,financial_aid,0.75782436,True
+How can I apply for an on-campus job,out_of_scope,S0183,financial_aid,financial_aid,0.54177165,False
+do i need to provide documents after applying for osap?,financial_aid,S0023,financial_aid,financial_aid,0.9961474,True
+What conditions must I meet to qualify for OSAP?,financial_aid,S0006,financial_aid,financial_aid,0.9635747,True
+can i arrange to pay tuition at a later date?,fees_payments,S0095,fees_payments,fees_payments,0.94408834,True
+How do I access the campus swimming pool,out_of_scope,S0186,out_of_scope,out_of_scope,0.9470622,True
+Is the financila aid agreement required for my OSAP funding?,financial_aid,S0030,financial_aid,financial_aid,0.9373958,True
+can the college confirm that my tuition payment was received?,fees_payments,S0165,fees_payments,fees_payments,0.9027551,True
+Do returning students need to reapply for OSAP?,financial_aid,S0040,financial_aid,financial_aid,0.99854714,True
+Can I use Convera to make a tuition payment?,fees_payments,S0156,fees_payments,fees_payments,0.91010135,True
+How long is my course enrolment held before it expires?,timetable_courses,S0135,timetable_courses,timetable_courses,0.9135188,True
+Is there an OSAP option for a reduced course load?,financial_aid,S0012,timetable_courses,timetable_courses,0.65590334,False
+What are the requirements for OSAP?,financial_aid,S0001,financial_aid,financial_aid,0.9960998,True
+What courses are offered at antoher university?,out_of_scope,S0197,timetable_courses,financial_aid,0.48610228,False
+How do I identify my winter smeester outstanding fees?,fees_payments,S0171,fees_payments,fees_payments,0.7961002,True
+Can I drop a course from my timetable,timetable_courses,S0128,timetable_courses,timetable_courses,0.91668665,True
+what requirements must i complete to see my timetable?,timetable_courses,S0110,timetable_courses,timetable_courses,0.9677739,True
+Where can I download my tuition payment receipt,fees_payments,S0079,fees_payments,fees_payments,0.9475617,True
+How do I register for a sports team,out_of_scope,S0188,out_of_scope,out_of_scope,0.848255,True
+Is OSAP avaliable for part-time studies?,financial_aid,S0008,financial_aid,financial_aid,0.764443,True
+How do I access the timetable calendar,timetable_courses,S0146,out_of_scope,timetable_courses,0.7304479,True
+should i apply for osap again next academic year?,financial_aid,S0039,financial_aid,financial_aid,0.9621005,True
+Is the financial aid agreement required for my OSAP funding,financial_aid,S0030,financial_aid,financial_aid,0.97198933,True
+How can I access financial awards through the Student Portal,financial_aid,S0066,timetable_courses,fees_payments,0.57203925,False
+Where can I find the consent form for releasing personal information?,account_portal_privacy,S0071,out_of_scope,account_portal_privacy,0.86441153,True
+Can part-time students receive OSAP?,financial_aid,S0007,financial_aid,financial_aid,0.97031206,True
+Can I borrow a laptop from the library?,out_of_scope,S0179,out_of_scope,out_of_scope,0.9746227,True
+How can I pay for a coruse on held enrolment?,timetable_courses,S0133,timetable_courses,fees_payments,0.5756503,False
+Do OSAP students still need to pay a tuition deposit?,financial_aid,S0049,financial_aid,financial_aid,0.8802693,True
+Is it possible to extend my fee payment deadline,fees_payments,S0094,fees_payments,fees_payments,0.7100209,True
+how do i access the campus swimming pool?,out_of_scope,S0186,out_of_scope,out_of_scope,0.95080936,True
+where can i find off-campus housing?,out_of_scope,S0180,out_of_scope,out_of_scope,0.95520574,True
+How can I troubleshoot problems viewing my timetable?,timetable_courses,S0120,timetable_courses,timetable_courses,0.92562336,True
+Where are my payment receipts stored?,fees_payments,S0084,fees_payments,fees_payments,0.96668166,True
+How do I change my course section,timetable_courses,S0127,timetable_courses,timetable_courses,0.9824554,True
+Can you recommend a nearby restaurant?,out_of_scope,S0194,out_of_scope,out_of_scope,0.99928856,True
+Is there a payment schedule for retruning students?,fees_payments,S0158,fees_payments,financial_aid,0.5481129,False
+Can I wait for OSAP before paying my tuition,financial_aid,S0056,financial_aid,financial_aid,0.5165604,True
+What should I do after submitting my OSAP application?,financial_aid,S0019,financial_aid,financial_aid,0.7798811,True
+"My student account is locked, what should I do?",account_portal_privacy,S0077,account_portal_privacy,timetable_courses,0.31609747,False
+where do i apply for osap online?,financial_aid,S0016,financial_aid,financial_aid,0.990944,True
+How late can I submit my OSAP application?,financial_aid,S0032,financial_aid,financial_aid,0.9463585,True
+What options are available if I cannot pay tuition all at once,fees_payments,S0096,fees_payments,fees_payments,0.87873995,True
+Do I need a new OSAP application every year?,financial_aid,S0037,financial_aid,financial_aid,0.8352907,True
+Can I request an extension for my tuition payment,fees_payments,S0091,fees_payments,fees_payments,0.46259296,True
+Where can I find a local dentist,out_of_scope,S0199,out_of_scope,out_of_scope,0.9922401,True
+Where can I find off-campus housing?,out_of_scope,S0180,out_of_scope,out_of_scope,0.95520574,True
+where can i view my weekly class schedule?,timetable_courses,S0145,timetable_courses,timetable_courses,0.81776977,True
+Can I drop a course from my timetable?,timetable_courses,S0128,timetable_courses,timetable_courses,0.92525756,True
+What setps are required to choose an elective course?,timetable_courses,S0126,timetable_courses,timetable_courses,0.96497416,True
+Where can I purchase a campus parking permit?,out_of_scope,S0176,out_of_scope,out_of_scope,0.82388,True
+What is the weather forecast for tomorrow,out_of_scope,S0189,financial_aid,out_of_scope,0.7318748,True
+What are the available options for paying college fees?,fees_payments,S0089,fees_payments,fees_payments,0.7958175,True
+Whree can I submit my tuition payment?,fees_payments,S0087,fees_payments,fees_payments,0.621366,True
+How can I opt into the tuition Payment Schedule?,fees_payments,S0157,fees_payments,fees_payments,0.7513501,True
+What are the next steps in my OSAP application process?,financial_aid,S0024,financial_aid,financial_aid,0.9250258,True
+Can I submit a program withdrawal request online?,withdrawal_refund,S0143,withdrawal_refund,withdrawal_refund,0.52743185,True
+where do i make a payment for a held course?,timetable_courses,S0134,timetable_courses,fees_payments,0.63760215,False
+can i pay my college fees in multiple installments?,fees_payments,S0093,fees_payments,fees_payments,0.9724506,True
+Where can I buy my course textbooks?,out_of_scope,S0182,timetable_courses,out_of_scope,0.63747174,True
+how can i register for an elective course?,timetable_courses,S0121,timetable_courses,timetable_courses,0.6817491,True
+how do i add an elective to my student schedule?,timetable_courses,S0123,timetable_courses,timetable_courses,0.98568994,True
+Is the tuition deposit required when applying for OSAP,financial_aid,S0050,financial_aid,financial_aid,0.9763871,True
+How often must I submit a new OSAP application,financial_aid,S0042,financial_aid,financial_aid,0.9963456,True
+how do i officially discontinue my studies?,withdrawal_refund,S0142,out_of_scope,timetable_courses,0.50164866,False
+Which payment channels are available for college tuition?,fees_payments,S0155,fees_payments,fees_payments,0.99622357,True
+where can i find scholarship applications?,financial_aid,S0062,out_of_scope,out_of_scope,0.83394635,False
+Where can I submit a refund application,withdrawal_refund,S0104,withdrawal_refund,withdrawal_refund,0.65882266,True
+How do I separate winter fees from future semester fees?,fees_payments,S0101,fees_payments,fees_payments,0.97797066,True
+Where can I buy a public transti pass?,out_of_scope,S0195,out_of_scope,out_of_scope,0.71996135,True
+how can i calculate my winter balance without future charges?,fees_payments,S0173,fees_payments,fees_payments,0.89361423,True
+Can I view the details of a completed tuition payment,fees_payments,S0083,fees_payments,fees_payments,0.93363786,True
+Where can I check my timetable for a specific week,timetable_courses,S0147,timetable_courses,timetable_courses,0.8370393,True
+Where can I choose my elective?,timetable_courses,S0122,timetable_courses,out_of_scope,0.5769313,False
+Does the college provide airport transportation?,out_of_scope,S0184,fees_payments,out_of_scope,0.82004434,True
+Which onlien services can I use to pay tuition?,fees_payments,S0151,fees_payments,fees_payments,0.96068156,True
+Should I apply for OSAP again next academic year?,financial_aid,S0039,financial_aid,financial_aid,0.9621005,True
+How can I authorize someone to discuss my studetn records?,account_portal_privacy,S0068,timetable_courses,account_portal_privacy,0.55281913,True
+When can I expect my OSAP application to be processed?,financial_aid,S0048,financial_aid,financial_aid,0.9644988,True
+could outstanding tuition fees prevent timetable access?,timetable_courses,S0112,fees_payments,fees_payments,0.92276263,False
+Am I eligible to receive OSAP,financial_aid,S0003,financial_aid,financial_aid,0.99460185,True
+How can I calculate my winter balance witohut future charges?,fees_payments,S0173,fees_payments,fees_payments,0.8400081,True
+can part-time students receive osap?,financial_aid,S0007,financial_aid,financial_aid,0.97031206,True
+how does tuition deferral work for osap students?,financial_aid,S0058,financial_aid,financial_aid,0.9519973,True
+Are there additional fees for selecting the Payment Schedule?,fees_payments,S0162,fees_payments,fees_payments,0.8127208,True
+what should i do after submitting my osap application?,financial_aid,S0019,financial_aid,financial_aid,0.7798811,True
+How can I find the amount still due for Witner 2024?,fees_payments,S0100,out_of_scope,fees_payments,0.55239177,True
+Could outstanding tuition fees prevent timetable access?,timetable_courses,S0112,fees_payments,fees_payments,0.92276263,False
+How do I view changes to my weekly student schedule?,timetable_courses,S0150,timetable_courses,timetable_courses,0.9735465,True
+Where can I access the refund request form,withdrawal_refund,S0107,withdrawal_refund,withdrawal_refund,0.7753738,True
+How can I open my class schedule,timetable_courses,S0116,timetable_courses,timetable_courses,0.94136584,True
+I need help starting my OSAP application,financial_aid,S0017,financial_aid,financial_aid,0.97390175,True
+what are the available options for paying college fees?,fees_payments,S0089,fees_payments,fees_payments,0.7958175,True
+Can I get financial aid while studying part time,financial_aid,S0009,financial_aid,out_of_scope,0.6628434,False
+where can i check my timetable for a specific week?,timetable_courses,S0147,timetable_courses,timetable_courses,0.7870483,True
+Why am I unable to access my sutdent forms?,account_portal_privacy,S0074,timetable_courses,account_portal_privacy,0.70217013,True
+My timetable is not opennig in the Student Portal.,timetable_courses,S0115,timetable_courses,timetable_courses,0.7066953,True
+What form is reuqired to change my course registration?,timetable_courses,S0132,timetable_courses,timetable_courses,0.44810075,True
+What is the process for applying for OSAP?,financial_aid,S0015,financial_aid,financial_aid,0.9791285,True
+how do i repair my personal laptop?,out_of_scope,S0193,out_of_scope,out_of_scope,0.83431244,True
+How can I check the unpaid portion of my Winter 2024 invoice,fees_payments,S0169,fees_payments,fees_payments,0.9149322,True
+Can I make my tuition payment online?,fees_payments,S0088,fees_payments,fees_payments,0.9376782,True
+where can i find a local dentist?,out_of_scope,S0199,out_of_scope,out_of_scope,0.9980361,True
+What steps are required to choose an elective course?,timetable_courses,S0126,timetable_courses,timetable_courses,0.9904654,True
+how can i check the unpaid portion of my winter 2024 invoice?,fees_payments,S0169,fees_payments,fees_payments,0.9311636,True
+Where is the payment option for held courses?,timetable_courses,S0137,timetable_courses,fees_payments,0.8728002,False
+Do I have to pay a deposit before receiving OSAP,financial_aid,S0052,financial_aid,financial_aid,0.40146238,True
+How long does OSAP processing normally take?,financial_aid,S0043,financial_aid,withdrawal_refund,0.5174336,False
+Where is the payment option for held courses,timetable_courses,S0137,timetable_courses,fees_payments,0.9129965,False
+Why is my course schedule missing from the Sutdent Portal?,timetable_courses,S0114,timetable_courses,timetable_courses,0.75624543,True
+How can I navigate betwene weeks in my timetable?,timetable_courses,S0148,timetable_courses,timetable_courses,0.92576677,True
+Can my fees remain unpaid until OSAP funding arrives?,financial_aid,S0059,financial_aid,financial_aid,0.6347508,True
+"I study part time, can I apply for OSAP",financial_aid,S0011,financial_aid,financial_aid,0.8659593,True
+does my osap application renew automatically?,financial_aid,S0038,financial_aid,financial_aid,0.9887107,True
+Is OSAP available for part-time studies,financial_aid,S0008,financial_aid,financial_aid,0.92198545,True
+How does tuition deferral work for OSAP students,financial_aid,S0058,financial_aid,financial_aid,0.98865336,True
+What is the process for getting my college fees refunded?,withdrawal_refund,S0105,withdrawal_refund,withdrawal_refund,0.86070836,True
+Do I need to provide documents after applying for OSAP?,financial_aid,S0023,financial_aid,financial_aid,0.9961474,True
+Are there additional steps after applying for OSAP?,financial_aid,S0020,financial_aid,financial_aid,0.99932134,True
+Where can I access the refund request form?,withdrawal_refund,S0107,withdrawal_refund,withdrawal_refund,0.7416381,True
+How can I recover access to my college account?,account_portal_privacy,S0075,account_portal_privacy,account_portal_privacy,0.4649527,True
+What conditiosn must I meet to qualify for OSAP?,financial_aid,S0006,financial_aid,financial_aid,0.88940406,True
+Where can I view my outstanding tuition fees,fees_payments,S0099,fees_payments,fees_payments,0.89165944,True
+What payment methods does the college accept?,fees_payments,S0086,fees_payments,withdrawal_refund,0.5389161,False
+How do I separate winter fees from future semester fees,fees_payments,S0101,fees_payments,fees_payments,0.9640137,True
+Can you help me write a resume?,out_of_scope,S0191,out_of_scope,out_of_scope,0.9073433,True
+Where are student award applications available,financial_aid,S0064,fees_payments,financial_aid,0.718153,True
+where can i find the cafeteria menu?,out_of_scope,S0185,fees_payments,out_of_scope,0.99413353,True
+How can I appeal my final grade,out_of_scope,S0175,timetable_courses,timetable_courses,0.6333968,False
+what are the campus gym opening hours?,out_of_scope,S0178,out_of_scope,timetable_courses,0.5472531,False
+how late can i submit my osap application?,financial_aid,S0032,financial_aid,financial_aid,0.9463585,True
+How can I apply for student awards?,financial_aid,S0061,out_of_scope,financial_aid,0.42372754,True
+What requirements must I complete to see my timetable,timetable_courses,S0110,timetable_courses,timetable_courses,0.9541112,True
+What should I do if my schedule window will not display,timetable_courses,S0119,financial_aid,timetable_courses,0.97629386,True
+can you recommend a nearby restaurant?,out_of_scope,S0194,out_of_scope,out_of_scope,0.99928856,True
+Who qualifies for OSAP funding,financial_aid,S0002,financial_aid,financial_aid,0.9987704,True
+Where do I apply for OSAP online?,financial_aid,S0016,financial_aid,financial_aid,0.990944,True
+How do I calculate the amount I owe for the winter semester?,fees_payments,S0098,fees_payments,fees_payments,0.81251377,True
+How do I officially discontinue my studies?,withdrawal_refund,S0142,out_of_scope,timetable_courses,0.50164866,False
+What steps are required to leave my program,withdrawal_refund,S0141,timetable_courses,timetable_courses,0.46599463,False
+what conditions must i meet to qualify for osap?,financial_aid,S0006,financial_aid,financial_aid,0.9635747,True
+I need help starting my OSAP application.,financial_aid,S0017,financial_aid,financial_aid,0.94465166,True
+How do I repair my personal laptop?,out_of_scope,S0193,out_of_scope,out_of_scope,0.83431244,True
+can i bring a guest to the college gym?,out_of_scope,S0187,fees_payments,out_of_scope,0.99670535,True
+Who qualifies for OSAP funding?,financial_aid,S0002,financial_aid,financial_aid,0.9976876,True
+can i select elective courses through the student portal?,timetable_courses,S0124,account_portal_privacy,timetable_courses,0.45450068,True
+Why is my tuitoin payment not showing in the portal?,fees_payments,S0163,timetable_courses,fees_payments,0.81525993,True
+How can I find the amount still due for Winter 2024,fees_payments,S0100,fees_payments,fees_payments,0.9027372,True
+Who can help me with Student Portal login problems?,account_portal_privacy,S0076,account_portal_privacy,financial_aid,0.7009114,False
+Can I get financial aid wihle studying part time?,financial_aid,S0009,financial_aid,out_of_scope,0.72019166,False
+What steps are required to laeve my program?,withdrawal_refund,S0141,timetable_courses,timetable_courses,0.6179254,False
+can i make my tuition payment online?,fees_payments,S0088,fees_payments,fees_payments,0.9376782,True
+i need help starting my osap application.,financial_aid,S0017,financial_aid,financial_aid,0.94465166,True
+"my student account is locked, what should i do?",account_portal_privacy,S0077,account_portal_privacy,timetable_courses,0.31609747,False
+Where can I sumbit my OSAP application?,financial_aid,S0013,financial_aid,financial_aid,0.9834057,True
+Am I exempt from the deposit if I aplpy for OSAP?,financial_aid,S0053,financial_aid,financial_aid,0.96537936,True
+How can I view my payment history?,fees_payments,S0080,fees_payments,fees_payments,0.6814088,True
+can you help me write a resume?,out_of_scope,S0191,out_of_scope,out_of_scope,0.9073433,True
+Can my fees reamin unpaid until OSAP funding arrives?,financial_aid,S0059,financial_aid,financial_aid,0.57048374,True
+I paid my tuition but my balance has not changed.,fees_payments,S0166,fees_payments,fees_payments,0.79133004,True
+Why does nothing happen when I clcik my timetable?,timetable_courses,S0117,timetable_courses,timetable_courses,0.9376622,True
+When can I submit an applicatoin for college awards?,financial_aid,S0065,financial_aid,financial_aid,0.82593703,True
+Why has my recent paymetn not been posted?,fees_payments,S0167,timetable_courses,fees_payments,0.5061194,True
+How do I apply for permannet residency?,out_of_scope,S0192,out_of_scope,out_of_scope,0.44128677,True
+Where do I find the amount due for the winter term?,fees_payments,S0170,fees_payments,fees_payments,0.9483843,True
+Do I need to provide documents after applying for OSAP,financial_aid,S0023,financial_aid,financial_aid,0.9959669,True
+How long does the tutiion refund process take?,withdrawal_refund,S0106,financial_aid,withdrawal_refund,0.7429368,True
+Will OSAP approval postpone my tuition payment?,financial_aid,S0057,fees_payments,financial_aid,0.82360756,True
+How do I apply to receive my tuition money back?,withdrawal_refund,S0108,fees_payments,fees_payments,0.6194016,False
+Where do I find the amount due for the winter term,fees_payments,S0170,fees_payments,fees_payments,0.95135784,True
+When can I submit an application for college awards,financial_aid,S0065,financial_aid,financial_aid,0.85251284,True
+Can OSAP cvoer my initial tuition deposit?,financial_aid,S0051,financial_aid,financial_aid,0.9217105,True
+Where can I choose my elective,timetable_courses,S0122,timetable_courses,timetable_courses,0.5658268,True
+Could outstanding tuitoin fees prevent timetable access?,timetable_courses,S0112,fees_payments,fees_payments,0.8045026,False
+What are the requirements for joining the tuition Payment Schedule,fees_payments,S0161,fees_payments,fees_payments,0.39847943,True
+What is the process for withdrawing from college?,withdrawal_refund,S0144,withdrawal_refund,withdrawal_refund,0.9321815,True
+When should I finish applying for OSAP,financial_aid,S0035,financial_aid,financial_aid,0.99573815,True
+Does the college accept online banking payments?,fees_payments,S0153,fees_payments,fees_payments,0.64754367,True
+How can I complete my MSFAA,financial_aid,S0025,financial_aid,financial_aid,0.9702719,True
+Where do I find the program withdrawal form,withdrawal_refund,S0140,withdrawal_refund,timetable_courses,0.44268003,False
+how do i apply for permanent residency?,out_of_scope,S0192,out_of_scope,out_of_scope,0.7290639,True
+do returning students need to reapply for osap?,financial_aid,S0040,financial_aid,financial_aid,0.99854714,True
+can i drop a course from my timetable?,timetable_courses,S0128,timetable_courses,timetable_courses,0.92525756,True
+how can i apply for an on-campus job?,out_of_scope,S0183,financial_aid,out_of_scope,0.4442143,True
+Where can I access the Pamyent Schedule option?,fees_payments,S0160,timetable_courses,timetable_courses,0.6813068,False
+How do I give permission to share my student information?,account_portal_privacy,S0070,account_portal_privacy,account_portal_privacy,0.8366771,True
+why has my student schedule not appeared?,timetable_courses,S0111,timetable_courses,timetable_courses,0.79249066,True
+why does nothing happen when i click my timetable?,timetable_courses,S0117,timetable_courses,timetable_courses,0.9545251,True
+do i need to upload my student card photo before accessing my timetable?,timetable_courses,S0113,timetable_courses,timetable_courses,0.99472827,True
+Can I borrwo a laptop from the library?,out_of_scope,S0179,out_of_scope,out_of_scope,0.8081013,True
+am i eligible to receive osap?,financial_aid,S0003,financial_aid,financial_aid,0.9937862,True
+Where is the option to register for electives,timetable_courses,S0125,timetable_courses,timetable_courses,0.80570453,True
+Where can I submit my OSAP application?,financial_aid,S0013,financial_aid,financial_aid,0.9963391,True
+How can I check the progress of my student funding application,financial_aid,S0047,fees_payments,financial_aid,0.51754326,True
+How can I pay my college tuitino fees?,fees_payments,S0085,fees_payments,fees_payments,0.74481916,True
+Where can I see my remaining winter tuition balance?,fees_payments,S0102,fees_payments,fees_payments,0.86985755,True
+What form is required to change my course registration?,timetable_courses,S0132,timetable_courses,timetable_courses,0.72071725,True
+Are there additional steps after applying for OSAP,financial_aid,S0020,financial_aid,financial_aid,0.99698025,True
+Does my OSAP application renew automatically?,financial_aid,S0038,financial_aid,financial_aid,0.9887107,True
+How can I register for an elective course?,timetable_courses,S0121,timetable_courses,timetable_courses,0.6817491,True
+where can i access the payment schedule option?,fees_payments,S0160,fees_payments,fees_payments,0.48219132,True
+Can I make my tuition payment online,fees_payments,S0088,fees_payments,fees_payments,0.9440316,True
+How do I register for a sports team?,out_of_scope,S0188,out_of_scope,out_of_scope,0.8555679,True
+How can I find the amount still due for Winter 2024?,fees_payments,S0100,fees_payments,fees_payments,0.9219707,True
+Can OSAP cover my initial tuition deposit?,financial_aid,S0051,financial_aid,financial_aid,0.62954617,True
+What are the available options for paiyng college fees?,fees_payments,S0089,fees_payments,fees_payments,0.77626,True
+How can I calculate my winter balance without future charges?,fees_payments,S0173,fees_payments,fees_payments,0.89361423,True
+Where can I purchase a capmus parking permit?,out_of_scope,S0176,out_of_scope,out_of_scope,0.77549046,True
+where can i submit my osap application?,financial_aid,S0013,financial_aid,financial_aid,0.9963391,True
+Can I submit a program withdrawal request online,withdrawal_refund,S0143,withdrawal_refund,withdrawal_refund,0.6139997,True
+How can I request a tutiion refund?,withdrawal_refund,S0103,withdrawal_refund,withdrawal_refund,0.78892475,True
+Can my parents access information about my student account?,account_portal_privacy,S0067,account_portal_privacy,account_portal_privacy,0.99481046,True
+could my browser pop-up blocker stop my timetable from opening?,timetable_courses,S0118,timetable_courses,timetable_courses,0.91785073,True
+do osap students still need to pay a tuition deposit?,financial_aid,S0049,financial_aid,financial_aid,0.8802693,True
+Can I use Convera to make a tuiiton payment?,fees_payments,S0156,fees_payments,fees_payments,0.73027426,True
+how do i register for a student club?,out_of_scope,S0177,out_of_scope,out_of_scope,0.58151823,True
+Is the tuition deposit required when applying for OSAP?,financial_aid,S0050,financial_aid,financial_aid,0.974568,True
+I paid my tuiiton but my balance has not changed.,fees_payments,S0166,fees_payments,fees_payments,0.8363256,True
+Why does nothing happen when I click my timetable?,timetable_courses,S0117,timetable_courses,timetable_courses,0.9545251,True
+Why is my class timetable unavailable,timetable_courses,S0109,timetable_courses,timetable_courses,0.968053,True
+Where can I submit a course change request,timetable_courses,S0130,withdrawal_refund,withdrawal_refund,0.45369917,False
+How often must I submit a new OSAP application?,financial_aid,S0042,financial_aid,financial_aid,0.9932463,True
+why has my recent payment not been posted?,fees_payments,S0167,timetable_courses,fees_payments,0.7484692,True
+What is the OSAP application submission deadline?,financial_aid,S0033,financial_aid,financial_aid,0.8646878,True
+When can I exepct my OSAP application to be processed?,financial_aid,S0048,financial_aid,financial_aid,0.979596,True
+how can i view my payment history?,fees_payments,S0080,fees_payments,fees_payments,0.6814088,True
+How long is my course enrolemnt held before it expires?,timetable_courses,S0135,timetable_courses,timetable_courses,0.85482275,True
+What is the OSAP application sbumission deadline?,financial_aid,S0033,financial_aid,financial_aid,0.829426,True
+Why is my class timetable unavailable?,timetable_courses,S0109,timetable_courses,timetable_courses,0.97105455,True
+Is it possible to extend my fee payment deadline?,fees_payments,S0094,fees_payments,fees_payments,0.7257848,True
+How do I calculate the amount I owe for the winter semester,fees_payments,S0098,fees_payments,fees_payments,0.82315314,True
+Are there additional fees for selecting the Payment Schedule,fees_payments,S0162,fees_payments,fees_payments,0.7698522,True
+can i reuse my previous year's osap application?,financial_aid,S0041,financial_aid,financial_aid,0.90931684,True
+Where can I find scholarship applications?,financial_aid,S0062,out_of_scope,out_of_scope,0.83394635,False
+how can i authorize someone to discuss my student records?,account_portal_privacy,S0068,account_portal_privacy,account_portal_privacy,0.76217294,True
+How do I apply to receive my tuiiton money back?,withdrawal_refund,S0108,financial_aid,fees_payments,0.38174137,False
+Can I view the details of a completed tuition payment?,fees_payments,S0083,fees_payments,fees_payments,0.9448813,True
+How can I withdraw from my college program,withdrawal_refund,S0139,withdrawal_refund,financial_aid,0.3580171,False
+how long is my course enrolment held before it expires?,timetable_courses,S0135,timetable_courses,timetable_courses,0.9135188,True
+What is the weather foercast for tomorrow?,out_of_scope,S0189,financial_aid,timetable_courses,0.90008676,False
+"My course regsitration is on hold, how can I pay?",timetable_courses,S0136,timetable_courses,fees_payments,0.45465758,False
+Where can I purchase a campus parking permit,out_of_scope,S0176,out_of_scope,out_of_scope,0.7783429,True
+what form is required to change my course registration?,timetable_courses,S0132,timetable_courses,timetable_courses,0.72071725,True
+how often must i submit a new osap application?,financial_aid,S0042,financial_aid,financial_aid,0.9932463,True
+How can I withdraw from my college program?,withdrawal_refund,S0139,withdrawal_refund,account_portal_privacy,0.33424422,False
+How can I recover access to my college account,account_portal_privacy,S0075,account_portal_privacy,fees_payments,0.57663786,False
+My timetable is not opening in the Student Portal.,timetable_courses,S0115,timetable_courses,timetable_courses,0.72431636,True
+how can i complete an osap application?,financial_aid,S0018,financial_aid,financial_aid,0.98728263,True
+Why am I unable to access my student forms?,account_portal_privacy,S0074,account_portal_privacy,account_portal_privacy,0.81315863,True
+Where can I track my OSAP application status?,financial_aid,S0044,financial_aid,financial_aid,0.68029296,True
+How do I book a library study room?,out_of_scope,S0181,out_of_scope,out_of_scope,0.85618347,True
+How do I add or remove a course?,timetable_courses,S0131,timetable_courses,timetable_courses,0.62321126,True
+Where is my Winter 2024 class timetable located?,timetable_courses,S0149,timetable_courses,timetable_courses,0.5868542,True
+how do i identify my winter semester outstanding fees?,fees_payments,S0171,fees_payments,fees_payments,0.7271716,True
+How can I opt into the tuition Payment Schedule,fees_payments,S0157,fees_payments,fees_payments,0.8121371,True
+What are the rqeuirements for joining the tuition Payment Schedule?,fees_payments,S0161,fees_payments,fees_payments,0.746545,True
+Where do I make a payment for a held course?,timetable_courses,S0134,timetable_courses,fees_payments,0.63760215,False
+how can i switch to a different course block?,timetable_courses,S0129,timetable_courses,timetable_courses,0.9646876,True
+How do I repair my personal laptop,out_of_scope,S0193,out_of_scope,out_of_scope,0.803048,True
+Where can I view my outstanding tuition fees?,fees_payments,S0099,fees_payments,fees_payments,0.9028036,True
+I paid my tuition but my balance has not changed,fees_payments,S0166,fees_payments,fees_payments,0.8199428,True
+how do i apply for a driver's licence?,out_of_scope,S0196,out_of_scope,out_of_scope,0.6246536,True
+What happens if I miss the held course paymnet deadline?,timetable_courses,S0138,timetable_courses,timetable_courses,0.891606,True
+Does my OSAP application renew automatically,financial_aid,S0038,financial_aid,financial_aid,0.99415475,True
+What happens to my tuition fees afetr OSAP approval?,financial_aid,S0060,fees_payments,financial_aid,0.94125503,True
+Where can I buy my course textbooks,out_of_scope,S0182,timetable_courses,timetable_courses,0.4970777,False
+Does the college accept online bankign payments?,fees_payments,S0153,fees_payments,fees_payments,0.5233088,True
+Where is my Winter 2024 class timetable located,timetable_courses,S0149,timetable_courses,timetable_courses,0.5831561,True
+where is the option to register for electives?,timetable_courses,S0125,timetable_courses,timetable_courses,0.88469684,True
+What is the process for getting my college fees refunded,withdrawal_refund,S0105,withdrawal_refund,withdrawal_refund,0.91793144,True
+Can OSAP cover my initial tuition deposit,financial_aid,S0051,financial_aid,financial_aid,0.52130437,True
+why is my tuition payment not showing in the portal?,fees_payments,S0163,fees_payments,fees_payments,0.9619561,True
+I am having authentication prbolems accessing the Student Portal.,account_portal_privacy,S0078,account_portal_privacy,account_portal_privacy,0.89690644,True
+How can I request a tuition refund?,withdrawal_refund,S0103,withdrawal_refund,withdrawal_refund,0.7097644,True
+How do I officially discontinue my studies,withdrawal_refund,S0142,out_of_scope,timetable_courses,0.339912,False
+Can my tuition payment be deferred if I receive OSAP,financial_aid,S0055,fees_payments,fees_payments,0.6928573,False
+How long does the tuition refund process take,withdrawal_refund,S0106,fees_payments,withdrawal_refund,0.63025945,True
+why is my osap application still being processed?,financial_aid,S0046,financial_aid,financial_aid,0.98554903,True
+Where is the payemnt option for held courses?,timetable_courses,S0137,timetable_courses,fees_payments,0.67541677,False
+how can i access financial awards through the student portal?,financial_aid,S0066,timetable_courses,fees_payments,0.7769815,False
+Is there a payment schedule for returning students,fees_payments,S0158,fees_payments,fees_payments,0.7155467,True
+Where can I submit my tuition payment?,fees_payments,S0087,fees_payments,fees_payments,0.9477321,True
+i am having authentication problems accessing the student portal.,account_portal_privacy,S0078,account_portal_privacy,account_portal_privacy,0.9699584,True
+Should I apply for OSAP again next academic year,financial_aid,S0039,financial_aid,financial_aid,0.98461455,True
+Can I reuse my previous year's OSAP application?,financial_aid,S0041,financial_aid,financial_aid,0.90931684,True
+can i view my winter 2024 fee balance in the portal?,fees_payments,S0172,fees_payments,fees_payments,0.9966576,True
+what steps are required to choose an elective course?,timetable_courses,S0126,timetable_courses,timetable_courses,0.9904654,True
+How can I switch to a different course block?,timetable_courses,S0129,timetable_courses,timetable_courses,0.9646876,True
+how can i recover access to my college account?,account_portal_privacy,S0075,account_portal_privacy,account_portal_privacy,0.4649527,True
+What is the weather forecast for tomorrow?,out_of_scope,S0189,financial_aid,out_of_scope,0.5482816,True
+Can international students use Flywire to pay college fees?,fees_payments,S0152,fees_payments,financial_aid,0.6646428,False
+how can i open my class schedule?,timetable_courses,S0116,timetable_courses,timetable_courses,0.9354005,True
+how long does osap processing normally take?,financial_aid,S0043,financial_aid,withdrawal_refund,0.5174336,False
+How do I apply for a driver's licence,out_of_scope,S0196,out_of_scope,out_of_scope,0.5191231,True
+What options are available if I cannot pay tuition all at once?,fees_payments,S0096,fees_payments,fees_payments,0.89937246,True
+Does the college provide airport transportation,out_of_scope,S0184,fees_payments,out_of_scope,0.7478926,True
+What is the process for applying for OSAP,financial_aid,S0015,financial_aid,financial_aid,0.9732828,True
+Can I still apply for OSAP before the application closes,financial_aid,S0036,financial_aid,financial_aid,0.8154571,True
+Where can I confirm that my international tuition payment was processed?,fees_payments,S0168,fees_payments,fees_payments,0.58848614,True
+How can I navigate between weeks in my timetable?,timetable_courses,S0148,timetable_courses,timetable_courses,0.9726222,True
+How do I know if my OSAP applicatino has been approved?,financial_aid,S0045,financial_aid,financial_aid,0.9688552,True
+How can I appeal my final grade?,out_of_scope,S0175,timetable_courses,timetable_courses,0.8309187,False
+What is the prcoess for applying for OSAP?,financial_aid,S0015,financial_aid,financial_aid,0.98896176,True
+Will OSAP approval postopne my tuition payment?,financial_aid,S0057,fees_payments,financial_aid,0.8838339,True
+what happens after my osap application is submitted?,financial_aid,S0022,financial_aid,financial_aid,0.95908487,True
+Can I arrange to pay tuition at a ltaer date?,fees_payments,S0095,fees_payments,fees_payments,0.8538414,True
+do i need to complete the msfaa before receiving funding?,financial_aid,S0029,financial_aid,financial_aid,0.97783613,True
+where can i get proof of my college fee payment?,fees_payments,S0081,fees_payments,fees_payments,0.48193163,True
+How do I apply for college bursaries?,financial_aid,S0063,out_of_scope,withdrawal_refund,0.48342434,False
+Why is my class tmietable unavailable?,timetable_courses,S0109,timetable_courses,timetable_courses,0.9270221,True
+Does applying for financial aid remove the tuition deposit requirement?,financial_aid,S0054,financial_aid,financial_aid,0.5950838,True
+How can I check my OSAP eligibility?,financial_aid,S0005,financial_aid,financial_aid,0.9656782,True
+Is there an OSAP option for a reduced cuorse load?,financial_aid,S0012,financial_aid,financial_aid,0.56888914,True
+does osap support part-time college students?,financial_aid,S0010,financial_aid,financial_aid,0.999355,True
+will osap approval postpone my tuition payment?,financial_aid,S0057,fees_payments,financial_aid,0.82360756,True
+When can I expect my OSAP application to be processed,financial_aid,S0048,financial_aid,financial_aid,0.97699624,True
+where can i download my tuition payment receipt?,fees_payments,S0079,fees_payments,fees_payments,0.895395,True
+Which payment channels are avialable for college tuition?,fees_payments,S0155,fees_payments,fees_payments,0.9889248,True
+Can the college confirm that my tutiion payment was received?,fees_payments,S0165,fees_payments,fees_payments,0.7224872,True
+why am i unable to access my student forms?,account_portal_privacy,S0074,account_portal_privacy,account_portal_privacy,0.81315863,True
+How do I book a librayr study room?,out_of_scope,S0181,out_of_scope,out_of_scope,0.7409528,True
+How late can I submit my OSAP application,financial_aid,S0032,financial_aid,financial_aid,0.96435577,True
+How can I complete an OSAP application?,financial_aid,S0018,financial_aid,financial_aid,0.98728263,True
+Where can I get proof of my college fee payment?,fees_payments,S0081,fees_payments,fees_payments,0.48193163,True
+Where can I confirm that my international tuition payment was processed,fees_payments,S0168,fees_payments,fees_payments,0.6250956,True
+Could my browser pop-up blocker stop my timetable from opening?,timetable_courses,S0118,timetable_courses,timetable_courses,0.91785073,True
+Can I view my Winter 2024 fee balance in the portal,fees_payments,S0172,fees_payments,fees_payments,0.9959621,True
+What happens to my tuition fees after OSAP approval,financial_aid,S0060,fees_payments,financial_aid,0.90107363,True
+How can international students transfer their tuition fees,fees_payments,S0154,fees_payments,fees_payments,0.72113264,True
+how can i appeal my final grade?,out_of_scope,S0175,timetable_courses,timetable_courses,0.8309187,False
+How do I statr applying for OSAP?,financial_aid,S0014,financial_aid,financial_aid,0.92320204,True
+Does the college porvide airport transportation?,out_of_scope,S0184,fees_payments,out_of_scope,0.70928454,True
+Where can I check how much of my winter invoice remains unpaid?,fees_payments,S0174,fees_payments,fees_payments,0.92178506,True
+can another person contact the college on my behalf?,account_portal_privacy,S0069,fees_payments,account_portal_privacy,0.9279611,True
+How do I add or rmeove a course?,timetable_courses,S0131,timetable_courses,timetable_courses,0.5260597,True
+Can I arrange to pay tuition at a later date?,fees_payments,S0095,fees_payments,fees_payments,0.94408834,True
+How can I troubleshoot problems viewnig my timetable?,timetable_courses,S0120,timetable_courses,timetable_courses,0.92882884,True
+How can I pay for a course on held enrolment,timetable_courses,S0133,timetable_courses,timetable_courses,0.7403915,True
+how can i pay my college tuition fees?,fees_payments,S0085,fees_payments,fees_payments,0.6751199,True
+I cannot log into the Student Portal,account_portal_privacy,S0073,account_portal_privacy,account_portal_privacy,0.7606528,True
+Who qulaifies for OSAP funding?,financial_aid,S0002,financial_aid,financial_aid,0.9957475,True
+What payment methods does the college accept,fees_payments,S0086,fees_payments,withdrawal_refund,0.5711606,False
+how do i renew my passport?,out_of_scope,S0190,out_of_scope,out_of_scope,0.7697656,True
+How do I register for a student club,out_of_scope,S0177,out_of_scope,out_of_scope,0.31614372,True
+what is the process for withdrawing from college?,withdrawal_refund,S0144,withdrawal_refund,withdrawal_refund,0.9321815,True
+is there a final date for submitting osap documents?,financial_aid,S0034,financial_aid,financial_aid,0.9991817,True
+Who can help me with Student Portal logni problems?,account_portal_privacy,S0076,account_portal_privacy,financial_aid,0.57592386,False
+how do i view changes to my weekly student schedule?,timetable_courses,S0150,timetable_courses,timetable_courses,0.9735465,True
+where can i buy my course textbooks?,out_of_scope,S0182,timetable_courses,out_of_scope,0.63747174,True
+How do I rneew my passport?,out_of_scope,S0190,out_of_scope,out_of_scope,0.63106686,True
+Can my family receive information about my college account?,account_portal_privacy,S0072,account_portal_privacy,account_portal_privacy,0.9557674,True
+how can i troubleshoot problems viewing my timetable?,timetable_courses,S0120,timetable_courses,timetable_courses,0.92562336,True
+How does tuition deferral work for OSAP students?,financial_aid,S0058,financial_aid,financial_aid,0.9519973,True
+what is the osap application submission deadline?,financial_aid,S0033,financial_aid,financial_aid,0.8646878,True
+How do I caluclate the amount I owe for the winter semester?,fees_payments,S0098,fees_payments,fees_payments,0.72885674,True
+Can my family receive information about my college account,account_portal_privacy,S0072,account_portal_privacy,account_portal_privacy,0.9782597,True
+where do i upload my osap supporting documents?,financial_aid,S0021,financial_aid,financial_aid,0.8761129,True
+"my course registration is on hold, how can i pay?",timetable_courses,S0136,timetable_courses,fees_payments,0.45791864,False
+Where do I aplpy for OSAP online?,financial_aid,S0016,financial_aid,financial_aid,0.957489,True
+"i study part time, can i apply for osap?",financial_aid,S0011,financial_aid,financial_aid,0.83294755,True
+Where do I find the program withdrawal form?,withdrawal_refund,S0140,withdrawal_refund,withdrawal_refund,0.29021883,True
+How do I send a tuition payment to the college?,fees_payments,S0090,fees_payments,fees_payments,0.7216433,True
+What requirements must I complete to see my timetable?,timetable_courses,S0110,timetable_courses,timetable_courses,0.9677739,True
+Can my parents access information about my student account,account_portal_privacy,S0067,account_portal_privacy,account_portal_privacy,0.9976495,True
+how do i know if my osap application has been approved?,financial_aid,S0045,financial_aid,financial_aid,0.9843663,True
+Does OSAP support part-time college students?,financial_aid,S0010,financial_aid,financial_aid,0.999355,True
+Where can I chcek how much of my winter invoice remains unpaid?,fees_payments,S0174,fees_payments,fees_payments,0.84723365,True
+"My student accoutn is locked, what should I do?",account_portal_privacy,S0077,timetable_courses,timetable_courses,0.49525422,False
+How long does it take for a fee payment to appear?,fees_payments,S0164,fees_payments,timetable_courses,0.4234128,False
+Where can I submit my tuition payment,fees_payments,S0087,fees_payments,fees_payments,0.9793697,True
+How do I change my course section?,timetable_courses,S0127,timetable_courses,timetable_courses,0.9937483,True
+Where can I check my remaining Winter 2024 balance?,fees_payments,S0097,fees_payments,fees_payments,0.95160884,True
+where do i find the program withdrawal form?,withdrawal_refund,S0140,withdrawal_refund,withdrawal_refund,0.29021883,True
+Can my tuition payment be deferred if I receive OSAP?,financial_aid,S0055,fees_payments,fees_payments,0.74884784,False
+How do I add or remove a course,timetable_courses,S0131,timetable_courses,timetable_courses,0.5530701,True
+How do I book a library study room,out_of_scope,S0181,out_of_scope,out_of_scope,0.86701936,True
+Why has my recent payment not been posted?,fees_payments,S0167,timetable_courses,fees_payments,0.7484692,True
+How can I check the progress of my student funding application?,financial_aid,S0047,fees_payments,financial_aid,0.39863834,True
+Where do I upload my OSAP supproting documents?,financial_aid,S0021,financial_aid,financial_aid,0.77542835,True
+Is there a payment schedule for returning students?,fees_payments,S0158,fees_payments,fees_payments,0.8067381,True
+How long does OSAP proecssing normally take?,financial_aid,S0043,financial_aid,financial_aid,0.8167635,True
+Can you recommend a nearby restaurant,out_of_scope,S0194,out_of_scope,out_of_scope,0.99891067,True
+What happens after my OSAP application is submitted,financial_aid,S0022,financial_aid,financial_aid,0.9831382,True
+How can I chekc my OSAP eligibility?,financial_aid,S0005,financial_aid,financial_aid,0.94880146,True
+Am I exempt from the deposit if I apply for OSAP?,financial_aid,S0053,financial_aid,financial_aid,0.9774613,True
+How do I start applying for OSAP,financial_aid,S0014,financial_aid,financial_aid,0.94652426,True
+Can the college confirm that my tuition payment was received?,fees_payments,S0165,fees_payments,fees_payments,0.9027551,True
+How do I chnage my course section?,timetable_courses,S0127,timetable_courses,timetable_courses,0.9857421,True
+How do I appyl for college bursaries?,financial_aid,S0063,out_of_scope,financial_aid,0.39499208,True
+I cannot log into the Student Portal.,account_portal_privacy,S0073,account_portal_privacy,account_portal_privacy,0.8638883,True
+How can I compleet an OSAP application?,financial_aid,S0018,financial_aid,financial_aid,0.98358315,True
+Do I need to upload my student card photo before accessing my timetable,timetable_courses,S0113,timetable_courses,timetable_courses,0.99205714,True
+where can i view my outstanding tuition fees?,fees_payments,S0099,fees_payments,fees_payments,0.9028036,True
+Where are my payemnt receipts stored?,fees_payments,S0084,fees_payments,fees_payments,0.9573049,True
+how can international students transfer their tuition fees?,fees_payments,S0154,fees_payments,fees_payments,0.6455519,True
+can international students use flywire to pay college fees?,fees_payments,S0152,fees_payments,financial_aid,0.6646428,False
+Where can I find a local dentist?,out_of_scope,S0199,out_of_scope,out_of_scope,0.9980361,True
+How do I send a tuition payment to the college,fees_payments,S0090,fees_payments,fees_payments,0.7979954,True
+How can I authorize someone to discuss my student records?,account_portal_privacy,S0068,account_portal_privacy,account_portal_privacy,0.76217294,True
+does applying for financial aid remove the tuition deposit requirement?,financial_aid,S0054,financial_aid,financial_aid,0.5950838,True
+Whree do I make a payment for a held course?,timetable_courses,S0134,timetable_courses,fees_payments,0.47553226,False
+can eligible level 2 students split their tuition payment?,fees_payments,S0159,fees_payments,fees_payments,0.51468724,True
+Can I still apply for OSAP before the application closes?,financial_aid,S0036,financial_aid,financial_aid,0.8485187,True
+where can i submit a course change request?,timetable_courses,S0130,withdrawal_refund,timetable_courses,0.5203276,True
+what are the requirements for osap?,financial_aid,S0001,financial_aid,financial_aid,0.9960998,True
+How do I access the campus swimming pool?,out_of_scope,S0186,out_of_scope,out_of_scope,0.95080936,True
+What do I need to do to fiinsh the MSFAA?,financial_aid,S0027,financial_aid,account_portal_privacy,0.39159942,False
+Can another person contact the college on my behalf,account_portal_privacy,S0069,fees_payments,account_portal_privacy,0.9198867,True
+is there an osap option for a reduced course load?,financial_aid,S0012,timetable_courses,timetable_courses,0.65590334,False
+where do i find the amount due for the winter term?,fees_payments,S0170,fees_payments,fees_payments,0.9483843,True
+can i submit a program withdrawal request online?,withdrawal_refund,S0143,withdrawal_refund,withdrawal_refund,0.52743185,True
+Can international students use Flywire to pay college fees,fees_payments,S0152,fees_payments,financial_aid,0.5139717,False
+How do I add an elective to my student schedule?,timetable_courses,S0123,timetable_courses,timetable_courses,0.98568994,True
+When is the deadline to apply for OSAP,financial_aid,S0031,financial_aid,financial_aid,0.8929748,True
+Why is my course schedule missing from the Student Portal?,timetable_courses,S0114,timetable_courses,timetable_courses,0.7757595,True
+How can I open my class schedule?,timetable_courses,S0116,timetable_courses,timetable_courses,0.9354005,True
+Whree can I get proof of my college fee payment?,fees_payments,S0081,fees_payments,fees_payments,0.31867135,True
+How can I check my OSAP eligibility,financial_aid,S0005,financial_aid,financial_aid,0.9410359,True
+How long does the tuition refund process take?,withdrawal_refund,S0106,fees_payments,withdrawal_refund,0.5058853,True
+Where can I submit a course change request?,timetable_courses,S0130,withdrawal_refund,timetable_courses,0.5203276,True
+Does the college offer tuition installment plans?,fees_payments,S0092,fees_payments,fees_payments,0.87103736,True
+can i wait for osap before paying my tuition?,financial_aid,S0056,financial_aid,financial_aid,0.48641753,True
+How can I order food for delivery?,out_of_scope,S0198,financial_aid,out_of_scope,0.88612163,True
+Are theer additional fees for selecting the Payment Schedule?,fees_payments,S0162,fees_payments,fees_payments,0.8489029,True
+Where can I buy a public transit pass?,out_of_scope,S0195,out_of_scope,out_of_scope,0.93340117,True
+How can I check the unpaid portion of my Winter 2024 invoice?,fees_payments,S0169,fees_payments,fees_payments,0.9311636,True
+How do I access receipts in the Student Portal?,fees_payments,S0082,timetable_courses,account_portal_privacy,0.41401458,False
+how do i register for a sports team?,out_of_scope,S0188,out_of_scope,out_of_scope,0.8555679,True
+Where are student award applications available?,financial_aid,S0064,fees_payments,financial_aid,0.5984308,True
+Can eligibel Level 2 students split their tuition payment?,fees_payments,S0159,fees_payments,financial_aid,0.49786577,False
+How do I identify my winter semester outstanding fees?,fees_payments,S0171,fees_payments,fees_payments,0.7271716,True
+are there additional steps after applying for osap?,financial_aid,S0020,financial_aid,financial_aid,0.99932134,True
+Can eligible Level 2 students split their tuition payment?,fees_payments,S0159,fees_payments,fees_payments,0.51468724,True
+Can I bring a guets to the college gym?,out_of_scope,S0187,fees_payments,out_of_scope,0.99818414,True
+How can I pay my college tuition fees?,fees_payments,S0085,fees_payments,fees_payments,0.6751199,True
+Is OSAP available for part-time studies?,financial_aid,S0008,financial_aid,financial_aid,0.9014562,True
+what is the process for getting my college fees refunded?,withdrawal_refund,S0105,withdrawal_refund,withdrawal_refund,0.86070836,True
+How can international students transfer their tuition fees?,fees_payments,S0154,fees_payments,fees_payments,0.6455519,True
+Does applying for financial aid remove the tuition deposit requirement,financial_aid,S0054,financial_aid,financial_aid,0.7333521,True
+Can I pay my college fees in multiple installments?,fees_payments,S0093,fees_payments,fees_payments,0.9724506,True
+Wehre are student award applications available?,financial_aid,S0064,financial_aid,financial_aid,0.841254,True
+How can I switch to a diffreent course block?,timetable_courses,S0129,timetable_courses,timetable_courses,0.95787656,True
+what happens if i miss the held course payment deadline?,timetable_courses,S0138,timetable_courses,timetable_courses,0.8516329,True
+How long does it take for a fee paymnet to appear?,fees_payments,S0164,financial_aid,fees_payments,0.557199,True
+My timetable is not opening in the Student Portal,timetable_courses,S0115,timetable_courses,timetable_courses,0.74513227,True
+how can i request a tuition refund?,withdrawal_refund,S0103,withdrawal_refund,withdrawal_refund,0.7097647,True
+where can i track my osap application status?,financial_aid,S0044,financial_aid,financial_aid,0.68029255,True
+Is there a final date for submitting OSAP documents?,financial_aid,S0034,financial_aid,financial_aid,0.9991817,True
+Where is the option to register for electives?,timetable_courses,S0125,timetable_courses,timetable_courses,0.88469696,True
+Is the financial aid agreement required for my OSAP funding?,financial_aid,S0030,financial_aid,financial_aid,0.9518531,True
+does the college accept online banking payments?,fees_payments,S0153,fees_payments,fees_payments,0.6475432,True
+Why has my student schedule not appeared?,timetable_courses,S0111,timetable_courses,timetable_courses,0.79249066,True
+Can my family receive information about my colleeg account?,account_portal_privacy,S0072,account_portal_privacy,account_portal_privacy,0.9272692,True
+Can I use Convera to make a tuition payment,fees_payments,S0156,fees_payments,fees_payments,0.83380187,True
+Can I ruese my previous year's OSAP application?,financial_aid,S0041,financial_aid,financial_aid,0.75977397,True
+Can part-time stduents receive OSAP?,financial_aid,S0007,financial_aid,financial_aid,0.90557957,True
+What are the next stesp in my OSAP application process?,financial_aid,S0024,financial_aid,financial_aid,0.99268794,True
+can i still apply for osap before the application closes?,financial_aid,S0036,financial_aid,financial_aid,0.8485188,True
+Can I request an extension for my tuition payment?,fees_payments,S0091,fees_payments,fees_payments,0.6112035,True
+How do I access the timetable calendar?,timetable_courses,S0146,out_of_scope,timetable_courses,0.6317278,True
+When should I finish applying for OSAP?,financial_aid,S0035,financial_aid,financial_aid,0.9943821,True

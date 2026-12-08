@@ -1,0 +1,40 @@
+stages:
+
+  prepare_data:
+    cmd: python -m src.prepare_data
+
+    deps:
+      - src/prepare_data.py
+      - src/preprocessing.py
+      - data/curated/faq_reviewed.csv
+      - data/curated/intent_seeds.csv
+
+    params:
+      - seed
+      - prepare
+
+    outs:
+      - data/processed/intent_dataset.csv
+
+  evaluate_retrieval:
+    cmd: python -m src.evaluate_retrieval
+
+    deps:
+      - src/evaluate_retrieval.py
+      - src/faq_retrieval.py
+      - src/preprocessing.py
+      - data/curated/faq_reviewed.csv
+      - data/processed/intent_dataset.csv
+      - data/heldout/heldout_queries.csv
+
+    params:
+      - retrieval
+
+    outs:
+      - reports/retrieval_results.csv
+      - reports/retrieval_errors.csv
+      - reports/retrieval_intent_metrics.csv
+
+    metrics:
+      - reports/retrieval_metrics.json:
+          cache: false

@@ -1,0 +1,38 @@
+stages:
+  fetch_encoder:
+    cmd: python -m src.fetch_encoder
+    deps:
+      - src/fetch_encoder.py
+      - requirements.txt
+    params:
+      - encoder
+    outs:
+      - model/encoder
+
+  train_intent:
+    cmd: python -m src.train_intent
+    deps:
+      - data/processed/intent_dataset.csv
+      - model/encoder
+      - src/train_intent.py
+      - src/embeddings.py
+      - src/train_utils.py
+      - src/intent_classifier.py
+      - requirements.txt
+    params:
+      - seed
+      - intent
+      - encoder
+    outs:
+      - model/intent
+      - reports/intent_baseline_confusion.csv
+      - reports/intent_baseline_cv.csv
+      - reports/intent_mlp_confusion.csv
+      - reports/intent_mlp_cv.csv
+      - reports/intent_oof_predictions.csv
+      - reports/intent_thresholds.csv
+      - reports/intent_training_history.json
+      - reports/intent_tuning.csv
+    metrics:
+      - reports/intent_metrics.json:
+          cache: false

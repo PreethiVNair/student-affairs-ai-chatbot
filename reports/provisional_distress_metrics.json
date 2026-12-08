@@ -1,0 +1,25 @@
+{
+    "evaluation_type": "provisional_synthetic_test",
+    "test_messages": 45,
+    "ml_model": {
+        "true_positives": 15,
+        "true_negatives": 28,
+        "false_positives": 1,
+        "false_negatives": 1,
+        "accuracy": 0.9556,
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1_score": 0.9375
+    },
+    "combined_ml_and_rules": {
+        "true_positives": 16,
+        "true_negatives": 28,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "accuracy": 0.9778,
+        "precision": 0.9412,
+        "recall": 1.0,
+        "f1_score": 0.9697
+    },
+    "limitation": "Assistant-generated provisional dataset; not the team's original independent held-out test set."
+}

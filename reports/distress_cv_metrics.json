@@ -1,0 +1,61 @@
+{
+    "dataset_size": 240,
+    "embedding_dimension": 768,
+    "cross_validation": "StratifiedGroupKFold",
+    "number_of_folds": 5,
+    "group_column": "scenario_id",
+    "initial_threshold": 0.5,
+    "fold_results": [
+        {
+            "fold": 1,
+            "best_epoch": 20,
+            "best_val_loss": 0.08559676259756088,
+            "accuracy": 0.9375,
+            "macro_precision": 0.9363636363636364,
+            "macro_recall": 0.921875,
+            "macro_f1": 0.9285359801488834
+        },
+        {
+            "fold": 2,
+            "best_epoch": 22,
+            "best_val_loss": 0.06917226314544678,
+            "accuracy": 0.9375,
+            "macro_precision": 0.9277777777777778,
+            "macro_recall": 0.9383301707779885,
+            "macro_f1": 0.9325526932084309
+        },
+        {
+            "fold": 3,
+            "best_epoch": 36,
+            "best_val_loss": 0.031851980835199356,
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0
+        },
+        {
+            "fold": 4,
+            "best_epoch": 40,
+            "best_val_loss": 0.014727391302585602,
+            "accuracy": 1.0,
+            "macro_precision": 1.0,
+            "macro_recall": 1.0,
+            "macro_f1": 1.0
+        },
+        {
+            "fold": 5,
+            "best_epoch": 21,
+            "best_val_loss": 0.06443656235933304,
+            "accuracy": 0.9791666666666666,
+            "macro_precision": 0.984375,
+            "macro_recall": 0.9705882352941176,
+            "macro_f1": 0.976911976911977
+        }
+    ],
+    "overall_oof_metrics": {
+        "accuracy": 0.9708333333333333,
+        "macro_precision": 0.9691888573401888,
+        "macro_recall": 0.9665750915750915,
+        "macro_f1": 0.9678598075414666
+    }
+}

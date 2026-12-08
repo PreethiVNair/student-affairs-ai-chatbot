@@ -1,0 +1,6 @@
+expected_intent,account_portal_privacy,fees_payments,financial_aid,timetable_courses,withdrawal_refund
+account_portal_privacy,23,6,3,4,0
+fees_payments,0,81,49,13,1
+financial_aid,0,10,188,0,0
+timetable_courses,0,18,5,85,0
+withdrawal_refund,0,0,12,3,21

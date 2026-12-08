@@ -1,0 +1,56 @@
+
+resources:
+  - id: conestoga_counselling
+    name: Conestoga Counselling Services
+    type: student_support
+    contact: counselling@conestogac.on.ca
+    availability: "By appointment; same-day appointments may be available but are not guaranteed"
+    description: "Free and confidential counselling for enrolled students living in Ontario."
+    source_url: "https://studentsuccess.conestogac.on.ca/health-and-wellness"
+    verified_on: "2026-12-06"
+
+  - id: conestoga_care_team
+    name: Conestoga CARE Team
+    type: student_support
+    contact: "CARE Referral Form through the Student Success website"
+    availability: "Refer through the official CARE Team service"
+    description: "Supports students experiencing challenging situations and connects them with appropriate resources."
+    source_url: "https://studentsuccess.conestogac.on.ca/care-team"
+    verified_on: "2026-12-06"
+
+  - id: suicide_crisis_helpline
+    name: 988 Suicide Crisis Helpline
+    type: crisis_support
+    contact: "Call or text 988"
+    availability: "24 hours a day, 7 days a week"
+    description: "Free crisis support in Canada."
+    source_url: "https://988.ca/"
+    verified_on: "2026-12-06"
+
+  - id: emergency_services
+    name: Emergency Services
+    type: emergency
+    contact: "911"
+    availability: "24 hours a day, 7 days a week"
+    description: "For immediate danger or urgent medical emergencies."
+    source_url: "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+    verified_on: "2026-12-06"
+
+  - id: campus_security
+    name: Conestoga Campus Safety and Security
+    type: campus_emergency
+    contact: "519-748-5220 ext. 5555"
+    availability: "For on-campus emergencies"
+    description: "Contact campus safety for emergencies on campus."
+    source_url: "https://www.conestogac.on.ca/contact"
+    verified_on: "2026-12-06"
+
+  - id: ssa
+    name: Student Success Advisor
+    type: student_support
+    contact: "Book an appointment through the Conestoga Student Success Portal"
+    portal_url: "https://successportal.conestogac.on.ca/"
+    availability: "Appointment booking through the student portal; sign-in may be required"
+    description: "Students can book appointments with a Student Success Advisor for academic and student support."
+    source_url: "https://studentsuccess.conestogac.on.ca/"
+    verified_on: "2026-12-07"

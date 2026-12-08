@@ -1,0 +1,60 @@
+# Official Conestoga College reference resources
+
+verification_date: "2026-12-05"
+
+historical_notice: >
+  The FAQ knowledge base contains historical information
+  from Winter 2024. Policies, fees, deadlines and
+  eligibility requirements may have changed.
+  Students should consult official college resources
+  for current information.
+
+sources:
+
+  financial_aid:
+    name: Student Financial Services
+    url: https://www.conestogac.on.ca/student-financial-services/contact
+
+  fees_payments:
+    name: Payments and Invoicing
+    url: https://www.conestogac.on.ca/admissions/paying-your-fees/payments-invoicing
+
+  timetable_courses:
+    name: Returning Students
+    url: https://www.conestogac.on.ca/current-students/returning-students
+
+  withdrawal_refund:
+    name: Refunds and Withdrawals
+    url: https://www.conestogac.on.ca/admissions/paying-your-fees/refunds-withdrawals
+
+  account_portal_privacy:
+    name: College Contact Directory
+    url: https://www.conestogac.on.ca/contact
+
+  it_support:
+    name: IT Service Desk
+    url: https://it.conestogac.on.ca/support/username
+    email: ITSDesk@conestogac.on.ca
+    phone: "519-748-5220"
+    extension: "3444"
+
+  student_success:
+    name: Student Success Services
+    url: https://studentsuccess.conestogac.on.ca/
+    booking_requires_login: true
+
+  counselling:
+    name: Counselling Services
+    url: https://studentsuccess.conestogac.on.ca/health-and-wellness
+    email: counselling@conestogac.on.ca
+
+  emergency:
+    name: Emergency Services
+    url: https://www.conestogac.on.ca/contact
+    phone: "911"
+
+  campus_security:
+    name: Campus Safety and Security
+    url: https://www.conestogac.on.ca/contact
+    phone: "519-748-5220"
+    extension: "5555"

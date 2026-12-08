@@ -1,0 +1,68 @@
+# Deterministic response templates (no generative text, so no invented policies).  OWNER: Member 4.
+# Fields in {braces} are filled by src/chatbot.py; keep the names unchanged.
+banner: "Educational PoC - FAQ content is from Winter 2024"
+max_chars: 1000
+default_source_date: "December 2023"   # footer of both FAQ PDFs: 'Updated December 2023'
+
+historical_notice: >-
+  Historical content: this answer comes from a Winter 2024 FAQ (updated {source_date}).
+  Amounts, deadlines and eligibility may have changed - please confirm on the official
+  Conestoga College pages or the Student Portal before acting.
+
+answer: |
+  {answer}
+
+  **Source:** {source}, page {page} (FAQ {faq_id}, dated {source_date})
+
+  _{historical_notice}_
+
+conflict_statement: |
+  **{source}, page {page} (dated {source_date}):**
+  {answer}
+
+referrals:
+  support_needed: |
+    I'm really sorry you're going through this. I can't assess or diagnose what you're feeling,
+    but you don't have to handle it alone. {ssa_contact}
+
+    If you might be in danger or need to talk to someone right now: {emergency}
+
+    This chatbot only displays information. It has not contacted anyone on your behalf.
+  human_requested: |
+    Understood - you would like to speak with a person. {ssa_contact}
+
+    This chatbot only displays information. It has not contacted anyone on your behalf.
+  uncertain_intent: |
+    I'm not sure I understood your question, and I don't want to give you a wrong answer.
+    Could you rephrase it with a few more details? To speak with a person instead: {ssa_contact}
+  no_reliable_match: |
+    I couldn't find a reliable answer to that in the Winter 2024 FAQ material I have,
+    so I won't guess. {ssa_contact}
+  intent_mismatch: |
+    I found FAQ text that may be related, but I'm not confident it answers your question,
+    so I won't guess. {ssa_contact}
+  out_of_scope: |
+    That looks outside the student-affairs FAQs I can answer (OSAP and awards, timetable and courses,
+    fees and payments, withdrawal and refunds, portal access and privacy). {ssa_contact}
+  conflicting_sources: |
+    Our two FAQ documents give different answers on this topic, so I am showing both and not choosing one:
+
+    {statements}
+
+    _{historical_notice}_
+
+    For the current, authoritative answer, please contact {fees_contact}.
+  model_error: |
+    Something went wrong on my side, so I can't answer this safely right now. {ssa_contact}
+
+    If you need urgent help: {emergency}
+  empty_input: |
+    Please type a question, for example: "How do I apply for OSAP?" or "How do I make a payment?"
+  input_too_long: |
+    That message is too long for me. Please shorten it to a few sentences (under {max_chars} characters).
+
+# Used only if this file cannot be read.
+safe_fallback: >-
+  Something went wrong, so I can't answer safely right now. Please contact a Student Success Advisor through
+  the official Conestoga College website (conestogac.on.ca). If you need urgent help, call 911 (emergencies)
+  or 988 (Suicide Crisis Helpline, Canada).
