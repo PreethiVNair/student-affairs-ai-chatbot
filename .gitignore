@@ -20,16 +20,10 @@ __pycache__/
 /data/interim/
 /data/curated/
 /data/processed/
-/data/heldout/
-/data/distress/
+# Downloaded pretrained encoder
+/model/encoder/
 
-# Saved models
-/model/
-/models/
-*.pt
-*.pth
-
-# Restricted independent test messages
+# Restricted independent test messages generator
 /src/generate_distress_test.py
 
 # Individual query reports
