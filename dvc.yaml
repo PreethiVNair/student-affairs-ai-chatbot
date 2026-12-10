@@ -1,23 +1,80 @@
+# Merged pipeline: Member 1 (prepare_data, evaluate_retrieval), Member 2 (fetch_encoder, train_intent, evaluate_intent),
+# Member 3 (train_distress, select_distress_threshold, finalize_distress_model, evaluate_distress).
+# Inputs data/raw, data/curated, data/heldout are tracked with `dvc add` (not Git).
 stages:
+  prepare_data:
+    cmd: python -m src.prepare_data
+    deps: [src/prepare_data.py, src/preprocessing.py, data/curated/faq_reviewed.csv, data/curated/intent_seeds.csv]
+    params: [seed, prepare]
+    outs: [data/processed/intent_dataset.csv]
+
+  fetch_encoder:
+    cmd: python -m src.fetch_encoder
+    deps: [src/fetch_encoder.py]
+    params: [encoder]
+    outs: [model/encoder]
+
+  train_intent:
+    cmd: python -m src.train_intent
+    deps: [data/processed/intent_dataset.csv, model/encoder, src/train_intent.py, src/embeddings.py,
+           src/train_utils.py, src/intent_classifier.py]
+    params: [seed, intent, encoder]
+    outs:
+      - model/intent
+      - reports/intent_baseline_confusion.csv
+      - reports/intent_baseline_cv.csv
+      - reports/intent_mlp_confusion.csv
+      - reports/intent_mlp_cv.csv
+      - reports/intent_oof_predictions.csv
+      - reports/intent_thresholds.csv
+      - reports/intent_training_history.json
+      - reports/intent_tuning.csv
+    metrics:
+      - reports/intent_metrics.json:
+          cache: false
+
   train_distress:
     cmd: python -m src.train_distress
-    deps:
-      - data/distress/distress_dataset.csv
-      - src/train_distress.py
-      - src/distress_classifier.py
-      - src/embeddings.py
-      - src/train_utils.py
-      - model/encoder
-      - params.yaml
-    params:
-      - seed
-      - intent.hidden_dim
-      - intent.dropout
-      - intent.learning_rate
-      - intent.epochs
-      - intent.batch_size
-    outs:
-      - reports/distress_oof_predictions.csv
+    deps: [data/distress/distress_dataset.csv, model/encoder, src/train_distress.py, src/distress_classifier.py,
+           src/embeddings.py, src/train_utils.py]
+    params: [seed]
+    outs: [reports/distress_oof_predictions.csv]
     metrics:
       - reports/distress_cv_metrics.json:
+          cache: false
+
+  select_distress_threshold:
+    cmd: python -m src.select_distress_threshold
+    deps: [reports/distress_oof_predictions.csv, src/select_distress_threshold.py]
+    metrics:
+      - reports/distress_threshold.json:
+          cache: false
+
+  finalize_distress_model:
+    cmd: python -m src.finalize_distress_model
+    deps: [data/distress/distress_dataset.csv, reports/distress_threshold.json, model/encoder,
+           src/finalize_distress_model.py, src/distress_classifier.py, src/embeddings.py, src/train_utils.py]
+    outs: [model/distress]
+
+  #evaluate_retrieval:
+  #  cmd: python -m src.evaluate_retrieval
+  #  deps: [src/evaluate_retrieval.py, src/faq_retrieval.py, src/preprocessing.py, data/curated/faq_reviewed.csv,
+  #         data/processed/intent_dataset.csv, data/heldout/heldout_queries.csv]
+  #  params: [retrieval]
+  #  outs: [reports/retrieval_results.csv, reports/retrieval_errors.csv, reports/retrieval_intent_metrics.csv]
+  #  metrics:
+  #    - reports/retrieval_metrics.json:
+  #        cache: false
+
+  # Held-out evaluation stages: run ONCE for the final numbers and record it in reports/test_use_log.md.
+  evaluate_intent:
+    cmd: python -m src.evaluate_intent
+    deps: [model/intent, data/heldout/heldout_queries.csv, data/processed/intent_dataset.csv, src/evaluate_intent.py]
+    outs: [reports/heldout_intent]      # contains heldout_metrics.json
+
+  evaluate_distress:
+    cmd: python -m src.evaluate_distress
+    deps: [model/distress, data/heldout/distress_test.csv, src/evaluate_distress.py]
+    metrics:
+      - reports/provisional_distress_metrics.json:
           cache: false

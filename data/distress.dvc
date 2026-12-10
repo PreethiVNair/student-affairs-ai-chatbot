@@ -1,0 +1,6 @@
+outs:
+- md5: 54320ed35c7c2170bd576eaa42db6356.dir
+  size: 24159
+  nfiles: 1
+  hash: md5
+  path: distress

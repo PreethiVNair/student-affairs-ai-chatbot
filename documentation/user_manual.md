@@ -3,7 +3,7 @@
 Start: `python -m streamlit run app.py`, open the printed local URL.
 
 ![Home](screenshots/01_home.png)
-The yellow banner reminds you the FAQ content is from Winter 2024. The sidebar shows the mode (mock / real).
+The yellow banner reminds you the FAQ content is from Winter 2024. The sidebar shows the mode: "real" when the project modules are in use ("mock" only appears while placeholder modules are used during development). If a model file is missing, normal questions are referred to a Student Success Advisor and the emergency button still works.
 
 ## Ask a question
 Type in the box at the bottom and press Enter. A routine question gets the FAQ answer with its source file, page, date

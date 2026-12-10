@@ -16,7 +16,8 @@ py -3.11 -m venv .venv && .venv\Scripts\Activate.ps1      # Linux/macOS: python3
 python -m pip install -r requirements.txt
 ```
 ## Get data and models (DVC)
-`data/raw`, `data/curated`, `data/heldout`, `data/distress` and `model/` are not in Git.
+`data/raw`, `data/curated`, `data/heldout`, `data/distress` and `model/` are not in Git. The owner tracks them once:
+`git rm -r --cached data/raw data/heldout` then `dvc add data/raw data/curated data/heldout data/distress && dvc push`.
 ```
 dvc remote add -d teamremote <APPROVED_REMOTE_URL>   # once; credentials stay local, never in Git
 dvc pull                                             # teammates and graders (owner runs dvc push)
@@ -99,7 +100,7 @@ threshold are referred for further assistance.
 | `src/inference.py` | Load trained models and predict intents |
 | `src/evaluate_intent.py` | Independent held-out evaluation |
 | `notebooks/02_intent_classification.ipynb` | Implementation documentation and analysis |
-| `dvc_member2.yaml` | Proposed DVC stages for team integration |
+| `dvc.yaml` | Merged DVC pipeline (all members) |
 
 ### Running the Intent Classification Component
 
@@ -158,7 +159,7 @@ The final held-out evaluation will be performed using
 The saved models will be evaluated without retraining
 or additional hyperparameter tuning.
 
-Current status: Pending.
+Current status: Pending until the held-out files are locked (`python -m src.lock_heldout --status`); every run is recorded in `reports/test_use_log.md`.
 
 ### Limitations
 
