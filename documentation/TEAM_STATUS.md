@@ -1,22 +1,24 @@
-# Team status - 7 Dec 2026 (from student-affairs-ai-chatbot-main_1.zip)
+# Integration review - 8 Dec 2026 (against guide v4)
 
-## Member 4 tasks (guide section 10)
-| # | Task | Status |
-|---|------|--------|
-| 1 | Repo, README, .gitignore, requirements, stubs, approvals email, CI | Repo/.gitignore existed. Fixed: requirements.txt was UTF-16 with no streamlit; README had only Member 2's section; CI added. Approvals email = draft, a human must send it. |
-| 2 | Streamlit app | Was missing: added app.py + src/ui.py (always-visible sidebar emergency button, banner, history in session state, no logging). |
-| 3 | src/chatbot.py + templates.yaml | Was missing: added, wired to the real src.faq_retrieval / inference / distress_predictor / escalation and the real referral.yaml. |
-| 4 | 40 held-out queries + 15 distress messages, lock | Written (data/heldout/heldout_member4.csv, distress_test_member4.csv). NOT locked: needs reviewers and the other files. |
-| 5 | dvc.yaml / params.yaml / remote | dvc.yaml has only train_distress; merge dvc_member1.yaml and dvc_member2.yaml, add evaluate stages, configure remote, push/pull/repro on 2nd machine. |
-| 6-8 | Test matrix, manual, clean clone, freeze | Draft rows 11 and 13, manual with screenshots; real-model runs wait for dvc pull. |
+## Blockers (project cannot be reproduced or graded as is)
+1. data/curated, data/processed, model/ and data/heldout are not shared: .dvc/config has no remote, there are no .dvc files for
+   them, and dvc.lock holds only train_distress. A clean clone cannot run dvc pull / dvc repro. -> approve a remote, dvc add, dvc push.
+2. dvc.yaml had one stage and params for the wrong section; dvc_member1.yaml / dvc_member2.yaml were never merged
+   (fixed in this pack: dvc.yaml with 9 stages, `dvc dag` validated; re-run `dvc repro` and commit dvc.lock).
+3. No locked held-out set: heldout_queries.csv (120 = 40 x 3) and distress_test.csv (45, written by Member 1) are missing,
+   there is no LOCK.json, test_use_log.md is empty, so there are no held-out metrics (retrieval_metrics.json, intent, distress).
+4. data/raw PDFs are in the repo and neither Git-ignored nor DVC-tracked (professor's PDFs: DVC only, never Git).
+5. Trained models are not in the repo, so 10 tests fail on a clean clone (intent and distress model artifacts missing).
 
-## Held-out lock checklist (python -m src.lock_heldout --status)
-- heldout_member2.csv, heldout_member3.csv: not in the zip.
-- distress_test_member{1or3}.csv: 2 more files of 15 messages each (or one finished distress_test.csv with 45 rows).
-- Each file needs a `reviewer` (another member) before locking. Member 1 reviews distress labels, Member 2 reviews Member 4's intent file.
-- data/heldout is git-ignored: share via `dvc add data/heldout`, then lock.
+## Should fix
+- tests/test_chatbot.py was missing, so CI (tests.yml) fails; restored here.
+- reports/test_matrix.md still shows MOCK evidence; rerun every row with the real build and add screenshots/log excerpts.
+- escalation.py hard-codes 0.55 / 0.275 / 0.45 instead of reading params.yaml (retrieval.faq_min, faq_high, intent.conf_min): drift risk.
+- Stale or duplicate files: notebooks/02_intent_classification2.ipynb, 04_integration.ipynb is a 3-cell mock stub,
+  user_manual.md still says "mock / real", README says "Current status: Pending" for the held-out evaluation.
+- No combined notebook, no HTML report folder (docs/) or GitHub Pages link yet.
+- Approvals email (A1-A5) not recorded as sent; repo visibility (A3) undecided.
 
-## Notes for others
-- M3: evaluate_distress.py reads distress_test_provisional.csv; switch to distress_test.csv after the lock.
-- M2: evaluate_intent.py needs the `reviewer` column; the lock tool keeps it.
-- M1: retrieval scores on plain wording are low (e.g. "When is my tuition due?" top score 0.19 < faq_min 0.275), so many valid questions refer. Tune on training data only.
+## Honest-reporting notes
+- Distress OOF result (precision 1.0, 0 false positives on 240 templated rows) is optimistic: say so in the report.
+- data/heldout/distress_test_provisional.csv is assistant-generated, not the independent Member 1 file the guide requires.

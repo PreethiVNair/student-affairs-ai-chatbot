@@ -12,40 +12,216 @@ stages:
       md5: 4933d11b701357a494d8a994b96e2cbe.dir
       size: 266175109
       nfiles: 5
-    - path: params.yaml
-      hash: md5
-      md5: 9d8cb82967dd7666438f8d92020dabac
-      size: 625
     - path: src/distress_classifier.py
       hash: md5
-      md5: bade4ba70ddfe977e9622af0ac39c7f7
-      size: 495
+      md5: 00bca85d20e86dfb25975ed50ae54db9
+      size: 468
     - path: src/embeddings.py
       hash: md5
-      md5: 2397e534b2671675db44bfc1efc35700
-      size: 2959
+      md5: 3d12ab2ccf4a8324ae3ef1ccfd78092d
+      size: 2843
     - path: src/train_distress.py
       hash: md5
-      md5: ecdae4a69b788e47c897f07e507d30d3
-      size: 4269
+      md5: 36864461fab1ac88f496359980ef9bc6
+      size: 4093
     - path: src/train_utils.py
       hash: md5
-      md5: c39cea9d580d34b1c0de4dc2bf4e2815
-      size: 5914
+      md5: b0986a2000b3ad2383e55418df27e044
+      size: 5657
     params:
       params.yaml:
-        intent.batch_size: 32
-        intent.dropout: 0.2
-        intent.epochs: 40
-        intent.hidden_dim: 128
-        intent.learning_rate: 0.001
         seed: 42
     outs:
     - path: reports/distress_cv_metrics.json
       hash: md5
-      md5: 39e08e2ffbffdbb4df481942eca96689
-      size: 1879
+      md5: ce00298da0212c804f287d79359acde9
+      size: 1878
     - path: reports/distress_oof_predictions.csv
       hash: md5
-      md5: bd4663d72ac08d034bb6ae320009f009
-      size: 25308
+      md5: 76569c0c9300c832d696c85e1b1e3329
+      size: 25304
+  prepare_data:
+    cmd: python -m src.prepare_data
+    deps:
+    - path: data/curated/faq_reviewed.csv
+      hash: md5
+      md5: 65897960e49d0c63a2addc11e70d9f2e
+      size: 14278
+    - path: data/curated/intent_seeds.csv
+      hash: md5
+      md5: f436e58e6d13bdf4f38fafa834584b2c
+      size: 19005
+    - path: src/prepare_data.py
+      hash: md5
+      md5: 5a2ca333326d4440da4b30ab13225538
+      size: 10397
+    - path: src/preprocessing.py
+      hash: md5
+      md5: 4aeb5d8cf1ff64a540f3f09e8ef18abf
+      size: 1059
+    params:
+      params.yaml:
+        prepare:
+          n_variants_per_seed: 2
+        seed: 42
+    outs:
+    - path: data/processed/intent_dataset.csv
+      hash: md5
+      md5: 291d992b9daf92ddb6cb9f42eaa0f89b
+      size: 54009
+  fetch_encoder:
+    cmd: python -m src.fetch_encoder
+    deps:
+    - path: src/fetch_encoder.py
+      hash: md5
+      md5: 076667835978d6b7517ad81d466de241
+      size: 1870
+    params:
+      params.yaml:
+        encoder:
+          model_id: distilbert/distilbert-base-uncased
+          revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+    outs:
+    - path: model/encoder
+      hash: md5
+      md5: 4933d11b701357a494d8a994b96e2cbe.dir
+      size: 266175109
+      nfiles: 5
+  train_intent:
+    cmd: python -m src.train_intent
+    deps:
+    - path: data/processed/intent_dataset.csv
+      hash: md5
+      md5: 291d992b9daf92ddb6cb9f42eaa0f89b
+      size: 54009
+    - path: model/encoder
+      hash: md5
+      md5: 4933d11b701357a494d8a994b96e2cbe.dir
+      size: 266175109
+      nfiles: 5
+    - path: src/embeddings.py
+      hash: md5
+      md5: 3d12ab2ccf4a8324ae3ef1ccfd78092d
+      size: 2843
+    - path: src/intent_classifier.py
+      hash: md5
+      md5: f4c073b5fa80fd565ef2ab68725ec350
+      size: 629
+    - path: src/train_intent.py
+      hash: md5
+      md5: 60181cdb66ae0c58ede06c78c7d5207c
+      size: 28663
+    - path: src/train_utils.py
+      hash: md5
+      md5: b0986a2000b3ad2383e55418df27e044
+      size: 5657
+    params:
+      params.yaml:
+        encoder:
+          model_id: distilbert/distilbert-base-uncased
+          revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+        intent:
+          max_length: 128
+          hidden_dim: 128
+          dropout: 0.2
+          learning_rate: 0.001
+          epochs: 40
+          batch_size: 32
+          conf_min: 0.55
+        seed: 42
+    outs:
+    - path: model/intent
+      hash: md5
+      md5: 8b29faa989035bfa45935046f9aeeb67.dir
+      size: 513504
+      nfiles: 4
+    - path: reports/intent_baseline_confusion.csv
+      hash: md5
+      md5: 71220a5e3c2919ff876d21ad88bdc864
+      size: 289
+    - path: reports/intent_baseline_cv.csv
+      hash: md5
+      md5: fd13c5f3780b8f3452021570e225e0de
+      size: 414
+    - path: reports/intent_metrics.json
+      hash: md5
+      md5: 49a2e2a8665f138193014f7821f27d60
+      size: 2071
+    - path: reports/intent_mlp_confusion.csv
+      hash: md5
+      md5: 9c514136f1a5ca0c220df16d898e8fcf
+      size: 289
+    - path: reports/intent_mlp_cv.csv
+      hash: md5
+      md5: c093eb621e43a020a0d25360071f2573
+      size: 458
+    - path: reports/intent_oof_predictions.csv
+      hash: md5
+      md5: 296935936dd5dacb573a391becf9e6f9
+      size: 69740
+    - path: reports/intent_thresholds.csv
+      hash: md5
+      md5: 3e8ec1e5c82e77e812b9e0be2031da1d
+      size: 1180
+    - path: reports/intent_training_history.json
+      hash: md5
+      md5: 49667e3809bccbd4f5e94babf93032d8
+      size: 10456
+    - path: reports/intent_tuning.csv
+      hash: md5
+      md5: 15c2b3c0d7181b9bc6e6db023f594641
+      size: 661
+  select_distress_threshold:
+    cmd: python -m src.select_distress_threshold
+    deps:
+    - path: reports/distress_oof_predictions.csv
+      hash: md5
+      md5: 76569c0c9300c832d696c85e1b1e3329
+      size: 25304
+    - path: src/select_distress_threshold.py
+      hash: md5
+      md5: ae9a026beb88c615dcc785d263bd4f3d
+      size: 2101
+    outs:
+    - path: reports/distress_threshold.json
+      hash: md5
+      md5: 5ab98edf1bc49bad97bb52c061813ea6
+      size: 286
+  finalize_distress_model:
+    cmd: python -m src.finalize_distress_model
+    deps:
+    - path: data/distress/distress_dataset.csv
+      hash: md5
+      md5: d9683c8ea0eb5550132fa9672849bab2
+      size: 24159
+    - path: model/encoder
+      hash: md5
+      md5: 4933d11b701357a494d8a994b96e2cbe.dir
+      size: 266175109
+      nfiles: 5
+    - path: reports/distress_threshold.json
+      hash: md5
+      md5: 5ab98edf1bc49bad97bb52c061813ea6
+      size: 286
+    - path: src/distress_classifier.py
+      hash: md5
+      md5: 00bca85d20e86dfb25975ed50ae54db9
+      size: 468
+    - path: src/embeddings.py
+      hash: md5
+      md5: 3d12ab2ccf4a8324ae3ef1ccfd78092d
+      size: 2843
+    - path: src/finalize_distress_model.py
+      hash: md5
+      md5: e574dcc0428147bb33dafdc4c191ecdd
+      size: 4231
+    - path: src/train_utils.py
+      hash: md5
+      md5: b0986a2000b3ad2383e55418df27e044
+      size: 5657
+    outs:
+    - path: model/distress
+      hash: md5
+      md5: 72bc389e695b538a732abfec9ddc881f.dir
+      size: 396994
+      nfiles: 2

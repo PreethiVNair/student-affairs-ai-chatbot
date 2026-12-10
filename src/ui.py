@@ -16,13 +16,14 @@ def _warm():
 def _esc(text):
     return text.replace("$", r"\$")          # '$200' must not start LaTeX in Streamlit markdown
 
+def _handle_click(question):
+    st.session_state.clicked_question = question
 
 def _safe_generate(prompt):
     try:
         return chatbot.generate_response(prompt)
-    except Exception:
-        return {"text": chatbot.templates().get("safe_fallback", chatbot.HARDCODED_FALLBACK), "source": None,
-                "escalated": True, "reason": "model_error", "mode": "unknown", "details": {}}
+    except Exception as e:
+        raise e
 
 
 def _render_message(msg):
@@ -43,6 +44,8 @@ def main():
     mode = _warm() and chatbot.current_mode()
     st.session_state.setdefault("messages", [])
     st.session_state.setdefault("show_emergency", False)
+    if "clicked_question" not in st.session_state:
+        st.session_state.clicked_question = None
 
     # sidebar: the emergency button is always rendered, whatever the models are doing
     with st.sidebar:
@@ -66,16 +69,52 @@ def main():
 
     st.title("🎓 Student Affairs Chatbot")
     st.warning(chatbot.banner())
-    if not st.session_state.messages:
-        st.caption("Ask about OSAP and awards, your timetable and courses, fees and payments, withdrawal and refunds, "
-                   "or Student Portal access. For anything else I will point you to a person.")
+    
+    st.caption("Ask about OSAP and awards, your timetable and courses, fees and payments, withdrawal and refunds, "
+               "or Student Portal access. For anything else I will point you to a person.")
+    
+    # Display the clickable questions ALWAYS
+    st.write("**Frequently Asked Questions (Click one to ask):**")
+    col1, col2 = st.columns(2)
+    
+    with col1:
+        if st.button("Can I apply for OSAP as a part-time student?", use_container_width=True):
+            st.session_state.clicked_question = "Can I apply for OSAP as a part-time student?"
+        if st.button("How do I make a payment?", use_container_width=True):
+            st.session_state.clicked_question = "How do I make a payment?"
+        if st.button("Can I have an extension/installment plan of my payment due?", use_container_width=True):
+            st.session_state.clicked_question = "Can I have an extension/installment plan of my payment due?"
+            
+    with col2:
+        if st.button("How do I withdraw from my program?", use_container_width=True):
+            st.session_state.clicked_question = "How do I withdraw from my program?"
+        if st.button("Why can I not see my timetable?", use_container_width=True):
+            st.session_state.clicked_question = "Why can I not see my timetable?"
+        if st.button("How do I request a refund?", use_container_width=True):
+            st.session_state.clicked_question = "How do I request a refund?"
+
+    # Render the chat history
     for msg in st.session_state.messages:
         _render_message(msg)
 
-    prompt = st.chat_input("Type your question here")
+    # Chat input and button click handling
+    prompt = st.session_state.clicked_question
+    
+    if prompt is None:
+        prompt = st.chat_input("Type your question here")
+        
     if prompt is not None:
+        # Clear the clicked question so it doesn't loop
+        st.session_state.clicked_question = None
+        
+        # Render user message
         st.session_state.messages.append({"role": "user", "content": prompt if prompt.strip() else "(empty message)"})
         _render_message(st.session_state.messages[-1])
+        
+        # Generate and render assistant response
         resp = _safe_generate(prompt)
         st.session_state.messages.append({"role": "assistant", "content": resp["text"], "meta": resp})
         _render_message(st.session_state.messages[-1])
+        
+        # Refresh the page to keep everything clean and display the new answer
+        st.rerun()

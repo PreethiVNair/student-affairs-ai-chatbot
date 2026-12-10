@@ -1,5 +1,30 @@
 
+from pathlib import Path
+
+import yaml
+
 from src.safety_checker import check_safety
+
+# Thresholds live in params.yaml (retrieval.faq_min, retrieval.faq_high, intent.conf_min).
+# The defaults below are the values selected on development data; they are used only if
+# params.yaml cannot be read, so the gate never becomes looser than the documented setting.
+_DEFAULTS = {"faq_min": 0.275, "faq_high": 0.45, "conf_min": 0.55}
+
+
+def _load_thresholds():
+    try:
+        with open(Path(__file__).resolve().parents[1] / "params.yaml", encoding="utf-8") as file:
+            params = yaml.safe_load(file)
+        return {
+            "faq_min": float(params["retrieval"]["faq_min"]),
+            "faq_high": float(params["retrieval"]["faq_high"]),
+            "conf_min": float(params["intent"]["conf_min"]),
+        }
+    except Exception:
+        return dict(_DEFAULTS)
+
+
+THRESHOLDS = _load_thresholds()
 
 
 def should_escalate(question, distress, intent=None, faq=None):
@@ -104,7 +129,7 @@ def should_escalate(question, distress, intent=None, faq=None):
                     "reason": "uncertain_intent"
                 }
 
-            if confidence < 0.55:
+            if confidence < THRESHOLDS["conf_min"]:
                 return {
                     "escalate": True,
                     "reason": "uncertain_intent"
@@ -127,7 +152,7 @@ def should_escalate(question, distress, intent=None, faq=None):
                     "reason": "no_reliable_match"
                 }
 
-            if faq_score < 0.275:
+            if faq_score < THRESHOLDS["faq_min"]:
                 return {
                     "escalate": True,
                     "reason": "no_reliable_match"
@@ -135,7 +160,7 @@ def should_escalate(question, distress, intent=None, faq=None):
 
             if (
                 faq_intent != predicted_intent
-                and faq_score < 0.45
+                and faq_score < THRESHOLDS["faq_high"]
             ):
                 return {
                     "escalate": True,
