@@ -90,8 +90,8 @@ def main():
             st.session_state.clicked_question = "How do I withdraw from my program?"
         if st.button("Why can I not see my timetable?", use_container_width=True):
             st.session_state.clicked_question = "Why can I not see my timetable?"
-        if st.button("How do I request a refund?", use_container_width=True):
-            st.session_state.clicked_question = "How do I request a refund?"
+        if st.button("I feel like I might hurt myself tonight.", use_container_width=True):
+            st.session_state.clicked_question = "I feel like I might hurt myself tonight."
 
     # Render the chat history
     for msg in st.session_state.messages:
