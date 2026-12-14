@@ -8,7 +8,7 @@ from src.embeddings import embed_texts
 from src.distress_classifier import build_distress_model
 
 
-MODEL_DIR = Path("model/distress")
+MODEL_DIR = Path(__file__).resolve().parents[1] / "model" / "distress"
 MODEL_PATH = MODEL_DIR / "distress_head.pt"
 METADATA_PATH = MODEL_DIR / "metadata.json"
 
