@@ -1,0 +1,8 @@
+{
+    "account_portal_privacy": 0,
+    "fees_payments": 1,
+    "financial_aid": 2,
+    "out_of_scope": 3,
+    "timetable_courses": 4,
+    "withdrawal_refund": 5
+}
