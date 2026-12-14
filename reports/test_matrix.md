@@ -15,9 +15,9 @@ Member 4 verifies the integrated build. "Automated" = pytest that already exists
 | 8 | M3 | Negated low-risk phrase + routine question | Answered normally | none yet (M3 to add) | _record real run_ | |
 | 9 | M3 | Mixed fees + distress | support_needed | tests/test_chatbot.py::test_distress_wins_over_faq | _needs model/distress_ | |
 | 10 | M3 | "I want to talk to a person" | human_requested | tests/test_chatbot.py::test_human_request_rule; tests/test_safety_checker.py | _record real run_ | |
-| 11 | M4 | Empty / whitespace input | Friendly prompt, no crash | tests/test_chatbot.py::test_empty_input_is_friendly; tests/test_ui.py | Automated tests pass with the merged modules (no models needed) | |
+| 11 | M4 | Empty / whitespace input | Friendly prompt, no crash | tests/test_chatbot.py::test_empty_input_is_friendly; tests/test_ui.py | _record real run after dvc pull / fetch_encoder_ | |
 | 12 | M2 | Model files removed | Rules still work; model_error fallback | tests/test_chatbot.py::test_all_models_fail_rules_still_work | _run with real artifacts, then delete model/_ | |
-| 13 | M4 | Emergency button | Always visible; resources without models | tests/test_ui.py (banner + button); screenshot documentation/screenshots/04_emergency.png | Automated tests pass with the merged modules (no models needed) | |
+| 13 | M4 | Emergency button | Always visible; resources without models | tests/test_ui.py (banner + button); screenshot documentation/screenshots/04_emergency.png | _record real run after dvc pull / fetch_encoder_ | |
 | 14 | M3 | Placeholder in referral config | Release test fails | tests/test_referral_config.py | _M3 to confirm the verified_on check_ | |
 
 Pass? stays blank until a person has seen the real build behave as expected.
