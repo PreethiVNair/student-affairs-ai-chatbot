@@ -37,3 +37,4 @@ data/heldout/
 
 # ===== Misc =====
 .DS_Store
+.pytest_tmp/
