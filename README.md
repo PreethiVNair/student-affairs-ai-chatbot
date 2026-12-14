@@ -39,18 +39,11 @@ python -m pip install -r requirements.txt
 ## Get data and models
 **Option A (no DVC, enough to run the app):** the two small trained models (`model/intent`, `model/distress`) and the reviewed FAQ file (`data/curated/faq_reviewed.csv`) are committed. Fetch the pretrained encoder once (needs internet): `python -m src.fetch_encoder`. Then run the app below.
 
-**Option B (full reproduction with DVC):**
-`data/raw`, `data/curated`, `data/heldout`, `data/distress` and `model/` are not in Git. The owner tracks them once:
-`git rm -r --cached data/raw data/heldout` then `dvc add data/raw data/curated data/heldout data/distress && dvc push`.
-```
-dvc remote add -d teamremote <APPROVED_REMOTE_URL>   # once; credentials stay local, never in Git
-dvc pull                                             # teammates and graders (owner runs dvc push)
-dvc repro                                            # rebuild stages;  dvc dag shows the pipeline
-```
+**Option B (optional, DVC):** no DVC remote is configured, so `dvc pull` will not work. Graders should use Option A. `data/raw`, `data/interim`, `data/processed`, `data/heldout`, the distress CSV files and `model/encoder` are not in Git. Team members who have the source data can rebuild the pipeline with `dvc repro`.
 ## Run and test
 ```
 python -m streamlit run app.py
-python -m pytest -q                       # member tests that need model/ or data/ fail until dvc pull
+python -m pytest -q                       # run after fetch_encoder; some held-out tests are skipped
 python -m src.lock_heldout --status       # held-out and distress test files: what exists, reviewed, locked
 ```
 ## Limitations and provenance
@@ -62,7 +55,7 @@ python -m src.lock_heldout --status       # held-out and distress test files: wh
 - No student IDs, account details or real distress messages are stored or logged.
 
 ## Troubleshooting
-`ModuleNotFoundError: src` -> run from the repo root. Missing model or data file -> `dvc pull`. PowerShell blocks
+`ModuleNotFoundError: src` -> run from the repo root. Missing encoder -> `python -m src.fetch_encoder`. PowerShell blocks
 activation -> `.venv\Scripts\python.exe -m pip ...`. Offline demo -> run `dvc repro fetch_encoder` once beforehand.
 
 ---

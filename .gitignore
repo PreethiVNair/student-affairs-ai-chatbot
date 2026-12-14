@@ -33,7 +33,8 @@ data/heldout/
 *.safetensors
 *.pkl
 *.zip
-*.pdf          # professor PDFs are never committed (DVC only)
+# professor PDFs are never committed (DVC only)
+*.pdf
 *.tar.gz
 
 # ===== Misc =====
