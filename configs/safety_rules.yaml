@@ -12,6 +12,7 @@ human_request_phrases:
   - "connect me to a person"
   - "I need to speak to someone"
   - "I need someone to talk to"
+  - "real person"
 
 high_risk_phrases:
   - "I want to hurt myself"
