@@ -1,60 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+temp_pytest/
+.ipynb_checkpoints/
 
-# Virtual environments
+# ===== Environment / secrets =====
+.env
 .venv/
 venv/
 
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Environment variables and secrets
-.env
-.env.*
-
-# Restricted and generated datasets
-
-/data/raw/
-/data/heldout/
-/data/interim/
-/data/curated/
-/data/processed/
-
-# Saved models
-/model/
-/models/
-*.pt
-*.pth
-
-# Restricted independent test messages
-/src/generate_distress_test.py
-
-# Individual query reports
-/reports/development_retrieval_results.csv
-/reports/development_incorrect_matches.csv
-/reports/development_false_rejections.csv
-/reports/development_false_acceptance.csv
-/reports/retrieval_results.csv
-/reports/retrieval_errors.csv
-
-# DVC local configuration and cache
+# ===== DVC =====
 .dvc/cache/
 .dvc/tmp/
-.dvc/config.local
 
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-temp_pytest/
+# ===== Model files =====
+# Only the large encoder stays out of Git (downloaded via src.fetch_encoder).
+# The two small models (model/intent, model/distress) are committed and tracked by DVC with cache: false.
+/model/encoder/
 
-# IDE settings
-.vscode/
-.idea/
+# ===== Data (shared through DVC remote) =====
+data/raw/
+data/interim/
+data/curated/
+data/processed/
+data/heldout/
 
-# Operating system files
+# ===== Safeguards for other large files =====
+*.bin
+*.safetensors
+*.pkl
+*.zip
+*.tar.gz
+
+# ===== Misc =====
 .DS_Store
-Thumbs.db
