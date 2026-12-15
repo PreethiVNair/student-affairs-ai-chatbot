@@ -441,6 +441,52 @@ class IntentDatasetBuilder:
         print("\nSaved to:", output_path)
 
         return df
+    
+def check_leakage(train_df, heldout_paths):
+    """
+    Detect exact and near-duplicate queries between
+    training and held-out datasets using Jaccard similarity.
+    """
+    problems = []
+
+    def tokenize(text):
+        return set(re.findall(r"[a-z0-9']+", str(text).lower()))
+
+    training_queries = [
+        (query, tokenize(query))
+        for query in train_df["query"]
+    ]
+
+    for path in heldout_paths:
+        heldout_df = pd.read_csv(
+            path,
+            dtype=str,
+            keep_default_na=False
+        )
+
+        for query in heldout_df["query"]:
+            query_tokens = tokenize(query)
+
+            for train_query, train_tokens in training_queries:
+                union = query_tokens | train_tokens
+
+                if not union:
+                    continue
+
+                similarity = (
+                    len(query_tokens & train_tokens)
+                    / len(union)
+                )
+
+                if similarity >= 0.8:
+                    problems.append(
+                        f"{Path(path).name}: "
+                        f"training overlap '{query}' ~ "
+                        f"'{train_query}' "
+                        f"(similarity={similarity:.2f})"
+                    )
+
+    return problems
 
 
 if __name__ == "__main__":

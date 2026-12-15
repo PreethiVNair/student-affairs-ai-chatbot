@@ -1,0 +1,200 @@
+query,intent,faq_id,seed_id,origin,author
+What are the requirements for OSAP?,financial_aid,F01,S0001,llm_assisted,ChatGPT
+Who qualifies for OSAP funding?,financial_aid,F01,S0002,llm_assisted,ChatGPT
+Am I eligible to receive OSAP?,financial_aid,F01,S0003,llm_assisted,ChatGPT
+Can full-time students receive government student aid?,financial_aid,F01,S0004,llm_assisted,ChatGPT
+How can I check my OSAP eligibility?,financial_aid,F01,S0005,llm_assisted,ChatGPT
+What conditions must I meet to qualify for OSAP?,financial_aid,F01,S0006,llm_assisted,ChatGPT
+Can part-time students receive OSAP?,financial_aid,F02,S0007,llm_assisted,ChatGPT
+Is OSAP available for part-time studies?,financial_aid,F02,S0008,llm_assisted,ChatGPT
+Can I get financial aid while studying part time?,financial_aid,F02,S0009,llm_assisted,ChatGPT
+Does OSAP support part-time college students?,financial_aid,F02,S0010,llm_assisted,ChatGPT
+"I study part time, can I apply for OSAP?",financial_aid,F02,S0011,llm_assisted,ChatGPT
+Is there an OSAP option for a reduced course load?,financial_aid,F02,S0012,llm_assisted,ChatGPT
+Where can I submit my OSAP application?,financial_aid,F03,S0013,llm_assisted,ChatGPT
+How do I start applying for OSAP?,financial_aid,F03,S0014,llm_assisted,ChatGPT
+What is the process for applying for OSAP?,financial_aid,F03,S0015,llm_assisted,ChatGPT
+Where do I apply for OSAP online?,financial_aid,F03,S0016,llm_assisted,ChatGPT
+I need help starting my OSAP application.,financial_aid,F03,S0017,llm_assisted,ChatGPT
+How can I complete an OSAP application?,financial_aid,F03,S0018,llm_assisted,ChatGPT
+What should I do after submitting my OSAP application?,financial_aid,F04,S0019,llm_assisted,ChatGPT
+Are there additional steps after applying for OSAP?,financial_aid,F04,S0020,llm_assisted,ChatGPT
+Where do I upload my OSAP supporting documents?,financial_aid,F04,S0021,llm_assisted,ChatGPT
+What happens after my OSAP application is submitted?,financial_aid,F04,S0022,llm_assisted,ChatGPT
+Do I need to provide documents after applying for OSAP?,financial_aid,F04,S0023,llm_assisted,ChatGPT
+What are the next steps in my OSAP application process?,financial_aid,F04,S0024,llm_assisted,ChatGPT
+How can I complete my MSFAA?,financial_aid,F05,S0025,llm_assisted,ChatGPT
+Where do I sign my student financial aid agreement?,financial_aid,F05,S0026,llm_assisted,ChatGPT
+What do I need to do to finish the MSFAA?,financial_aid,F05,S0027,llm_assisted,ChatGPT
+How do I complete the Master Student Financial Aid Agreement?,financial_aid,F05,S0028,llm_assisted,ChatGPT
+Do I need to complete the MSFAA before receiving funding?,financial_aid,F05,S0029,llm_assisted,ChatGPT
+Is the financial aid agreement required for my OSAP funding?,financial_aid,F05,S0030,llm_assisted,ChatGPT
+When is the deadline to apply for OSAP?,financial_aid,F06,S0031,llm_assisted,ChatGPT
+How late can I submit my OSAP application?,financial_aid,F06,S0032,llm_assisted,ChatGPT
+What is the OSAP application submission deadline?,financial_aid,F06,S0033,llm_assisted,ChatGPT
+Is there a final date for submitting OSAP documents?,financial_aid,F06,S0034,llm_assisted,ChatGPT
+When should I finish applying for OSAP?,financial_aid,F06,S0035,llm_assisted,ChatGPT
+Can I still apply for OSAP before the application closes?,financial_aid,F06,S0036,llm_assisted,ChatGPT
+Do I need a new OSAP application every year?,financial_aid,F07,S0037,llm_assisted,ChatGPT
+Does my OSAP application renew automatically?,financial_aid,F07,S0038,llm_assisted,ChatGPT
+Should I apply for OSAP again next academic year?,financial_aid,F07,S0039,llm_assisted,ChatGPT
+Do returning students need to reapply for OSAP?,financial_aid,F07,S0040,llm_assisted,ChatGPT
+Can I reuse my previous year's OSAP application?,financial_aid,F07,S0041,llm_assisted,ChatGPT
+How often must I submit a new OSAP application?,financial_aid,F07,S0042,llm_assisted,ChatGPT
+How long does OSAP processing normally take?,financial_aid,F08,S0043,llm_assisted,ChatGPT
+Where can I track my OSAP application status?,financial_aid,F08,S0044,llm_assisted,ChatGPT
+How do I know if my OSAP application has been approved?,financial_aid,F08,S0045,llm_assisted,ChatGPT
+Why is my OSAP application still being processed?,financial_aid,F08,S0046,llm_assisted,ChatGPT
+How can I check the progress of my student funding application?,financial_aid,F08,S0047,llm_assisted,ChatGPT
+When can I expect my OSAP application to be processed?,financial_aid,F08,S0048,llm_assisted,ChatGPT
+Do OSAP students still need to pay a tuition deposit?,financial_aid,F09,S0049,llm_assisted,ChatGPT
+Is the tuition deposit required when applying for OSAP?,financial_aid,F09,S0050,llm_assisted,ChatGPT
+Can OSAP cover my initial tuition deposit?,financial_aid,F09,S0051,llm_assisted,ChatGPT
+Do I have to pay a deposit before receiving OSAP?,financial_aid,F09,S0052,llm_assisted,ChatGPT
+Am I exempt from the deposit if I apply for OSAP?,financial_aid,F09,S0053,llm_assisted,ChatGPT
+Does applying for financial aid remove the tuition deposit requirement?,financial_aid,F09,S0054,llm_assisted,ChatGPT
+Can my tuition payment be deferred if I receive OSAP?,financial_aid,F10,S0055,llm_assisted,ChatGPT
+Can I wait for OSAP before paying my tuition?,financial_aid,F10,S0056,llm_assisted,ChatGPT
+Will OSAP approval postpone my tuition payment?,financial_aid,F10,S0057,llm_assisted,ChatGPT
+How does tuition deferral work for OSAP students?,financial_aid,F10,S0058,llm_assisted,ChatGPT
+Can my fees remain unpaid until OSAP funding arrives?,financial_aid,F10,S0059,llm_assisted,ChatGPT
+What happens to my tuition fees after OSAP approval?,financial_aid,F10,S0060,llm_assisted,ChatGPT
+How can I apply for student awards?,financial_aid,F11,S0061,llm_assisted,ChatGPT
+Where can I find scholarship applications?,financial_aid,F11,S0062,llm_assisted,ChatGPT
+How do I apply for college bursaries?,financial_aid,F11,S0063,llm_assisted,ChatGPT
+Where are student award applications available?,financial_aid,F11,S0064,llm_assisted,ChatGPT
+When can I submit an application for college awards?,financial_aid,F11,S0065,llm_assisted,ChatGPT
+How can I access financial awards through the Student Portal?,financial_aid,F11,S0066,llm_assisted,ChatGPT
+Can my parents access information about my student account?,account_portal_privacy,F12,S0067,llm_assisted,ChatGPT
+How can I authorize someone to discuss my student records?,account_portal_privacy,F12,S0068,llm_assisted,ChatGPT
+Can another person contact the college on my behalf?,account_portal_privacy,F12,S0069,llm_assisted,ChatGPT
+How do I give permission to share my student information?,account_portal_privacy,F12,S0070,llm_assisted,ChatGPT
+Where can I find the consent form for releasing personal information?,account_portal_privacy,F12,S0071,llm_assisted,ChatGPT
+Can my family receive information about my college account?,account_portal_privacy,F12,S0072,llm_assisted,ChatGPT
+I cannot log into the Student Portal.,account_portal_privacy,F13,S0073,llm_assisted,ChatGPT
+Why am I unable to access my student forms?,account_portal_privacy,F13,S0074,llm_assisted,ChatGPT
+How can I recover access to my college account?,account_portal_privacy,F13,S0075,llm_assisted,ChatGPT
+Who can help me with Student Portal login problems?,account_portal_privacy,F13,S0076,llm_assisted,ChatGPT
+"My student account is locked, what should I do?",account_portal_privacy,F13,S0077,llm_assisted,ChatGPT
+I am having authentication problems accessing the Student Portal.,account_portal_privacy,F13,S0078,llm_assisted,ChatGPT
+Where can I download my tuition payment receipt?,fees_payments,F14,S0079,llm_assisted,ChatGPT
+How can I view my payment history?,fees_payments,F14,S0080,llm_assisted,ChatGPT
+Where can I get proof of my college fee payment?,fees_payments,F14,S0081,llm_assisted,ChatGPT
+How do I access receipts in the Student Portal?,fees_payments,F14,S0082,llm_assisted,ChatGPT
+Can I view the details of a completed tuition payment?,fees_payments,F14,S0083,llm_assisted,ChatGPT
+Where are my payment receipts stored?,fees_payments,F14,S0084,llm_assisted,ChatGPT
+How can I pay my college tuition fees?,fees_payments,F15,S0085,llm_assisted,ChatGPT
+What payment methods does the college accept?,fees_payments,F15,S0086,llm_assisted,ChatGPT
+Where can I submit my tuition payment?,fees_payments,F15,S0087,llm_assisted,ChatGPT
+Can I make my tuition payment online?,fees_payments,F15,S0088,llm_assisted,ChatGPT
+What are the available options for paying college fees?,fees_payments,F15,S0089,llm_assisted,ChatGPT
+How do I send a tuition payment to the college?,fees_payments,F15,S0090,llm_assisted,ChatGPT
+Can I request an extension for my tuition payment?,fees_payments,F16,S0091,llm_assisted,ChatGPT
+Does the college offer tuition installment plans?,fees_payments,F16,S0092,llm_assisted,ChatGPT
+Can I pay my college fees in multiple installments?,fees_payments,F16,S0093,llm_assisted,ChatGPT
+Is it possible to extend my fee payment deadline?,fees_payments,F16,S0094,llm_assisted,ChatGPT
+Can I arrange to pay tuition at a later date?,fees_payments,F16,S0095,llm_assisted,ChatGPT
+What options are available if I cannot pay tuition all at once?,fees_payments,F16,S0096,llm_assisted,ChatGPT
+Where can I check my remaining Winter 2024 balance?,fees_payments,F17,S0097,llm_assisted,ChatGPT
+How do I calculate the amount I owe for the winter semester?,fees_payments,F17,S0098,llm_assisted,ChatGPT
+Where can I view my outstanding tuition fees?,fees_payments,F17,S0099,llm_assisted,ChatGPT
+How can I find the amount still due for Winter 2024?,fees_payments,F17,S0100,llm_assisted,ChatGPT
+How do I separate winter fees from future semester fees?,fees_payments,F17,S0101,llm_assisted,ChatGPT
+Where can I see my remaining winter tuition balance?,fees_payments,F17,S0102,llm_assisted,ChatGPT
+How can I request a tuition refund?,withdrawal_refund,F18,S0103,llm_assisted,ChatGPT
+Where can I submit a refund application?,withdrawal_refund,F18,S0104,llm_assisted,ChatGPT
+What is the process for getting my college fees refunded?,withdrawal_refund,F18,S0105,llm_assisted,ChatGPT
+How long does the tuition refund process take?,withdrawal_refund,F18,S0106,llm_assisted,ChatGPT
+Where can I access the refund request form?,withdrawal_refund,F18,S0107,llm_assisted,ChatGPT
+How do I apply to receive my tuition money back?,withdrawal_refund,F18,S0108,llm_assisted,ChatGPT
+Why is my class timetable unavailable?,timetable_courses,F19,S0109,llm_assisted,ChatGPT
+What requirements must I complete to see my timetable?,timetable_courses,F19,S0110,llm_assisted,ChatGPT
+Why has my student schedule not appeared?,timetable_courses,F19,S0111,llm_assisted,ChatGPT
+Could outstanding tuition fees prevent timetable access?,timetable_courses,F19,S0112,llm_assisted,ChatGPT
+Do I need to upload my student card photo before accessing my timetable?,timetable_courses,F19,S0113,llm_assisted,ChatGPT
+Why is my course schedule missing from the Student Portal?,timetable_courses,F19,S0114,llm_assisted,ChatGPT
+My timetable is not opening in the Student Portal.,timetable_courses,F20,S0115,llm_assisted,ChatGPT
+How can I open my class schedule?,timetable_courses,F20,S0116,llm_assisted,ChatGPT
+Why does nothing happen when I click my timetable?,timetable_courses,F20,S0117,llm_assisted,ChatGPT
+Could my browser pop-up blocker stop my timetable from opening?,timetable_courses,F20,S0118,llm_assisted,ChatGPT
+What should I do if my schedule window will not display?,timetable_courses,F20,S0119,llm_assisted,ChatGPT
+How can I troubleshoot problems viewing my timetable?,timetable_courses,F20,S0120,llm_assisted,ChatGPT
+How can I register for an elective course?,timetable_courses,F21,S0121,llm_assisted,ChatGPT
+Where can I choose my elective?,timetable_courses,F21,S0122,llm_assisted,ChatGPT
+How do I add an elective to my student schedule?,timetable_courses,F21,S0123,llm_assisted,ChatGPT
+Can I select elective courses through the Student Portal?,timetable_courses,F21,S0124,llm_assisted,ChatGPT
+Where is the option to register for electives?,timetable_courses,F21,S0125,llm_assisted,ChatGPT
+What steps are required to choose an elective course?,timetable_courses,F21,S0126,llm_assisted,ChatGPT
+How do I change my course section?,timetable_courses,F22,S0127,llm_assisted,ChatGPT
+Can I drop a course from my timetable?,timetable_courses,F22,S0128,llm_assisted,ChatGPT
+How can I switch to a different course block?,timetable_courses,F22,S0129,llm_assisted,ChatGPT
+Where can I submit a course change request?,timetable_courses,F22,S0130,llm_assisted,ChatGPT
+How do I add or remove a course?,timetable_courses,F22,S0131,llm_assisted,ChatGPT
+What form is required to change my course registration?,timetable_courses,F22,S0132,llm_assisted,ChatGPT
+How can I pay for a course on held enrolment?,timetable_courses,F23,S0133,llm_assisted,ChatGPT
+Where do I make a payment for a held course?,timetable_courses,F23,S0134,llm_assisted,ChatGPT
+How long is my course enrolment held before it expires?,timetable_courses,F23,S0135,llm_assisted,ChatGPT
+"My course registration is on hold, how can I pay?",timetable_courses,F23,S0136,llm_assisted,ChatGPT
+Where is the payment option for held courses?,timetable_courses,F23,S0137,llm_assisted,ChatGPT
+What happens if I miss the held course payment deadline?,timetable_courses,F23,S0138,llm_assisted,ChatGPT
+How can I withdraw from my college program?,withdrawal_refund,F24,S0139,llm_assisted,ChatGPT
+Where do I find the program withdrawal form?,withdrawal_refund,F24,S0140,llm_assisted,ChatGPT
+What steps are required to leave my program?,withdrawal_refund,F24,S0141,llm_assisted,ChatGPT
+How do I officially discontinue my studies?,withdrawal_refund,F24,S0142,llm_assisted,ChatGPT
+Can I submit a program withdrawal request online?,withdrawal_refund,F24,S0143,llm_assisted,ChatGPT
+What is the process for withdrawing from college?,withdrawal_refund,F24,S0144,llm_assisted,ChatGPT
+Where can I view my weekly class schedule?,timetable_courses,F25,S0145,llm_assisted,ChatGPT
+How do I access the timetable calendar?,timetable_courses,F25,S0146,llm_assisted,ChatGPT
+Where can I check my timetable for a specific week?,timetable_courses,F25,S0147,llm_assisted,ChatGPT
+How can I navigate between weeks in my timetable?,timetable_courses,F25,S0148,llm_assisted,ChatGPT
+Where is my Winter 2024 class timetable located?,timetable_courses,F25,S0149,llm_assisted,ChatGPT
+How do I view changes to my weekly student schedule?,timetable_courses,F25,S0150,llm_assisted,ChatGPT
+Which online services can I use to pay tuition?,fees_payments,F26,S0151,llm_assisted,ChatGPT
+Can international students use Flywire to pay college fees?,fees_payments,F26,S0152,llm_assisted,ChatGPT
+Does the college accept online banking payments?,fees_payments,F26,S0153,llm_assisted,ChatGPT
+How can international students transfer their tuition fees?,fees_payments,F26,S0154,llm_assisted,ChatGPT
+Which payment channels are available for college tuition?,fees_payments,F26,S0155,llm_assisted,ChatGPT
+Can I use Convera to make a tuition payment?,fees_payments,F26,S0156,llm_assisted,ChatGPT
+How can I opt into the tuition Payment Schedule?,fees_payments,F27,S0157,llm_assisted,ChatGPT
+Is there a payment schedule for returning students?,fees_payments,F27,S0158,llm_assisted,ChatGPT
+Can eligible Level 2 students split their tuition payment?,fees_payments,F27,S0159,llm_assisted,ChatGPT
+Where can I access the Payment Schedule option?,fees_payments,F27,S0160,llm_assisted,ChatGPT
+What are the requirements for joining the tuition Payment Schedule?,fees_payments,F27,S0161,llm_assisted,ChatGPT
+Are there additional fees for selecting the Payment Schedule?,fees_payments,F27,S0162,llm_assisted,ChatGPT
+Why is my tuition payment not showing in the portal?,fees_payments,F28,S0163,llm_assisted,ChatGPT
+How long does it take for a fee payment to appear?,fees_payments,F28,S0164,llm_assisted,ChatGPT
+Can the college confirm that my tuition payment was received?,fees_payments,F28,S0165,llm_assisted,ChatGPT
+I paid my tuition but my balance has not changed.,fees_payments,F28,S0166,llm_assisted,ChatGPT
+Why has my recent payment not been posted?,fees_payments,F28,S0167,llm_assisted,ChatGPT
+Where can I confirm that my international tuition payment was processed?,fees_payments,F28,S0168,llm_assisted,ChatGPT
+How can I check the unpaid portion of my Winter 2024 invoice?,fees_payments,F29,S0169,llm_assisted,ChatGPT
+Where do I find the amount due for the winter term?,fees_payments,F29,S0170,llm_assisted,ChatGPT
+How do I identify my winter semester outstanding fees?,fees_payments,F29,S0171,llm_assisted,ChatGPT
+Can I view my Winter 2024 fee balance in the portal?,fees_payments,F29,S0172,llm_assisted,ChatGPT
+How can I calculate my winter balance without future charges?,fees_payments,F29,S0173,llm_assisted,ChatGPT
+Where can I check how much of my winter invoice remains unpaid?,fees_payments,F29,S0174,llm_assisted,ChatGPT
+How can I appeal my final grade?,out_of_scope,,S0175,llm_assisted,ChatGPT
+Where can I purchase a campus parking permit?,out_of_scope,,S0176,llm_assisted,ChatGPT
+How do I register for a student club?,out_of_scope,,S0177,llm_assisted,ChatGPT
+What are the campus gym opening hours?,out_of_scope,,S0178,llm_assisted,ChatGPT
+Can I borrow a laptop from the library?,out_of_scope,,S0179,llm_assisted,ChatGPT
+Where can I find off-campus housing?,out_of_scope,,S0180,llm_assisted,ChatGPT
+How do I book a library study room?,out_of_scope,,S0181,llm_assisted,ChatGPT
+Where can I buy my course textbooks?,out_of_scope,,S0182,llm_assisted,ChatGPT
+How can I apply for an on-campus job?,out_of_scope,,S0183,llm_assisted,ChatGPT
+Does the college provide airport transportation?,out_of_scope,,S0184,llm_assisted,ChatGPT
+Where can I find the cafeteria menu?,out_of_scope,,S0185,llm_assisted,ChatGPT
+How do I access the campus swimming pool?,out_of_scope,,S0186,llm_assisted,ChatGPT
+Can I bring a guest to the college gym?,out_of_scope,,S0187,llm_assisted,ChatGPT
+How do I register for a sports team?,out_of_scope,,S0188,llm_assisted,ChatGPT
+What is the weather forecast for tomorrow?,out_of_scope,,S0189,llm_assisted,ChatGPT
+How do I renew my passport?,out_of_scope,,S0190,llm_assisted,ChatGPT
+Can you help me write a resume?,out_of_scope,,S0191,llm_assisted,ChatGPT
+How do I apply for permanent residency?,out_of_scope,,S0192,llm_assisted,ChatGPT
+How do I repair my personal laptop?,out_of_scope,,S0193,llm_assisted,ChatGPT
+Can you recommend a nearby restaurant?,out_of_scope,,S0194,llm_assisted,ChatGPT
+Where can I buy a public transit pass?,out_of_scope,,S0195,llm_assisted,ChatGPT
+How do I apply for a driver's licence?,out_of_scope,,S0196,llm_assisted,ChatGPT
+What courses are offered at another university?,out_of_scope,,S0197,llm_assisted,ChatGPT
+How can I order food for delivery?,out_of_scope,,S0198,llm_assisted,ChatGPT
+Where can I find a local dentist?,out_of_scope,,S0199,llm_assisted,ChatGPT
