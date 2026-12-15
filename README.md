@@ -220,6 +220,31 @@ Compared with the baseline, the final model improved accuracy by 3.61 percentage
 
 The selected confidence threshold is 0.55. Questions predicted as out of scope or below the confidence threshold are referred for further assistance.
 
+#### Provisional Held-out Evaluation Results
+
+The saved models were evaluated on 80 questions (40 from each of Members 2 and 4), without retraining or changing the confidence threshold. The dataset passed the implemented training-overlap and near-duplicate checks. Forty questions have reviewer entries; peer review and locking remain incomplete.
+
+| Metric | Logistic Regression | DistilBERT + MLP |
+|---|---:|---:|
+| Accuracy | 85.00% | 90.00% |
+| Macro Precision | 88.94% | 91.36% |
+| Macro Recall | 84.54% | 89.62% |
+| Macro F1-score | 85.38% | 89.84% |
+
+At the existing confidence threshold of 0.55:
+
+| Routing Metric | Result |
+|---|---:|
+| Confidence coverage | 90.00% |
+| Accuracy among confident predictions | 94.44% |
+| Supported question coverage | 87.88% |
+| Out-of-scope rejection | 100.00% |
+| Correct routing rate | 83.33% |
+
+At the intent routing stage, 58 questions proceeded to retrieval and 22 were referred. These are not end-to-end answer accuracy results.
+
+Reports: `reports/provisional_intent/`.
+
 #### Main Implementation Files
 
 | File | Purpose |
@@ -230,7 +255,8 @@ The selected confidence threshold is 0.55. Questions predicted as out of scope o
 | `src/intent_classifier.py` | Define the MLP architecture |
 | `src/train_intent.py` | Train and evaluate intent classifiers |
 | `src/inference.py` | Load trained models and predict intents |
-| `src/evaluate_intent.py` | Independent held-out evaluation |
+| `src/evaluate_intent.py` | Independent held-out evaluation (requires locked data) |
+| `src/evaluate_intent_provisional.py` | Provisional held-out evaluation |
 | `notebooks/02_intent_classification.ipynb` | Implementation documentation and analysis |
 | `dvc.yaml` | Integrated DVC pipeline |
 
@@ -276,9 +302,86 @@ The earlier intent component test run completed with 16 passed and zero failed t
 - Withdrawal and refund questions remain challenging.
 - Confidence scores are not calibrated probabilities.
 - Development results are not independent test results.
+- Provisional results are exploratory; final independent evaluation remains pending.
 
 ### 3. Distress Detection - Member 3
 
 The distress detection component identifies messages that may require additional human support.
 
-It combines a
+It combines a trained distress classifier with rule-based safety checks to identify messages that may require referral. The selected model threshold is 0.80. The component is not a clinical diagnostic tool.
+
+#### Development Evaluation Results
+
+The development dataset contains 240 synthetic distress and non-distress messages. The following binary F1-scores were obtained during development:
+
+| Approach | Binary F1-score |
+|---|---:|
+| Rules only | 11.24% |
+| TF-IDF + Logistic Regression | 91.33% |
+| DistilBERT neural classifier | 95.81% |
+
+At the selected development threshold, the neural model detected 80 of 84 positive messages (95.24% recall), with four false negatives and no false positives.
+
+#### Provisional Evaluation Results
+
+Two separate 45-message datasets were evaluated using the existing model and safety rules. They are reported separately, not pooled.
+
+| Metric | Earlier provisional ML | Earlier ML + rules | Candidate ML | Candidate ML + rules |
+|---|---:|---:|---:|---:|
+| Accuracy | 95.56% | 97.78% | 91.11% | 91.11% |
+| Precision | 93.75% | 94.12% | 90.91% | 90.91% |
+| Recall | 93.75% | 100.00% | 90.91% | 90.91% |
+| Binary F1-score | 93.75% | 96.97% | 90.91% | 90.91% |
+
+The earlier provisional synthetic dataset is separate from the team's candidate held-out dataset. The candidate dataset passed the implemented training-overlap check; 43 of 45 messages have reviewer entries and the dataset is not locked.
+
+For the candidate dataset, both approaches produced 20 true positives, 21 true negatives, two false positives and two false negatives. Safety rules did not recover the two missed distress messages in this evaluation. Indirect distress, figurative language and references to past distress remain challenging. No model or threshold changes were made using these results.
+
+| File | Purpose |
+|---|---|
+| `src/distress_predictor.py` | Distress inference |
+| `src/safety_checker.py` | Rule-based safety checks |
+| `src/evaluate_distress.py` | Earlier provisional evaluation |
+| `src/evaluate_distress_candidate.py` | Candidate dataset evaluation |
+| `reports/provisional_distress_metrics.json` | Earlier evaluation metrics |
+| `reports/provisional_distress_predictions.csv` | Earlier predictions |
+| `reports/candidate_distress_metrics.json` | Candidate evaluation metrics |
+| `reports/candidate_distress_predictions.csv` | Candidate predictions |
+
+Neither evaluation establishes clinical validity or guarantees detection of distress in real student messages.
+
+### 4. Application Integration - Member 4
+
+The Streamlit application integrates input validation, distress detection, intent classification, FAQ retrieval and escalation. Supported questions with sufficiently relevant FAQ evidence receive sourced template answers. Safety concerns, uncertain predictions, unsupported requests and conflicting information are referred to human assistance. The emergency resources button is available without a model prediction.
+
+## Testing and Verification
+
+Run the automated tests from the project root:
+
+```bash
+python -m pytest tests/ -q
+```
+
+The final automated test run after the latest code changes completed with 98 passed, 3 skipped and zero failed tests in 20.16 seconds. Skipped tests are not counted as passed tests.
+Manual application checks covered a supported part-time OSAP question, an unsupported laptop repair question, a simulated distress message and the emergency resources button. These checks demonstrate application behavior, not statistical accuracy.
+
+The local DVC graph was inspected and contained seven active stages. Full pipeline reproduction has not been verified. A shared DVC remote is not configured.
+
+## Evaluation Status and Limitations
+
+- FAQ retrieval metrics are development results; independent retrieval evaluation remains pending.
+- Provisional intent evaluation used 80 questions; provisional candidate distress evaluation used 45 messages.
+- Peer review and dataset locking remain incomplete. The official intent evaluator has been updated to match the revised dataset size of 80 questions. The official final independent evaluation remains pending until peer review and dataset locking are completed.
+- Training-overlap checks reduce detectable duplication but do not establish semantic independence or real-world representativeness.
+- The FAQ documents are historical and the chatbot is an educational proof of concept, not a clinical tool or replacement for professional advice.
+- Future work includes updating FAQ sources, completing independent evaluation with representative data, improving retrieval and distress detection, and verifying full DVC reproduction.
+
+## Project Documentation
+
+- [Published HTML report](https://preethivnair.github.io/student-affairs-ai-chatbot/)
+- [GitHub repository](https://github.com/PreethiVNair/student-affairs-ai-chatbot)
+- `notebooks/01_data_preparation.ipynb`
+- `notebooks/02_intent_classification.ipynb`
+- `notebooks/03_distress_detection.ipynb`
+- `notebooks/04_integration.ipynb`
+- `documentation/user_manual.md`

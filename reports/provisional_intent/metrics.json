@@ -1,0 +1,39 @@
+{
+    "evaluation_type": "provisional_heldout",
+    "dataset_size": 80,
+    "reviewed_rows": 40,
+    "fully_peer_reviewed": false,
+    "dataset_locked": false,
+    "dataset_hashes": {
+        "heldout_member2.csv": "4b018c97e6775558b04fcd43a22d255f5d125eed2ba5ee492a039df9836f9981",
+        "heldout_member4.csv": "efdd0bbde7f55cda61aa43d7bcf2f88f975cc11c3e2efe2dc717f4beb9587fd8"
+    },
+    "model_comparison": [
+        {
+            "model": "TF-IDF + Logistic Regression",
+            "accuracy": 0.85,
+            "macro_precision": 0.8893849206349206,
+            "macro_recall": 0.8453733766233765,
+            "macro_f1": 0.8538130850630852
+        },
+        {
+            "model": "DistilBERT + MLP",
+            "accuracy": 0.9,
+            "macro_precision": 0.913558201058201,
+            "macro_recall": 0.8962391774891776,
+            "macro_f1": 0.8984332238642584
+        }
+    ],
+    "confidence_evaluation": {
+        "confidence_threshold": 0.55,
+        "total_questions": 80,
+        "coverage": 0.9,
+        "accepted_accuracy": 0.9444444444444444,
+        "supported_coverage": 0.8787878787878788,
+        "out_of_scope_rejection": 1.0,
+        "correct_routing_rate": 0.8333333333333334,
+        "low_confidence_count": 8,
+        "proceed_to_retrieval_count": 58,
+        "referred_count": 22
+    }
+}

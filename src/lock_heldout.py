@@ -21,7 +21,11 @@ import pandas as pd
 
 DIR = Path("data/heldout")
 LOCK = DIR / "LOCK.json"
-MEMBERS = {2: "heldout_member2.csv", 3: "heldout_member3.csv", 4: "heldout_member4.csv"}
+# Contributors to the intent held-out dataset
+MEMBERS = {
+    2: "heldout_member2.csv",
+    4: "heldout_member4.csv"
+}
 MERGED, DISTRESS = "heldout_queries.csv", "distress_test.csv"
 OUT_COLS = ["query", "intent", "expected_faq_id", "author", "reviewer"]   # src/evaluate_intent.py requires reviewer
 DISTRESS_COLS = ["query", "label", "category", "author", "reviewer"]

@@ -59,9 +59,9 @@ def load_heldout_dataset():
             f"Missing required columns: {missing_columns}"
         )
 
-    if len(df) != 120:
+    if len(df) != 80:
         raise ValueError(
-            f"Expected 120 held-out questions, found {len(df)}."
+        f"Expected 80 held-out questions, found {len(df)}."
         )
 
     # Check required values

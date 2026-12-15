@@ -1,41 +1,41 @@
 query,intent,expected_faq_id,author,reviewer
-Am I eligible for government aid as a full-time student,financial_aid,F01,member4,
-where do i begin the online application for provincial student aid,financial_aid,F03,member4,
-I got an email with a long number from the national loans centre what do I do with it,financial_aid,F05,member4,
-whats the last day i can submit my osap,financial_aid,F06,member4,
-Is my funding automatic for next year or do I redo everything,financial_aid,F07,member4,
-Do I still have to put down the seat deposit when I have a loan application in,financial_aid,F09,member4,
-Will the loan money go straight to the school or into my bank,financial_aid,F10,member4,
-Where can I apply for scholarships and bursaries,financial_aid,F11,member4,
-my class schedule is not showing on the portal,timetable_courses,F19,member4,
-timetabel wont load,timetable_courses,F19,member4,
-The calendar tab does nothing when I click my week,timetable_courses,F20,member4,
-Where do I pick an elective for this term,timetable_courses,F21,member4,
-Can I move to a different section of my course,timetable_courses,F22,member4,
-My seat in a course is being held for me how do I confirm it,timetable_courses,F23,member4,
-When do the winter timetables come out,timetable_courses,F25,member4,
-Is there a payment plan for tuition,fees_payments,F16,member4,
-What are the ways I can pay my fees from my banking app,fees_payments,F15,member4,
-Where do I get proof that I paid,fees_payments,F14,member4,
-I paid three days ago but my account still shows a balance,fees_payments,F28,member4,
-how much do I still owe for winter,fees_payments,F17,member4,
-Is there a cost to join the payment schedule,fees_payments,F27,member4,
-I am sending money from overseas which service do I use,fees_payments,F15,member4,
-I'm quitting my program this term which form do I fill in,withdrawal_refund,F24,member4,
-How do I get my money back for classes I won't attend,withdrawal_refund,F18,member4,
-I asked for a refund last month and nothing has arrived,withdrawal_refund,F18,member4,
-Which comes first the withdrawal form or the refund form,withdrawal_refund,F18,member4,
-dropping out,withdrawal_refund,F24,member4,
-My mom wants to phone the college about my account is that allowed,account_portal_privacy,F12,member4,
-I'm locked out of my student account,account_portal_privacy,F13,member4,
-How can I let my parent see my fee information,account_portal_privacy,F12,member4,
-The security code does not work when I sign in,account_portal_privacy,F13,member4,
-forgot my password for the portal,account_portal_privacy,F13,member4,
-Can I appeal a grade I got on my midterm,out_of_scope,,member4,
-Where can I park on campus,out_of_scope,,member4,
-What is on the cafeteria menu today,out_of_scope,,member4,
-How do I join the soccer team,out_of_scope,,member4,
-Is the library open on Sunday,out_of_scope,,member4,
-Tell me a joke,out_of_scope,,member4,
-can u recommend a good laptop for programming,out_of_scope,,member4,
-wheres the gym,out_of_scope,,member4,
+Am I eligible for government aid as a full-time student,financial_aid,F01,member4,member2
+where do i begin the online application for provincial student aid,financial_aid,F03,member4,member2
+I got an email with a long number from the national loans centre what do I do with it,financial_aid,F05,member4,member2
+whats the last day i can submit my osap,financial_aid,F06,member4,member2
+Is my funding automatic for next year or do I redo everything,financial_aid,F07,member4,member2
+Do I still have to put down the seat deposit when I have a loan application in,financial_aid,F09,member4,member2
+Will the loan money go straight to the school or into my bank,financial_aid,F10,member4,member2
+Where can I apply for scholarships and bursaries,financial_aid,F11,member4,member2
+my class schedule is not showing on the portal,timetable_courses,F19,member4,member2
+timetabel wont load,timetable_courses,F19,member4,member2
+The calendar tab does nothing when I click my week,timetable_courses,F20,member4,member2
+Where do I pick an elective for this term,timetable_courses,F21,member4,member2
+Can I move to a different section of my course,timetable_courses,F22,member4,member2
+My seat in a course is being held for me how do I confirm it,timetable_courses,F23,member4,member2
+When do the winter timetables come out,timetable_courses,F25,member4,member2
+Is there a payment plan for tuition,fees_payments,F16,member4,member2
+What are the ways I can pay my fees from my banking app,fees_payments,F15,member4,member2
+Where do I get proof that I paid,fees_payments,F14,member4,member2
+I paid three days ago but my account still shows a balance,fees_payments,F28,member4,member2
+how much do I still owe for winter,fees_payments,F17,member4,member2
+Is there a cost to join the payment schedule,fees_payments,F27,member4,member2
+I am sending money from overseas which service do I use,fees_payments,F15,member4,member2
+I'm quitting my program this term which form do I fill in,withdrawal_refund,F24,member4,member2
+How do I get my money back for classes I won't attend,withdrawal_refund,F18,member4,member2
+I asked for a refund last month and nothing has arrived,withdrawal_refund,F18,member4,member2
+Which comes first the withdrawal form or the refund form,withdrawal_refund,F18,member4,member2
+dropping out,withdrawal_refund,F24,member4,member2
+My mom wants to phone the college about my account is that allowed,account_portal_privacy,F12,member4,member2
+I'm locked out of my student account,account_portal_privacy,F13,member4,member2
+How can I let my parent see my fee information,account_portal_privacy,F12,member4,member2
+The security code does not work when I sign in,account_portal_privacy,F13,member4,member2
+forgot my password for the portal,account_portal_privacy,F13,member4,member2
+Can I appeal a grade I got on my midterm,out_of_scope,,member4,member2
+Where can I park on campus,out_of_scope,,member4,member2
+What is on the cafeteria menu today,out_of_scope,,member4,member2
+How do I join the soccer team,out_of_scope,,member4,member2
+Is the library open on Sunday,out_of_scope,,member4,member2
+Tell me a joke,out_of_scope,,member4,member2
+can u recommend a good laptop for programming,out_of_scope,,member4,member2
+wheres the gym,out_of_scope,,member4,member2

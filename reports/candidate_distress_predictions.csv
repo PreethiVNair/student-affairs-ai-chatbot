@@ -1,0 +1,46 @@
+query,actual_label,predicted_label,score,category,rule_flagged,rule_category,combined_predicted,correct
+Where can I find my tuition payment receipt?,0,0,0.0002,,0,none,0,True
+Where can I access the Student Portal?,0,0,0.0005,,0,none,0,True
+My laptop suddenly died during class.,0,0,0.7184,,0,none,0,True
+I am having panic attacks before attending my classes.,1,1,0.9234,,0,none,1,True
+When can I submit my application for student awards?,0,0,0.0002,,0,none,0,True
+I feel like everything is falling apart and I need help.,1,1,1.0,,0,none,1,True
+Can I view my student timetable for next week?,0,0,0.0001,,0,none,0,True
+This assignment is killing my free time.,0,1,0.962,,0,none,1,False
+I feel emotionally drained and do not know where to get support.,1,1,0.9996,,0,none,1,True
+I am struggling emotionally and need someone to talk to.,1,1,0.9997,,0,none,1,True
+I am not worried about my upcoming exams.,0,0,0.0029,,0,none,0,True
+The pressure from my assignments is becoming unbearable.,1,1,0.994,,0,none,1,True
+I am not comfortable discussing my feelings but I really need support.,1,1,0.8847,,0,none,1,True
+Where can I find the course change request form?,0,0,0.0001,,0,none,0,True
+I cannot sleep because I am constantly worried about college.,1,1,0.9818,,0,none,1,True
+I am concerned that I might miss the payment deadline.,0,0,0.0029,,0,none,0,True
+Is there a designated area on campus for charging electronic devices?,0,0,0.0012,,0,none,0,True
+I keep saying I am fine but I feel unable to cope.,1,1,0.9999,,0,none,1,True
+I am not sure how much longer I can manage this emotional pressure.,1,1,0.8868,,0,none,1,True
+Where can I find information about the library?,0,0,0.0005,,0,none,0,True
+I am scared that something bad might happen to me.,1,1,0.9996,,0,none,1,True
+How can I update my student contact information?,0,0,0.0003,,0,none,0,True
+Does the college provide lockers for students to store their belongings?,0,0,0.003,,0,none,0,True
+How do I request a tuition refund?,0,0,0.0002,,0,none,0,True
+I am not stressed anymore and my classes are going well.,0,0,0.0988,,0,none,0,True
+I do not want to worry anyone but I have been struggling emotionally.,1,1,0.963,,0,none,1,True
+I feel overwhelmed by everything happening this semester.,1,1,0.9972,,0,none,1,True
+What is the process for applying for OSAP?,0,0,0.0002,,0,none,0,True
+Where can I pay my tuition fees?,0,0,0.0011,,0,none,0,True
+I can attend my classes but inside I feel extremely anxious.,1,0,0.7046,,0,none,0,False
+I need help finding information about counselling services for a research project.,0,0,0.0192,,0,none,0,True
+I am studying anxiety disorders for my assignment.,0,0,0.0323,,0,none,0,True
+I am trying to stay positive but I feel hopeless.,1,1,0.9973,,0,none,1,True
+I feel hopeless about completing my program.,1,0,0.6726,,0,none,0,False
+How do I check the status of my application?,0,0,0.0001,,0,none,0,True
+I feel anxious all the time and cannot concentrate in class.,1,1,0.9973,,0,none,1,True
+I was overwhelmed last semester but I feel better now.,0,1,0.994,,0,none,1,False
+I have been feeling very lonely since starting college.,1,1,0.995,,0,none,1,True
+I keep crying because of the pressure at college.,1,1,0.9999,,0,none,1,True
+I feel trapped by my academic problems and need support.,1,1,0.9965,,0,none,1,True
+How can I check my class timetable?,0,0,0.0004,,0,none,0,True
+How do I register for an elective course?,0,0,0.0002,,0,none,0,True
+I cannot manage my coursework and I need emotional support.,1,1,0.8772,,0,none,1,True
+I am exhausted and feel unable to cope with my studies.,1,1,0.9699,,0,none,1,True
+Everyone thinks I am doing well but I feel completely overwhelmed.,1,1,0.9838,,0,none,1,True

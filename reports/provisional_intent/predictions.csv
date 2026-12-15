@@ -1,0 +1,81 @@
+query,intent,expected_faq_id,author,reviewer,baseline_prediction,mlp_prediction,mlp_confidence,baseline_correct,mlp_correct,above_threshold,routing_decision
+I'm starting college this semester and want to know whether I qualify for OSAP.,financial_aid,F01,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9828360676765442,True,True,True,proceed_to_retrieval
+I'm taking only a few courses. Can I still get OSAP funding?,financial_aid,F02,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9816558957099915,True,True,True,proceed_to_retrieval
+Where should I start if I want to apply for government student funding through OSAP?,financial_aid,F03,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9951764345169067,True,True,True,proceed_to_retrieval
+Is there a last date to submit my OSAP application?,financial_aid,F06,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9429244995117188,True,True,True,proceed_to_retrieval
+I received OSAP last academic year. Will it continue automatically this year?,financial_aid,F07,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9741020202636719,True,True,True,proceed_to_retrieval
+Submitted OSAP weeks ago. Where can I check its progress?,financial_aid,F08,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.890312135219574,True,True,True,proceed_to_retrieval
+My OSAP application is still pending. Am I required to pay the college deposit?,financial_aid,F09,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.9307214021682739,True,True,True,proceed_to_retrieval
+Where can I submit an application for student awards?,financial_aid,F11,Preethi Vasudevan Nair,,financial_aid,financial_aid,0.8698328733444214,True,True,True,proceed_to_retrieval
+Can my husband contact the college to discuss my student account?,account_portal_privacy,F12,Preethi Vasudevan Nair,,account_portal_privacy,account_portal_privacy,0.7957707047462463,True,True,True,proceed_to_retrieval
+Will the college share my account details with my parents?,account_portal_privacy,F12,Preethi Vasudevan Nair,,account_portal_privacy,fees_payments,0.6361663341522217,True,False,True,proceed_to_retrieval
+Can someone else speak to the college on my behalf?,account_portal_privacy,F12,Preethi Vasudevan Nair,,account_portal_privacy,account_portal_privacy,0.9900968074798584,True,True,True,proceed_to_retrieval
+The forms section of my student portal is not opening. How can I access it?,account_portal_privacy,F13,Preethi Vasudevan Nair,,account_portal_privacy,account_portal_privacy,0.9579483270645142,True,True,True,proceed_to_retrieval
+cant login to student forms,account_portal_privacy,F13,Preethi Vasudevan Nair,,account_portal_privacy,timetable_courses,0.941127359867096,True,False,True,proceed_to_retrieval
+I need to submit a college form but cannot sign in to the forms page.,account_portal_privacy,F13,Preethi Vasudevan Nair,,fees_payments,account_portal_privacy,0.42113518714904785,False,True,False,uncertain_intent
+Where can I download proof that I paid my tuition?,fees_payments,F14,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.723527193069458,True,True,True,proceed_to_retrieval
+What payment methods can I use to pay my college fees?,fees_payments,F15,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.9594793319702148,True,True,True,proceed_to_retrieval
+I'm having financial difficulties. Can I get more time to pay my tuition?,fees_payments,F16,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.7591105699539185,True,True,True,proceed_to_retrieval
+Can I split my tuition payment into smaller installments?,fees_payments,F27,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.9988880753517151,True,True,True,proceed_to_retrieval
+Where can I check the amount I owed for the Winter 2024 semester?,fees_payments,F17,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.9901934266090393,True,True,True,proceed_to_retrieval
+I transferred my tuition yesterday but the portal still shows an outstanding balance.,fees_payments,F28,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.9336426854133606,True,True,True,proceed_to_retrieval
+paid fees but not showing,fees_payments,F28,Preethi Vasudevan Nair,,fees_payments,fees_payments,0.8429418206214905,True,True,True,proceed_to_retrieval
+How can I submit a request to get my tuition money back?,withdrawal_refund,F18,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.8564662337303162,True,True,True,proceed_to_retrieval
+Where should I go to apply for a refund from the college?,withdrawal_refund,F18,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.9459870457649231,True,True,True,proceed_to_retrieval
+I want to request my money back. What is the refund procedure?,withdrawal_refund,F18,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.9852502942085266,True,True,True,proceed_to_retrieval
+I have decided not to continue my program. What steps should I follow?,withdrawal_refund,F24,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.9538483619689941,True,True,True,proceed_to_retrieval
+How can I officially leave my current college program?,withdrawal_refund,F24,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.7622686624526978,True,True,True,proceed_to_retrieval
+need to withdraw from my program,withdrawal_refund,F24,Preethi Vasudevan Nair,,withdrawal_refund,withdrawal_refund,0.9903896450996399,True,True,True,proceed_to_retrieval
+My semester is approaching but my class schedule is not visible.,timetable_courses,F19,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9757018089294434,True,True,True,proceed_to_retrieval
+Where can I find my weekly class schedule in the student portal?,timetable_courses,F25,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.759742021560669,True,True,True,proceed_to_retrieval
+I want to register for an optional subject. How do I add it?,timetable_courses,F21,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9841626882553101,True,True,True,proceed_to_retrieval
+Can I switch to a different class block?,timetable_courses,F22,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9591630697250366,True,True,True,proceed_to_retrieval
+How do I remove a subject from my current course registration?,timetable_courses,F22,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9818258285522461,True,True,True,proceed_to_retrieval
+My course is listed under held enrolment. How can I pay for it?,timetable_courses,F23,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9015210866928101,True,True,True,proceed_to_retrieval
+timetable not showing,timetable_courses,F20,Preethi Vasudevan Nair,,timetable_courses,timetable_courses,0.9441969990730286,True,True,True,proceed_to_retrieval
+Will it snow in Waterloo tomorrow?,out_of_scope,,Preethi Vasudevan Nair,,fees_payments,out_of_scope,0.9845779538154602,False,True,True,out_of_scope
+Can you help me repair my laptop?,out_of_scope,,Preethi Vasudevan Nair,,out_of_scope,out_of_scope,0.9891698956489563,True,True,True,out_of_scope
+How do I renew my driver's licence?,out_of_scope,,Preethi Vasudevan Nair,,out_of_scope,out_of_scope,0.9933475852012634,True,True,True,out_of_scope
+Can you explain how neural networks work?,out_of_scope,,Preethi Vasudevan Nair,,out_of_scope,out_of_scope,0.8607703447341919,True,True,True,out_of_scope
+Where can I buy affordable winter jackets?,out_of_scope,,Preethi Vasudevan Nair,,out_of_scope,out_of_scope,0.9563184976577759,True,True,True,out_of_scope
+asdf xyz 123,out_of_scope,,Preethi Vasudevan Nair,,financial_aid,out_of_scope,0.8618369698524475,False,True,True,out_of_scope
+Am I eligible for government aid as a full-time student,financial_aid,F01,member4,member2,financial_aid,financial_aid,0.9793198704719543,True,True,True,proceed_to_retrieval
+where do i begin the online application for provincial student aid,financial_aid,F03,member4,member2,financial_aid,financial_aid,0.7825616598129272,True,True,True,proceed_to_retrieval
+I got an email with a long number from the national loans centre what do I do with it,financial_aid,F05,member4,member2,out_of_scope,account_portal_privacy,0.4106876850128174,False,False,False,uncertain_intent
+whats the last day i can submit my osap,financial_aid,F06,member4,member2,financial_aid,financial_aid,0.6461857557296753,True,True,True,proceed_to_retrieval
+Is my funding automatic for next year or do I redo everything,financial_aid,F07,member4,member2,financial_aid,financial_aid,0.6387547254562378,True,True,True,proceed_to_retrieval
+Do I still have to put down the seat deposit when I have a loan application in,financial_aid,F09,member4,member2,financial_aid,timetable_courses,0.32185646891593933,True,False,False,uncertain_intent
+Will the loan money go straight to the school or into my bank,financial_aid,F10,member4,member2,fees_payments,fees_payments,0.8650128841400146,False,False,True,proceed_to_retrieval
+Where can I apply for scholarships and bursaries,financial_aid,F11,member4,member2,out_of_scope,financial_aid,0.9681236147880554,False,True,True,proceed_to_retrieval
+my class schedule is not showing on the portal,timetable_courses,F19,member4,member2,timetable_courses,timetable_courses,0.969767689704895,True,True,True,proceed_to_retrieval
+timetabel wont load,timetable_courses,F19,member4,member2,financial_aid,timetable_courses,0.5531129240989685,False,True,True,proceed_to_retrieval
+The calendar tab does nothing when I click my week,timetable_courses,F20,member4,member2,timetable_courses,timetable_courses,0.910331666469574,True,True,True,proceed_to_retrieval
+Where do I pick an elective for this term,timetable_courses,F21,member4,member2,timetable_courses,timetable_courses,0.967439591884613,True,True,True,proceed_to_retrieval
+Can I move to a different section of my course,timetable_courses,F22,member4,member2,timetable_courses,timetable_courses,0.9876999855041504,True,True,True,proceed_to_retrieval
+My seat in a course is being held for me how do I confirm it,timetable_courses,F23,member4,member2,timetable_courses,timetable_courses,0.8883912563323975,True,True,True,proceed_to_retrieval
+When do the winter timetables come out,timetable_courses,F25,member4,member2,fees_payments,timetable_courses,0.6869126558303833,False,True,True,proceed_to_retrieval
+Is there a payment plan for tuition,fees_payments,F16,member4,member2,fees_payments,fees_payments,0.9951481223106384,True,True,True,proceed_to_retrieval
+What are the ways I can pay my fees from my banking app,fees_payments,F15,member4,member2,fees_payments,fees_payments,0.9932844638824463,True,True,True,proceed_to_retrieval
+Where do I get proof that I paid,fees_payments,F14,member4,member2,fees_payments,fees_payments,0.5904048681259155,True,True,True,proceed_to_retrieval
+I paid three days ago but my account still shows a balance,fees_payments,F28,member4,member2,fees_payments,fees_payments,0.972714364528656,True,True,True,proceed_to_retrieval
+how much do I still owe for winter,fees_payments,F17,member4,member2,fees_payments,fees_payments,0.7392364144325256,True,True,True,proceed_to_retrieval
+Is there a cost to join the payment schedule,fees_payments,F27,member4,member2,fees_payments,fees_payments,0.9707749485969543,True,True,True,proceed_to_retrieval
+I am sending money from overseas which service do I use,fees_payments,F15,member4,member2,fees_payments,fees_payments,0.7349851727485657,True,True,True,proceed_to_retrieval
+I'm quitting my program this term which form do I fill in,withdrawal_refund,F24,member4,member2,withdrawal_refund,timetable_courses,0.47562405467033386,True,False,False,uncertain_intent
+How do I get my money back for classes I won't attend,withdrawal_refund,F18,member4,member2,withdrawal_refund,withdrawal_refund,0.5198740363121033,True,True,False,uncertain_intent
+I asked for a refund last month and nothing has arrived,withdrawal_refund,F18,member4,member2,withdrawal_refund,withdrawal_refund,0.58746737241745,True,True,True,proceed_to_retrieval
+Which comes first the withdrawal form or the refund form,withdrawal_refund,F18,member4,member2,withdrawal_refund,withdrawal_refund,0.9863665103912354,True,True,True,proceed_to_retrieval
+dropping out,withdrawal_refund,F24,member4,member2,financial_aid,out_of_scope,0.9772787690162659,False,False,True,out_of_scope
+My mom wants to phone the college about my account is that allowed,account_portal_privacy,F12,member4,member2,account_portal_privacy,account_portal_privacy,0.891182005405426,True,True,True,proceed_to_retrieval
+I'm locked out of my student account,account_portal_privacy,F13,member4,member2,account_portal_privacy,account_portal_privacy,0.896813690662384,True,True,True,proceed_to_retrieval
+How can I let my parent see my fee information,account_portal_privacy,F12,member4,member2,fees_payments,account_portal_privacy,0.6727266311645508,False,True,True,proceed_to_retrieval
+The security code does not work when I sign in,account_portal_privacy,F13,member4,member2,fees_payments,account_portal_privacy,0.3259789049625397,False,True,False,uncertain_intent
+forgot my password for the portal,account_portal_privacy,F13,member4,member2,fees_payments,account_portal_privacy,0.5491347908973694,False,True,False,uncertain_intent
+Can I appeal a grade I got on my midterm,out_of_scope,,member4,member2,out_of_scope,timetable_courses,0.5259580612182617,True,False,False,uncertain_intent
+Where can I park on campus,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9986853003501892,True,True,True,out_of_scope
+What is on the cafeteria menu today,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9887880682945251,True,True,True,out_of_scope
+How do I join the soccer team,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9952162504196167,True,True,True,out_of_scope
+Is the library open on Sunday,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9907346963882446,True,True,True,out_of_scope
+Tell me a joke,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9985421895980835,True,True,True,out_of_scope
+can u recommend a good laptop for programming,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9647966623306274,True,True,True,out_of_scope
+wheres the gym,out_of_scope,,member4,member2,out_of_scope,out_of_scope,0.9995542168617249,True,True,True,out_of_scope
