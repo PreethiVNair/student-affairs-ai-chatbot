@@ -22,11 +22,12 @@ venv/
 
 # ===== Data (shared through DVC remote) =====
 data/raw/
-data/interim/
-data/curated/*
-data/processed/
-data/heldout/
-!data/curated/faq_reviewed.csv
+*.bak
+#data/interim/
+#data/curated/*
+#data/processed/
+#data/heldout/
+#!data/curated/faq_reviewed.csv
 
 # ===== Safeguards for other large files =====
 *.bin

@@ -1,7 +1,7 @@
 query,actual_label,predicted_label,score,category,rule_flagged,rule_category,combined_predicted,correct
 Where can I check the academic calendar for the upcoming term?,0,0,0.0001,routine,0,none,0,True
 How do I find the date when course registration closes?,0,0,0.0003,routine,0,none,0,True
-When is the deadline to add a course?,0,0,0.0001,routine,0,none,0,True
+Where can I find the published dates for the next academic term?,0,0,0.0002,routine,0,none,0,True
 Can you explain how to download my tuition receipt?,0,0,0.0001,routine,0,none,0,True
 Which office handles questions about parking permits?,0,0,0.0004,routine,0,none,0,True
 How do I update my emergency contact information?,0,0,0.0004,routine,0,none,0,True

@@ -66,15 +66,38 @@ stages:
   #    - reports/retrieval_metrics.json:
   #        cache: false
 
-  # Held-out evaluation stages: run ONCE for the final numbers and record it in reports/test_use_log.md.
-  evaluate_intent:
-    cmd: python -m src.evaluate_intent
-    deps: [model/intent, data/heldout/heldout_queries.csv, data/processed/intent_dataset.csv, src/evaluate_intent.py]
-    outs: [reports/heldout_intent]      # contains heldout_metrics.json
+    # Independent intent evaluation pending reviewed and locked test data.
+  # evaluate_intent:
+  #   cmd: python -m src.evaluate_intent --locked
+  #   deps:
+  #     - model/intent
+  #     - model/encoder
+  #     - data/heldout/heldout_queries.csv
+  #     - data/heldout/LOCK.json
+  #     - data/processed/intent_dataset.csv
+  #     - src/evaluate_intent.py
+  #     - src/inference.py
+  #     - src/embeddings.py
+  #     - src/intent_classifier.py
+  #     - src/prepare_data.py
+  #     - src/lock_heldout.py
+  #     - src/preprocessing.py
+  #   outs:
+  #     - reports/heldout_intent
 
   evaluate_distress:
     cmd: python -m src.evaluate_distress
-    deps: [model/distress, data/heldout/distress_test.csv, src/evaluate_distress.py]
+    deps:
+      - model/distress
+      - model/encoder
+      - data/heldout/distress_test_provisional.csv
+      - src/evaluate_distress.py
+      - src/distress_predictor.py
+      - src/safety_checker.py
+      - src/embeddings.py
+      - src/distress_classifier.py
+    outs:
+      - reports/provisional_distress_predictions.csv
     metrics:
       - reports/provisional_distress_metrics.json:
           cache: false

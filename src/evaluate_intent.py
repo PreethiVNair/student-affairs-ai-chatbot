@@ -527,12 +527,26 @@ def main():
     args = parser.parse_args()
 
     # Prevent accidental evaluation
+        # Prevent accidental evaluation
     if not args.locked:
-        print(
+        raise RuntimeError(
             "Evaluation blocked: "
             "the held-out dataset must be reviewed and locked."
         )
-        return
+
+    # Verify that the held-out dataset is locked
+    from src.lock_heldout import LOCK, verify
+
+    if not LOCK.is_file():
+        raise RuntimeError(
+            "LOCK.json is missing. Lock the held-out dataset first."
+        )
+
+    # Verify that locked files have not been modified
+    if verify() != 0:
+        raise RuntimeError(
+            "Held-out dataset has changed after locking."
+        )
 
     # Prevent accidental repeated evaluation
     if (REPORTS_DIR / "heldout_metrics.json").exists():
